@@ -1,7 +1,151 @@
 {
-  "updatedAt": "2026-11-29T07:35:04.249Z",
-  "total": 5,
+  "updatedAt": "2026-11-29T20:37:28.629Z",
+  "total": 13,
   "questions": [
+    {
+      "id": "ca-9f68ba83084abfc55afa",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Students take part in current affairs quiz at Eden Mohila College en.bd-pratidin.com",
+      "options": [
+        "News & Editorials 28 November 2026 | UPSC Current Affairs - Drishti IAS",
+        "Primary scholarship exams rescheduled for December 28-31 - Jagonews24",
+        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express",
+        "Students take part in current affairs quiz at Eden Mohila College - en.bd-pratidin.com"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YMUVfNlFUaGFmVjJvN25RLWRHRnB3OUZBUlkweUJZWHNMd2dqMWRxRmdTUVY3TURPcjktV2xNcVBlSk9HaFFDX052a3BhZ3Zma0JncHdXQVNOUjFrRFZXVmhzMUloQQ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-11-29T20:37:28.629Z",
+      "verifiedAt": "2026-11-29T20:37:28.629Z",
+      "expiresAt": "2026-12-02T20:37:28.629Z"
+    },
+    {
+      "id": "ca-997517209a891af650df",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution The Indian Express",
+      "options": [
+        "Students take part in current affairs quiz at Eden Mohila College - en.bd-pratidin.com",
+        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express",
+        "Primary scholarship exams rescheduled for December 28-31 - Jagonews24",
+        "Bangladesh, Pakistan sign 5-year MoU to expand essential commodities trade - Jagonews24"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVEthZXlWZ3FOalBTOFBYY1BoX3RmU3NyTWc1dVJ1WFpaRHg4bV9Hck95NEVzamU3ek1pRjZJQVRfQjFobzlBRHR1UHRPeHd5eG1zVmduN2RVOVRjeDdFaXNMNFVHRUhDUF9rUDViWmNna1pDMV8zZ0NXVW81ZmNTeFR2VEQtMlEwMGRFYjA0MFBkM2JSY2FfVmwtRC12Q2FjOG9TZW5MWTZ4b2hzR1c2dVBCeGFIcHYta2M3S1kwOUNEd0tmT0ttYnFpQlpJRDRPSXV0TDdJUdIB3gFBVV95cUxNZE01UWtrSDBTT0gzUzd1UTVzLWNrdEs3MHU2S3hXOUxteTJLMk51SFdaYkZTcE94NVpvRUUyYUdydXlfRnlUTFlzUHQyaEJVdVdad3dXWVJLbGJSa0xQTVNnSFZ1MF80YW00WkRSeHVLb1dxZ3NLa2pnZHpEYTRubVltci1mOUd1V3VuM0RQUnNlRWhPak9DUjdHYVJpWjAwNGhGV0lrQ0pNODBuS1F2eDBBUk12LTJreEg3Y1U0dkdveTd2RkdBcmZ4c2R4emExc0FUaTdydmZmRlBxbWc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-11-29T20:37:28.629Z",
+      "verifiedAt": "2026-11-29T20:37:28.629Z",
+      "expiresAt": "2026-12-02T20:37:28.629Z"
+    },
+    {
+      "id": "ca-58bf26a1589c6f73fba7",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: BB brings five institutions on board for default loan recovery Jagonews24",
+      "options": [
+        "News & Editorials 28 November 2026 | UPSC Current Affairs - Drishti IAS",
+        "BB brings five institutions on board for default loan recovery - Jagonews24",
+        "Students take part in current affairs quiz at Eden Mohila College - en.bd-pratidin.com",
+        "Primary scholarship exams rescheduled for December 28-31 - Jagonews24"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Hb1lfY29DbmJFRkFrWVZPN0lzbFJFM0t3NjdRbmVKajI5SnItRGdocVNfMFVzTUVtc2UwSUlqbUxoUFB2bjUxRVM1bXdHM2x6NjM2bU10NWt4dUJ2Qnc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-11-29T20:37:28.629Z",
+      "verifiedAt": "2026-11-29T20:37:28.629Z",
+      "expiresAt": "2026-12-02T20:37:28.629Z"
+    },
+    {
+      "id": "ca-fc5f1abf5f8583c80d36",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Primary scholarship exams rescheduled for December 28-31 Jagonews24",
+      "options": [
+        "School Assembly News Headlines (27 November 2026): Top National, World, Business and Sports Updates - PW",
+        "Students take part in current affairs quiz at Eden Mohila College - en.bd-pratidin.com",
+        "Primary scholarship exams rescheduled for December 28-31 - Jagonews24",
+        "BB brings five institutions on board for default loan recovery - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTbUtpejhsQmlxSGliM3NGd1dNSXZURWV4UWN5Q2phdFJKTXhLRkFjaXhTekppeFlVOFZyYlVGZmREY0V3U0lsV0lKVzdEYUl1VWc3enN5NGlZRldwaHk0?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-11-29T20:37:28.629Z",
+      "verifiedAt": "2026-11-29T20:37:28.629Z",
+      "expiresAt": "2026-12-02T20:37:28.629Z"
+    },
+    {
+      "id": "ca-2c3a82c4224244ebbad3",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: 46th BCS: Govt appoints 1,416 candidates to different cadres Jagonews24",
+      "options": [
+        "46th BCS: Govt appoints 1,416 candidates to different cadres - Jagonews24",
+        "News & Editorials 28 November 2026 | UPSC Current Affairs - Drishti IAS",
+        "Bangladesh, Pakistan sign 5-year MoU to expand essential commodities trade - Jagonews24",
+        "Primary scholarship exams rescheduled for December 28-31 - Jagonews24"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFdkN1dWpnQnhHWWhERFdsb2RoRUVFWUpoTXVkLV91cktLR3hpVHUxdFptQ1F1Z1BOWWxBVGQ4TVNhOXZLTTdVMVNEdGtlS1dYZ2c0Mm93eGRaUFduWlk0?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-11-29T20:37:28.629Z",
+      "verifiedAt": "2026-11-29T20:37:28.629Z",
+      "expiresAt": "2026-12-02T20:37:28.629Z"
+    },
+    {
+      "id": "ca-5667b7c79049b8ce5eb6",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Jamaat may quit parliament if it becomes ineffective: Shafiqur Jagonews24",
+      "options": [
+        "Primary scholarship exams rescheduled for December 28-31 - Jagonews24",
+        "Gopalganj HSC supplementary exams to be held in Faridpur - Jagonews24",
+        "Bangladesh, Pakistan sign 5-year MoU to expand essential commodities trade - Jagonews24",
+        "Jamaat may quit parliament if it becomes ineffective: Shafiqur - Jagonews24"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82WFBMdFhDRW9EU2NyUEFEcjVPaXNrN082STNNWHNqNlBhNmo1WUdCa0V5TW9kTVR5UUZCUFNjNUZMMXBCOEVQdE5wRU9HWHp2d1dVeTJJa2tTWmp0QVE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-11-29T20:37:28.629Z",
+      "verifiedAt": "2026-11-29T20:37:28.629Z",
+      "expiresAt": "2026-12-02T20:37:28.629Z"
+    },
+    {
+      "id": "ca-3edd6696f80298b7ea42",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh, Pakistan sign 5-year MoU to expand essential commodities trade Jagonews24",
+      "options": [
+        "Primary scholarship exams rescheduled for December 28-31 - Jagonews24",
+        "Bangladesh, Pakistan sign 5-year MoU to expand essential commodities trade - Jagonews24",
+        "BB brings five institutions on board for default loan recovery - Jagonews24",
+        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjME1uSEs5dFdtTWhaNXlJUGVZMFVkMDZHTkhfanFxWjhiMDBGZE8yajJTR0s5eGdXVVZaenpuVm5SVVRndmhfbmZwUnh2OTBUTFB6aHU0NWVERUNmMUE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-11-29T20:37:28.629Z",
+      "verifiedAt": "2026-11-29T20:37:28.629Z",
+      "expiresAt": "2026-12-02T20:37:28.629Z"
+    },
+    {
+      "id": "ca-820a2d225cefb22dfb66",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Gopalganj HSC supplementary exams to be held in Faridpur Jagonews24",
+      "options": [
+        "Gopalganj HSC supplementary exams to be held in Faridpur - Jagonews24",
+        "Primary scholarship exams rescheduled for December 28-31 - Jagonews24",
+        "Students take part in current affairs quiz at Eden Mohila College - en.bd-pratidin.com",
+        "News & Editorials 28 November 2026 | UPSC Current Affairs - Drishti IAS"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83WUVtUTJCQWdTVEhUN2RGdTVFajZteGRHNHRNQlVBRTFiQW9UR0I1V05kZXFzcjdGLWwzQmM1QUxobmM3akkwbjhrcHhBYmRlOHpKWWFjMEhfeHdTMFRz?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-11-29T20:37:28.629Z",
+      "verifiedAt": "2026-11-29T20:37:28.629Z",
+      "expiresAt": "2026-12-02T20:37:28.629Z"
+    },
     {
       "id": "ca-00183be63a1d20366f0a",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: November 10th Current Affairs 2026: Daily Updates for Competitive Exams Sakshi Education",
