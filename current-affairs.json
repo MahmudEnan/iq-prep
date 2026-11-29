@@ -1,114 +1,96 @@
 {
-  "updatedAt": "2026-11-28T20:11:31.350Z",
-  "total": 6,
+  "updatedAt": "2026-11-29T07:35:04.249Z",
+  "total": 5,
   "questions": [
     {
-      "id": "ca-7c968eb94d5257a155c3",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Kieswetter Calls for Illicit Economy Measurement Framework Wisevoter",
+      "id": "ca-00183be63a1d20366f0a",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: November 10th Current Affairs 2026: Daily Updates for Competitive Exams Sakshi Education",
       "options": [
-        "School assembly news headlines today- November 26: Top national, sports and world news curated for you - India Today",
-        "UPSC Mains Answer Practice — GS 2: Shanghai Cooperation Organisation and India-Bangladesh relations (Week 182) - The Indian Express",
-        "Kieswetter Calls for Illicit Economy Measurement Framework - Wisevoter",
-        "South Africa Advances Local Green Hydrogen Economy - Wisevoter"
+        "ICT-wanted criminal Sheikh Hasina plans to return to Bangladesh on Dec. 16 | Asia News - Yeni Safak English",
+        "Interim govt changed vaccine procurement despite Unicef warning: Science report - The Daily Star",
+        "November 10th Current Affairs 2026: Daily Updates for Competitive Exams - Sakshi Education",
+        "Major Events of 2026 | Pop Culture, Current Events, News, & Timeline - Britannica"
       ],
       "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaHFadmJjQ2VvSE1WaTExaG9JcXR1RmJIazh2T2dfdWFScEMyNWxUYzNqeUVYRF9UUmFlVlBtOUtBcndfZXVxSW1JdTJMNTY1dnkwOTUzUkZXOGRDUFk0cVJZMS1vM0FUTlRuMFZfVWg3VXgyMWNobnJJXzBMRExzY3RDRHpNWDRWakJ4MTdJdjdwSTlH?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-11-25T21:45:24.350Z",
-      "verifiedAt": "2026-11-25T21:45:24.350Z",
-      "expiresAt": "2026-11-28T21:45:24.350Z"
-    },
-    {
-      "id": "ca-9b0006c2622ed2c5aa0e",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: South Africa Advances Local Green Hydrogen Economy Wisevoter",
-      "options": [
-        "UPSC Mains Answer Practice — GS 2: Shanghai Cooperation Organisation and India-Bangladesh relations (Week 182) - The Indian Express",
-        "Current Affairs 2026 (November Month): Latest Daily, Weekly & Monthly Updates - Careers360",
-        "South Africa Advances Local Green Hydrogen Economy - Wisevoter",
-        "School assembly news headlines today- November 26: Top national, sports and world news curated for you - India Today"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb2tsNnpSLUs3c2VwZllNZUgzcjJ6bXY1Q2Vya2kxQy1BNFNDSi03d2VXd2RFOUdEZTZwUmJxaFQ3UlBKX1dvc2wwNmxjZW1FbmhZTEViMjFBb3pKQ2xEdW5FOWlFdFpKanFtTnQ3eG1PaVFoSnJGSlVNVm1FVzJNbTRvclF3OFdKSHlla3R1Yw?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-11-25T21:45:24.350Z",
-      "verifiedAt": "2026-11-25T21:45:24.350Z",
-      "expiresAt": "2026-11-28T21:45:24.350Z"
-    },
-    {
-      "id": "ca-fa7bd2f2043ef05e8cf6",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: School assembly news headlines today- November 26: Top national, sports and world news curated for you India Today",
-      "options": [
-        "Kieswetter Calls for Illicit Economy Measurement Framework - Wisevoter",
-        "School assembly news headlines today- November 26: Top national, sports and world news curated for you - India Today",
-        "South Africa Advances Local Green Hydrogen Economy - Wisevoter",
-        "Women's FIFA World Cup 2035: UK Confirmed as Host and Tournament Details - Utkarsh Classes"
-      ],
-      "answer": 1,
       "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
       "source": "\"world international current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS21kSDNYVktVZDdLNVAwdV9oSXlZRXJUOVgtXzJWRW5laG9hMjNyT0phc1pid21YVHdIV1RWR1ZLN0VjNExuYmJyTEZGU0t3OVh3ck04a3FBWDhxN1ViX3JzcFEwZExNX3NmUkY5MC02c1lobWdxM2hjRklXdHIwaEdHWXVDTWxjTzBOOG5ienVlMmk5dUg5SnUyZF9kemtNckZUUWRwV2N5eDlFZW5XdzBtX3J5Tm5icDFUdGwyWjg2VTVOMk5zQzdTVjF3ak81czI0SWNlTlhTQlZOT0dFRG5qME1WWE0?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcTBveHZvNnZQMU1CQUg3bG5hU3VvcHZ6bzRyTkhfLTRyeHd2eGYxWDZ2LTlRcjdjQWkyMS15VlZKOTdudnpsZGlJMnREcTZOMnZFS2djZWo3Q0wzZ3RaQkRWS1ozUWQ3LVBzY25zc1FIMzZaOTRlLVQtenhDOWpUcTRWOHRGV2lUYkdraVNOSnBDN2VBQm4zaDJJd2VsakxQeURlbWJvY2lPRmtTTC1SekJzSnFtc0o4WU1pRmFYdDJuYTZTaGV0cXhpZVdnNHFUVzRoQ0pqN2FoMU0?oc=5",
       "category": "Current Affairs",
-      "createdAt": "2026-11-25T21:45:24.350Z",
-      "verifiedAt": "2026-11-25T21:45:24.350Z",
-      "expiresAt": "2026-11-28T21:45:24.350Z"
+      "createdAt": "2026-11-29T07:35:04.249Z",
+      "verifiedAt": "2026-11-29T07:35:04.249Z",
+      "expiresAt": "2026-12-02T07:35:04.249Z"
     },
     {
-      "id": "ca-1e160b02458f9db33496",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: UPSC Mains Answer Practice — GS 2: Shanghai Cooperation Organisation and India-Bangladesh relations (Week 182) The Indian Express",
+      "id": "ca-31cec07c8a542475983f",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Interim govt changed vaccine procurement despite Unicef warning: Science report The Daily Star",
       "options": [
-        "Women's FIFA World Cup 2035: UK Confirmed as Host and Tournament Details - Utkarsh Classes",
-        "Kieswetter Calls for Illicit Economy Measurement Framework - Wisevoter",
-        "UPSC Mains Answer Practice — GS 2: Shanghai Cooperation Organisation and India-Bangladesh relations (Week 182) - The Indian Express",
-        "School assembly news headlines today- November 26: Top national, sports and world news curated for you - India Today"
+        "ICT-wanted criminal Sheikh Hasina plans to return to Bangladesh on Dec. 16 | Asia News - Yeni Safak English",
+        "Major Events of 2026 | Pop Culture, Current Events, News, & Timeline - Britannica",
+        "November 10th Current Affairs 2026: Daily Updates for Competitive Exams - Sakshi Education",
+        "Interim govt changed vaccine procurement despite Unicef warning: Science report - The Daily Star"
       ],
-      "answer": 2,
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSXNKWTdHTHhYWXNVb0MzQ2YwZlBMeHI3Qkt3VjVMUkRlNWlHTFpyZjRZMVpBQVlNLWZPN3o0bkNxNl9BckZScXd2XzZuYW1MNmlKczJYbGppYTkwaUxWUWNZZ3Z4S0RCWEI0T0xtYUh0d1ZqanBUckliRk93TnBOY0gyNHo3eXZqZUg5YTZfekQ2NlNuREVZeGJhLW9OcXpnYk1DNGY1ZHR2MnplaVN6cWJlQ3VCa0h0bl9ValZqbzdkZHFWa21HMDY0Nk9wTE1M?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-11-29T07:35:04.249Z",
+      "verifiedAt": "2026-11-29T07:35:04.249Z",
+      "expiresAt": "2026-12-02T07:35:04.249Z"
+    },
+    {
+      "id": "ca-62566ee926dac6eed2e8",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: News & Editorials 28 November 2026 | UPSC Current Affairs Drishti IAS",
+      "options": [
+        "November 10th Current Affairs 2026: Daily Updates for Competitive Exams - Sakshi Education",
+        "Major Events of 2026 | Pop Culture, Current Events, News, & Timeline - Britannica",
+        "Interim govt changed vaccine procurement despite Unicef warning: Science report - The Daily Star",
+        "News & Editorials 28 November 2026 | UPSC Current Affairs - Drishti IAS"
+      ],
+      "answer": 3,
       "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
       "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYlRnZFZBTXBndlFhLVpJVjBTVXpBT3o3TmFKNXg0bjkxdk1sRXFYRm04LU96cGRSOU5FM0RHVGVwR3VOUzh6ZWtTbGpTdzlSby1pbG0wVDBWUG55U19Rc2d4aHZ4RVZzVlhHaVdVYlBwaFptLXFVWnh6OUk2ZTFZWmxjNWVrNmVKdXh3ZFNsblBnXzY3bEFueXlQeGl6QXZ6aFpqVmp2WUl1aUcydTd6dFQzeUFWdTY1d3daZUd30gHEAUFVX3lxTE4wWEVJM0pYYUFUOHdGWGxQM19RV1pXaVZ1ZGdyNkVkMWNCY1ZmcW9Ya1E5UDZhNmZDeVRBSVR4ekYyZ3lPQThqajZsTzlIVzlaclNkUXdzbUtybEdONmx1dTMzaHVzdVVvb001NkRDN09hRjhtZW5vX28xNkpDM2U1NGVhendZbHhHelVwVFBMVk5lZV9Ibmlhdkp5SGJfNnd3T2xaZHpJeENJblBqMU1iUGlxX0dmRzVzeFB1a1poTnNyeFQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUU0xX1lfRFpLYl9BVmc3WDZKZkxYbnhZa3NwU1FJekRtam15elljdWNLdldSemlTMjk3UzVmY2M4dFBJV1NTR1BxVTNnNlYwMTFvclV3a0ZySHhWYUFVNFo5eGxnN01odk5DZm1iOUYwVHg2ZXhDdVNjc1dlb25uVllOOW45dXNYYVpVOWFiTkF5S0hKa2JLZUpR?oc=5",
       "category": "Current Affairs",
-      "createdAt": "2026-11-25T21:45:24.350Z",
-      "verifiedAt": "2026-11-25T21:45:24.350Z",
-      "expiresAt": "2026-11-28T21:45:24.350Z"
+      "createdAt": "2026-11-29T07:35:04.249Z",
+      "verifiedAt": "2026-11-29T07:35:04.249Z",
+      "expiresAt": "2026-12-02T07:35:04.249Z"
     },
     {
-      "id": "ca-50449521719b3958cfc5",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Women's FIFA World Cup 2035: UK Confirmed as Host and Tournament Details Utkarsh Classes",
+      "id": "ca-9fdc713ce19596f45124",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Major Events of 2026 | Pop Culture, Current Events, News, & Timeline Britannica",
       "options": [
-        "Kieswetter Calls for Illicit Economy Measurement Framework - Wisevoter",
-        "Current Affairs 2026 (November Month): Latest Daily, Weekly & Monthly Updates - Careers360",
-        "School assembly news headlines today- November 26: Top national, sports and world news curated for you - India Today",
-        "Women's FIFA World Cup 2035: UK Confirmed as Host and Tournament Details - Utkarsh Classes"
+        "November 10th Current Affairs 2026: Daily Updates for Competitive Exams - Sakshi Education",
+        "News & Editorials 28 November 2026 | UPSC Current Affairs - Drishti IAS",
+        "Interim govt changed vaccine procurement despite Unicef warning: Science report - The Daily Star",
+        "Major Events of 2026 | Pop Culture, Current Events, News, & Timeline - Britannica"
       ],
       "answer": 3,
       "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
       "source": "\"world international current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPa3pTUkZCRW9PZ2lveVRBYUthR25sNldxMGhrUjFUd2xJcG1uT1FLU1BkZnVtU3kwbUdIQUVtcC1iR3kxYzd3c3paZGRuWlRfX1lhVWUyT2lIanFhNHE5dnNIQjNfd1p1WUh5ejBjekJtdTdCaEZWZ3oxcDZsMGFjc1BVbk1PeW9FTmVaZ2xMMmo3cHBoU05pOTBBSHVUUjc4Y19LSldCcWFueU4tS2lySGExcjYySW1vX3J0bDV4SV92SXdJSHA1dVl6eU1IZWg4TzdySG0ySFhwRGE2b01odUFR?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZMVZwel9YMV84Q0U3RW1idDZoejFWUGI5MHM4aGVMWTRMUEthOFJvaEhLSmt2bUNkNkREbFFkVVNSV3FEZE1PN3huaWZ3cWR0dll0VjJxRmZNbGJOVVV5Qk5vMA?oc=5",
       "category": "Current Affairs",
-      "createdAt": "2026-11-25T21:45:24.350Z",
-      "verifiedAt": "2026-11-25T21:45:24.350Z",
-      "expiresAt": "2026-11-28T21:45:24.350Z"
+      "createdAt": "2026-11-29T07:35:04.249Z",
+      "verifiedAt": "2026-11-29T07:35:04.249Z",
+      "expiresAt": "2026-12-02T07:35:04.249Z"
     },
     {
-      "id": "ca-1c67cab8f626b2f67216",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Current Affairs 2026 (November Month): Latest Daily, Weekly & Monthly Updates Careers360",
+      "id": "ca-f7bea42a7e86471adb78",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: ICT-wanted criminal Sheikh Hasina plans to return to Bangladesh on Dec. 16 | Asia News Yeni Safak English",
       "options": [
-        "Kieswetter Calls for Illicit Economy Measurement Framework - Wisevoter",
-        "Current Affairs 2026 (November Month): Latest Daily, Weekly & Monthly Updates - Careers360",
-        "Women's FIFA World Cup 2035: UK Confirmed as Host and Tournament Details - Utkarsh Classes",
-        "South Africa Advances Local Green Hydrogen Economy - Wisevoter"
+        "ICT-wanted criminal Sheikh Hasina plans to return to Bangladesh on Dec. 16 | Asia News - Yeni Safak English",
+        "Major Events of 2026 | Pop Culture, Current Events, News, & Timeline - Britannica",
+        "Interim govt changed vaccine procurement despite Unicef warning: Science report - The Daily Star",
+        "November 10th Current Affairs 2026: Daily Updates for Competitive Exams - Sakshi Education"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"world international current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE92U2JWUGdMd1ZxLUZmMGluXzJqX3FKb2Q1OEVEVlllWXpraW91enkwaVFwcU5ob0pCU2lGZnpnaE5xRy1EeVkxWWVkNGJxeXJZbnJMcHdjQU1qR0xTZ3pBcXhpWWVQMUNoSThzRFhrMTU3UQ?oc=5",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTkkzSzdPY3ZoeDltRGpUZ3RhSnNSYzIyRXNLZFE1dzhxN1BVRUI5R182WkpWUkVETzhPNkZVNVd6MXphajg5SWR3bFdrV0JQWXZRanlzRktTa2M2d25GbVowYU5PRlhlWnlScDRDSms1LTI5Qlo0SGttWVFNeUJNSnltQnpRRFhUOTFxSHEtS05wbGtYUlduOG4wMkRMWHFkUjRVRTRsc201c2ZHajRWY2pn?oc=5",
       "category": "Current Affairs",
-      "createdAt": "2026-11-25T21:45:24.350Z",
-      "verifiedAt": "2026-11-25T21:45:24.350Z",
-      "expiresAt": "2026-11-28T21:45:24.350Z"
+      "createdAt": "2026-11-29T07:35:04.249Z",
+      "verifiedAt": "2026-11-29T07:35:04.249Z",
+      "expiresAt": "2026-12-02T07:35:04.249Z"
     }
   ]
 }
