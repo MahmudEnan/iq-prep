@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-11-29T20:37:28.629Z",
-  "total": 13,
+  "updatedAt": "2026-11-30T08:32:40.450Z",
+  "total": 19,
   "questions": [
+    {
+      "id": "ca-6e6756859a413f3e2d7c",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Kitex Garments Hits 20% Upper Circuit on Order Shift Wisevoter",
+      "options": [
+        "BPSC plans 50th BCS results next week, 52nd circular on Dec 14-15 - Jagonews24",
+        "School Assembly News Headlines (28 November 2026): Top National, World, Business and Sports Updates - PW",
+        "Kitex Garments Hits 20% Upper Circuit on Order Shift - Wisevoter",
+        "46th BCS: Govt appoints 1,416 candidates to different cadres - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZnBoRzQ4OEs3ZkJJcjhFdk8xYjk3VGNyWnY5U1otUkNTeW03VWZhVmdjTE56U2QxOHdoOThmYzFUcUJJMkFJM29rTnRRalNZYmZwVkxWUjIwYkI1OGhqQjJreXN3M08zMUc0TXNNMkY4M3Qwdk9HMk9pV2hLZ1FaRW1UcnBza2pQckp1SXBnMENPOXNEb1E?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-11-30T08:32:40.450Z",
+      "verifiedAt": "2026-11-30T08:32:40.450Z",
+      "expiresAt": "2026-12-03T08:32:40.450Z"
+    },
+    {
+      "id": "ca-219be9be0bac18b39bc4",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Gold prices hiked again: 22-carat hits Tk203,653 per bhori Jagonews24",
+      "options": [
+        "Sheikh Hasina returns: Impact on India and Bangladesh Explained - Utkarsh Classes",
+        "News & Editorials 28 November 2026 | UPSC Current Affairs - Drishti IAS",
+        "BB brings five institutions on board for default loan recovery - Jagonews24",
+        "Gold prices hiked again: 22-carat hits Tk203,653 per bhori - Jagonews24"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvNXEtZlpOa2RlRDlNMm9vRXFjLWhPYTllc3JRakFpV2xKaUJCMUdoN2kxWTEzc1dWRDJPMVp1Q050YXlfRHI0TEp4SDZWUERrYlU3VXZZQmpKY2F3N3c?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-11-30T08:32:40.450Z",
+      "verifiedAt": "2026-11-30T08:32:40.450Z",
+      "expiresAt": "2026-12-03T08:32:40.450Z"
+    },
+    {
+      "id": "ca-773dca854cc0d3a1c464",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: BPSC plans 50th BCS results next week, 52nd circular on Dec 14-15 Jagonews24",
+      "options": [
+        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express",
+        "BPSC plans 50th BCS results next week, 52nd circular on Dec 14-15 - Jagonews24",
+        "BB brings five institutions on board for default loan recovery - Jagonews24",
+        "School Assembly News Headlines (28 November 2026): Top National, World, Business and Sports Updates - PW"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50Nnl5dXVyWDlYU1dNNldJdmsxTzdUcm9wREtRWHhGQ0dHS3ZMbUxsVFRUelIwUmhGZVhEZ2xDMFo5VlF1LW45UWtRNzMxMGZrX1JUZm13ZmwxZ2ZYZjhj?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-11-30T08:32:40.450Z",
+      "verifiedAt": "2026-11-30T08:32:40.450Z",
+      "expiresAt": "2026-12-03T08:32:40.450Z"
+    },
+    {
+      "id": "ca-96ef2d9c0096cd8cd757",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Important Days in December 2026, National and International Days List Vajiram & Ravi",
+      "options": [
+        "BB brings five institutions on board for default loan recovery - Jagonews24",
+        "Important Days in December 2026, National and International Days List - Vajiram & Ravi",
+        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express",
+        "BPSC plans 50th BCS results next week, 52nd circular on Dec 14-15 - Jagonews24"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"world international current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWm1WVzZYVUFZSE9nNnZtWmRoVmlKNkZJRzdKWnJ6Q01kcVE2aXQ5dDFLVG9OUzFpdEFIS1FlMnIxV3JpYWtHSTM1bEphSVJXN2dPaDBzdEliOHFoWGFvRnlKV1NBSWFvMjJ4TnN3bGRGMUNTT2VIX1Q1U0NIMWE3Mw?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-11-30T08:32:40.450Z",
+      "verifiedAt": "2026-11-30T08:32:40.450Z",
+      "expiresAt": "2026-12-03T08:32:40.450Z"
+    },
+    {
+      "id": "ca-03f3cccad92c0b17a756",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: School Assembly News Headlines (28 November 2026): Top National, World, Business and Sports Updates PW",
+      "options": [
+        "School Assembly News Headlines (28 November 2026): Top National, World, Business and Sports Updates - PW",
+        "BB brings five institutions on board for default loan recovery - Jagonews24",
+        "Important Days in December 2026, National and International Days List - Vajiram & Ravi",
+        "BPSC plans 50th BCS results next week, 52nd circular on Dec 14-15 - Jagonews24"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"world international current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9palBMRDlEVzNObDg0dVV0M1RidXZISTdsb25ySVZ5c3dPZFp2cUI5ejRHT1FVa0RKV25ZN1dIYWkwZWt0V3FuUHRrNXhidklFVUFneWIxTDhiZXJsWGIxOE5ja3lPM002SmxvM3ROMWdZWS0tTTJ1ZVlKczIwMFE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-11-30T08:32:40.450Z",
+      "verifiedAt": "2026-11-30T08:32:40.450Z",
+      "expiresAt": "2026-12-03T08:32:40.450Z"
+    },
+    {
+      "id": "ca-1c48f3a01a7d7ae29827",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Sheikh Hasina returns: Impact on India and Bangladesh Explained Utkarsh Classes",
+      "options": [
+        "46th BCS: Govt appoints 1,416 candidates to different cadres - Jagonews24",
+        "Sheikh Hasina returns: Impact on India and Bangladesh Explained - Utkarsh Classes",
+        "Gold prices hiked again: 22-carat hits Tk203,653 per bhori - Jagonews24",
+        "BPSC plans 50th BCS results next week, 52nd circular on Dec 14-15 - Jagonews24"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQY0JGSGhxRnJnUUNjQ29DXzQ5MHRwSHNFQkdNalBubU1udDdZRHBIeTdsekRnS05RekptVG5xeWZjNnk0QnpXWkgxTWhfUUh5d1Q0MU1JdDBMb2diNjBPVmhUOXljR1pFOFhwWVZnRkZsLWI4M195dFJ1ZXp4UUxRLW9BekgtSDlramNvX2ZCcDZ0cE5nMUM2bW1RUWt5UnVVc19YSi1jbkJXZmdHXzVfQUx4MTJRZ3NHaEFPWDJTd3RxUndMZ3hKRWVYTXZUWTZMVWxPSDYwQTU1bU5VUUkwUGdiN0Y0bTVNN0ZLS0xwc3didEdOSHRudVgtckx1SFAxaXphSw?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-11-30T08:32:40.450Z",
+      "verifiedAt": "2026-11-30T08:32:40.450Z",
+      "expiresAt": "2026-12-03T08:32:40.450Z"
+    },
     {
       "id": "ca-9f68ba83084abfc55afa",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Students take part in current affairs quiz at Eden Mohila College en.bd-pratidin.com",
