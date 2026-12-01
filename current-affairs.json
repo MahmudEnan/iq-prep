@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-11-30T08:32:40.450Z",
-  "total": 19,
+  "updatedAt": "2026-12-01T02:19:42.074Z",
+  "total": 25,
   "questions": [
+    {
+      "id": "ca-e246d0438840404818a8",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Pakistan offers 500 fully funded scholarships to Bangladeshi students Jagonews24",
+      "options": [
+        "Bangladesh, Pakistan Sign Five-Year Essential Goods Trade Pact - Wisevoter",
+        "Pakistan offers 500 fully funded scholarships to Bangladeshi students - Jagonews24",
+        "Sanchez concedes defeat as Spain’s right-wing parties win election - Jagonews24",
+        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Jei00SXBscmQ0dElQWENmcV96Wm05LXhhYmJwVGxwZUpfV181YTI5VjRzeEQ5c1pYdi1vNzVQWXFCMk9LUmRjTURoWEs1NHJMS3pkWjFTLW94R1dTZ2pj?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-01T02:19:42.074Z",
+      "verifiedAt": "2026-12-01T02:19:42.074Z",
+      "expiresAt": "2026-12-04T02:19:42.074Z"
+    },
+    {
+      "id": "ca-fbd04bf8ccbf431f2d07",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: HSC supplementary exams begin Tuesday Jagonews24",
+      "options": [
+        "School Assembly News Headlines (28 November 2026): Top National, World, Business and Sports Updates - PW",
+        "Bangladesh, Pakistan Sign Five-Year Essential Goods Trade Pact - Wisevoter",
+        "HSC supplementary exams begin Tuesday - Jagonews24",
+        "School assembly news headlines today- November 30: Top national, sports and world news curated for you - India Today"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yRU1BZDVheWlEZUJpbHNwWTNCbzN4a0RzNmNkT25qS21JX0ZEMTJGVUhVbExpWlpzajZxaU13NUVkaUl5bno5eDQxWE1TVlFOdDV2U1ljT0ZuZF9oOWxR?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-01T02:19:42.074Z",
+      "verifiedAt": "2026-12-01T02:19:42.074Z",
+      "expiresAt": "2026-12-04T02:19:42.074Z"
+    },
+    {
+      "id": "ca-46696c38d8086bc86a11",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: DSHE removes age restrictions for school admission Jagonews24",
+      "options": [
+        "DSHE removes age restrictions for school admission - Jagonews24",
+        "Sanchez concedes defeat as Spain’s right-wing parties win election - Jagonews24",
+        "Pakistan offers 500 fully funded scholarships to Bangladeshi students - Jagonews24",
+        "School assembly news headlines today- November 30: Top national, sports and world news curated for you - India Today"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YSm00NGVEbmt3RmpXdzdCNU5CWkdFT0lnQ2hoUVdOTmMyR1JaTGtMNzExallkdG5UQ25XMmJoWXJIUEQ1ak1pRk5GalpaNXdWVmUzSGZVa09jSFdMeUJv?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-01T02:19:42.074Z",
+      "verifiedAt": "2026-12-01T02:19:42.074Z",
+      "expiresAt": "2026-12-04T02:19:42.074Z"
+    },
+    {
+      "id": "ca-52090bc7b7540d7ad38a",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh, Pakistan Sign Five-Year Essential Goods Trade Pact Wisevoter",
+      "options": [
+        "DSHE removes age restrictions for school admission - Jagonews24",
+        "School assembly news headlines today- November 30: Top national, sports and world news curated for you - India Today",
+        "Bangladesh, Pakistan Sign Five-Year Essential Goods Trade Pact - Wisevoter",
+        "Pakistan offers 500 fully funded scholarships to Bangladeshi students - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVnBVdzRLUDdLLUxSdnRHN0l4ZUFwRFFsbDlXUkFxbjdLTFRtTmlEWWJna1hPOHRqZFRLdnJ4cVcyTGtPSlRtV0V0T3lDTHdsRThnQ3pLcnZQeFQyb09zVUtabHNRVkE0ZzNleUZVSTZ0TlREbzhIemhidDNEMDcxTkozSE9MaTV3WW43OEY5N2JwUXlwWUhMd3o1eW50YzR4N0tz?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-01T02:19:42.074Z",
+      "verifiedAt": "2026-12-01T02:19:42.074Z",
+      "expiresAt": "2026-12-04T02:19:42.074Z"
+    },
+    {
+      "id": "ca-d7f01d520e3e024cd9f6",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Sanchez concedes defeat as Spain’s right-wing parties win election Jagonews24",
+      "options": [
+        "HSC supplementary exams begin Tuesday - Jagonews24",
+        "Sanchez concedes defeat as Spain’s right-wing parties win election - Jagonews24",
+        "Bangladesh, Pakistan Sign Five-Year Essential Goods Trade Pact - Wisevoter",
+        "School assembly news headlines today- November 30: Top national, sports and world news curated for you - India Today"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TX1lGSnlMZHA3dUFzc2ltbFIzUFZRQ2ZteF9LNUc2ZDVOVHVNck5xMVN4V0ZUd2g2YjBCQkxEWVl3SEROZ1pkTmhldGZlSWo0RVFNT1djSTdHT1JSZFlVd1FZTFc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-01T02:19:42.074Z",
+      "verifiedAt": "2026-12-01T02:19:42.074Z",
+      "expiresAt": "2026-12-04T02:19:42.074Z"
+    },
+    {
+      "id": "ca-0ff71f3fae930112e51c",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: School assembly news headlines today- November 30: Top national, sports and world news curated for you India Today",
+      "options": [
+        "Sanchez concedes defeat as Spain’s right-wing parties win election - Jagonews24",
+        "Sheikh Hasina returns: Impact on India and Bangladesh Explained - Utkarsh Classes",
+        "DSHE removes age restrictions for school admission - Jagonews24",
+        "School assembly news headlines today- November 30: Top national, sports and world news curated for you - India Today"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"world international current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSTlENjdpMVkzZm1wYlNJX0QxXzREbjduX25nTEFfMnJNdlRzTnpvLVZRODVYM1ZpYTdBcmxDbWpCb3FlTXRsb0FScWV1eExlMXRFS2hsOFR1ZGpmdTJWOTJLX0lxNXVpTmhnekJIbnhHVjVhdVZVRDMyclpWZ002cXd1cHFrVllyMkV4LTJCb2tMZWpHX0txN1VIQ3FJX05IZXlMMnNBT29iMnhCMXNrMS1ILThCRl9pQ25sejJzX3haUnE3dkdOSnJoWVBLU1ctTUI3V1VveWQ3Um55bUtUbjNTSk9QOTA?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-01T02:19:42.074Z",
+      "verifiedAt": "2026-12-01T02:19:42.074Z",
+      "expiresAt": "2026-12-04T02:19:42.074Z"
+    },
     {
       "id": "ca-6e6756859a413f3e2d7c",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Kitex Garments Hits 20% Upper Circuit on Order Shift Wisevoter",
