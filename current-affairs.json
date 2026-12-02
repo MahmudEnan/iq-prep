@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-01T02:19:42.074Z",
-  "total": 25,
+  "updatedAt": "2026-12-02T02:46:43.740Z",
+  "total": 30,
   "questions": [
+    {
+      "id": "ca-14faea8cb966075e0727",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: PRAN-RFL contributes to Labour Welfare Foundation Jagonews24",
+      "options": [
+        "Ganga Treaty Nears Expiry as Renewal Talks Remain Unscheduled - GK Today",
+        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express",
+        "News & Editorials 28 November 2026 | UPSC Current Affairs - Drishti IAS",
+        "PRAN-RFL contributes to Labour Welfare Foundation - Jagonews24"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yaTR0UW9neFNsLV80b2xQNkt5d1gyeWt2YXZFcjQtNUU1NGR2SXljSV96cGZrNGtrSWR6VHZYaWZYMG1NZWNORXdaR3NCYWx4TFpHdTNrbEk1bVdIMnc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-02T02:46:43.740Z",
+      "verifiedAt": "2026-12-02T02:46:43.740Z",
+      "expiresAt": "2026-12-05T02:46:43.740Z"
+    },
+    {
+      "id": "ca-c9e0f2c95e3d2a40f01f",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bank transaction hours return to 10am-4pm schedule Jagonews24",
+      "options": [
+        "PRAN-RFL contributes to Labour Welfare Foundation - Jagonews24",
+        "Mahfuj Alam says miscreants set fire to his village house - Jagonews24",
+        "Ganga Treaty Nears Expiry as Renewal Talks Remain Unscheduled - GK Today",
+        "Bank transaction hours return to 10am-4pm schedule - Jagonews24"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Sa3BkbmZvdW9Kb1VBR0xvMW9BQ0U2R0dDUTRacDVRbnBIZ3V0TGJGc01yU295RzVsT0lOOGF5T2xTNGI5M1k5RzJ5WlplbXNDWXJBTFZBQVZtWUJqSXc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-02T02:46:43.740Z",
+      "verifiedAt": "2026-12-02T02:46:43.740Z",
+      "expiresAt": "2026-12-05T02:46:43.740Z"
+    },
+    {
+      "id": "ca-364623056ca602d5a382",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Ganga Treaty Nears Expiry as Renewal Talks Remain Unscheduled GK Today",
+      "options": [
+        "School Assembly News Headlines (28 November 2026): Top National, World, Business and Sports Updates - PW",
+        "Ganga Treaty Nears Expiry as Renewal Talks Remain Unscheduled - GK Today",
+        "News & Editorials 28 November 2026 | UPSC Current Affairs - Drishti IAS",
+        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOTFxLV9tYWZoUTdFRVA3Nm9KTTNvQmFfWUgybDhudnlFNmVrLXJJd0F5NWFqSmRnSUhrMWFCakRTWndzWjdXYmw4Unhfc0U3MlozenRWV05ZRVNqUFhtYlJzcGtqY2UyRHNTanZFQU0zZkJrSFpQcVVQb1A1RFlxMHJQTmszOWNJdl9PQWp3?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-02T02:46:43.740Z",
+      "verifiedAt": "2026-12-02T02:46:43.740Z",
+      "expiresAt": "2026-12-05T02:46:43.740Z"
+    },
+    {
+      "id": "ca-a223db4cd6d550023ead",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Sheikh Hasina says she won’t rule out land route to return home: Report Jagonews24",
+      "options": [
+        "School Assembly News Headlines (28 November 2026): Top National, World, Business and Sports Updates - PW",
+        "Sheikh Hasina says she won’t rule out land route to return home: Report - Jagonews24",
+        "Mahfuj Alam says miscreants set fire to his village house - Jagonews24",
+        "News & Editorials 28 November 2026 | UPSC Current Affairs - Drishti IAS"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jdG1PTElYSTBoNEF0aGU3MkN3OFZpOVlDZmQ1cFI0MGZkMUl2T3dBT1FHNGlmSno1VHYxTFhVeUUzUTJpWFpnOE5Sanc0UTExN0Nqa0J1TFZubGZxZWc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-02T02:46:43.740Z",
+      "verifiedAt": "2026-12-02T02:46:43.740Z",
+      "expiresAt": "2026-12-05T02:46:43.740Z"
+    },
+    {
+      "id": "ca-c1cf56e5fd8b6cdb3be6",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Mahfuj Alam says miscreants set fire to his village house Jagonews24",
+      "options": [
+        "News & Editorials 28 November 2026 | UPSC Current Affairs - Drishti IAS",
+        "School Assembly News Headlines (28 November 2026): Top National, World, Business and Sports Updates - PW",
+        "Mahfuj Alam says miscreants set fire to his village house - Jagonews24",
+        "PRAN-RFL contributes to Labour Welfare Foundation - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96QTc5Qi1lUmZDbnhfaDdiMnlCbDBUSFJMQ3BFX0NZTHYtVHhnUTdGNzI2eElCY1ppUHU5Zmt0bFNCUHVYb0dwWGZOS0l2MXlSOWpnbC1FQ19XczVqY0E?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-02T02:46:43.740Z",
+      "verifiedAt": "2026-12-02T02:46:43.740Z",
+      "expiresAt": "2026-12-05T02:46:43.740Z"
+    },
     {
       "id": "ca-e246d0438840404818a8",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Pakistan offers 500 fully funded scholarships to Bangladeshi students Jagonews24",
