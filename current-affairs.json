@@ -1,7 +1,151 @@
 {
-  "updatedAt": "2026-12-03T07:35:01.246Z",
-  "total": 21,
+  "updatedAt": "2026-12-04T07:58:51.753Z",
+  "total": 17,
   "questions": [
+    {
+      "id": "ca-ec89ec28262703128082",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: 62 killed in Indonesia in clashes linked to Papua independence: Police Jagonews24",
+      "options": [
+        "ADB approves $245m loan to modernise Bangladesh’s rail services - Jagonews24",
+        "62 killed in Indonesia in clashes linked to Papua independence: Police - Jagonews24",
+        "ADB approves $100m loan for Bangladesh’s agriculture sector - Jagonews24",
+        "Govt directs Kalema Tayyeba display in all institutional heads’ offices - Jagonews24"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80eUdBSzNvR3JmLVJRUWkybU5PWGlPbmNneGp5T3loWWkwYnBJVTBYRXVHWmRsZThHN2Npam9DbWI1a21vdzJzblBJT25Vbl9nSU5mbElXRzB3WFRvSEJzdDBOUWk?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-04T07:58:51.753Z",
+      "verifiedAt": "2026-12-04T07:58:51.753Z",
+      "expiresAt": "2026-12-07T07:58:51.753Z"
+    },
+    {
+      "id": "ca-36cec92e2d50e161ca1c",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Little Andaman to Host World Surf League Events in 2027 GK Today",
+      "options": [
+        "Little Andaman to Host World Surf League Events in 2027 - GK Today",
+        "ADB approves $245m loan to modernise Bangladesh’s rail services - Jagonews24",
+        "News & Editorials 28 November 2026 | UPSC Current Affairs - Drishti IAS",
+        "Bangladesh Pavilion Showcases Goods at MIBS 2026 - Wisevoter"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"world international current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRmdkcHVQVklfanNQdjhieXJ2akZhdGRqcDFFclE1a0hBeXlpQ2dHV1pLeGlSQkowSmpqR3U0d01lTjNUV3hod1JLZFRzaVphUlBidW1sUy1EUk5lWmkwX2UzNEkxWkUxcWNfZ2M4X3pCOXFzY1Vub3lxVHhaS013SWl6QjYxQQ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-04T07:58:51.753Z",
+      "verifiedAt": "2026-12-04T07:58:51.753Z",
+      "expiresAt": "2026-12-07T07:58:51.753Z"
+    },
+    {
+      "id": "ca-2f350e7c5ca6963d830b",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: ADB approves $245m loan to modernise Bangladesh’s rail services Jagonews24",
+      "options": [
+        "Little Andaman to Host World Surf League Events in 2027 - GK Today",
+        "Bangladesh Pavilion Showcases Goods at MIBS 2026 - Wisevoter",
+        "ADB approves $245m loan to modernise Bangladesh’s rail services - Jagonews24",
+        "ADB approves $100m loan for Bangladesh’s agriculture sector - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jTUt4eGswNXlkZjJuLUc0WFdvSkIyZE9ybWk3UVpORWdWSE4tOUZ0SXQ3TDZpeXg5VmJxV01sZmxJZFVkQXhnUnRiNjIwYWVqVTBaejdTX0xYRi0xVXc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-04T07:58:51.753Z",
+      "verifiedAt": "2026-12-04T07:58:51.753Z",
+      "expiresAt": "2026-12-07T07:58:51.753Z"
+    },
+    {
+      "id": "ca-34775bec12b77d98d4fa",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh Pavilion Showcases Goods at MIBS 2026 Wisevoter",
+      "options": [
+        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express",
+        "Bangladesh Pavilion Showcases Goods at MIBS 2026 - Wisevoter",
+        "Major Events of 2026 | Pop Culture, Current Events, News, & Timeline - Britannica",
+        "62 killed in Indonesia in clashes linked to Papua independence: Police - Jagonews24"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdV9MY0VBT0FsODRINUdHallOd19DRHRDQUZROU5hZDMzUFBaNDBVQjN4a2ZPRnJfUzZuaGo2R25NMW9KYVhCbDRsc08ySWpZLTJKZ2RkRGZPNVRhNFV1dUxacldveGdhVVpqWEd5VXYtamlNY3d5SENmejljZjZzdHlKcWtBRnlK?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-04T07:58:51.753Z",
+      "verifiedAt": "2026-12-04T07:58:51.753Z",
+      "expiresAt": "2026-12-07T07:58:51.753Z"
+    },
+    {
+      "id": "ca-6b1e34bbb65eaf98b03e",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India-Bangladesh Ganga Water Sharing Treaty ClearIAS",
+      "options": [
+        "India-Bangladesh Ganga Water Sharing Treaty - ClearIAS",
+        "News & Editorials 28 November 2026 | UPSC Current Affairs - Drishti IAS",
+        "Govt directs Kalema Tayyeba display in all institutional heads’ offices - Jagonews24",
+        "Govt regularises jobs of 206 college professors - Jagonews24"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13cnRYVG5sY0E0cm1BQWlmWGxhcXliMC1ZeHVwSlpyREhlbk1yOXZDRzhGSUdFYmpaOHRPUnBqNzNZZ0tqR24zb2pMc0tZdFk1WllkZjFIT1l5SkZicHBCOHZMQkZCc09zZHduM3JLaEV0bW1USldpMw?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-04T07:58:51.753Z",
+      "verifiedAt": "2026-12-04T07:58:51.753Z",
+      "expiresAt": "2026-12-07T07:58:51.753Z"
+    },
+    {
+      "id": "ca-d4cfe6663f59320a955e",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Govt regularises jobs of 206 college professors Jagonews24",
+      "options": [
+        "62 killed in Indonesia in clashes linked to Papua independence: Police - Jagonews24",
+        "Little Andaman to Host World Surf League Events in 2027 - GK Today",
+        "$350mn ADB package to support education for 21 million Bangladesh students - bdnews24.com",
+        "Govt regularises jobs of 206 college professors - Jagonews24"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZanFHRm1fbl9Ca2F1UVRaVGhTOFNud0dIUkEtZjlHTXVfSThTM05YOXQzWExoOVJ1VW5WMXZqM0N4b3IwRjFFVW5xbkcwbHAyTDRfLXgwYmYxR1RMRWFJ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-04T07:58:51.753Z",
+      "verifiedAt": "2026-12-04T07:58:51.753Z",
+      "expiresAt": "2026-12-07T07:58:51.753Z"
+    },
+    {
+      "id": "ca-92b16129c7aa3165a689",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Govt directs Kalema Tayyeba display in all institutional heads’ offices Jagonews24",
+      "options": [
+        "Govt directs Kalema Tayyeba display in all institutional heads’ offices - Jagonews24",
+        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express",
+        "Govt regularises jobs of 206 college professors - Jagonews24",
+        "62 killed in Indonesia in clashes linked to Papua independence: Police - Jagonews24"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hckRIREYyMTlUaDBYSG1QeTNRYVpxTHZSZHRrOEJWSm1saFREczhRWXJYRV9lWk9PX2FuTVJYREozTlQ3VUJnOVdQZWlVWUZ0UktlV0I3QTZra2pXemc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-04T07:58:51.753Z",
+      "verifiedAt": "2026-12-04T07:58:51.753Z",
+      "expiresAt": "2026-12-07T07:58:51.753Z"
+    },
+    {
+      "id": "ca-73533c68fb41538895fb",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Govt betraying people by raising fuel prices: Parwar Jagonews24",
+      "options": [
+        "Major Events of 2026 | Pop Culture, Current Events, News, & Timeline - Britannica",
+        "ADB approves $245m loan to modernise Bangladesh’s rail services - Jagonews24",
+        "62 killed in Indonesia in clashes linked to Papua independence: Police - Jagonews24",
+        "Govt betraying people by raising fuel prices: Parwar - Jagonews24"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WcGhTVnpYVzZwTW5ac2kwbTlXbUJfalI4cFRZT1ZldGtsN3FoVjIyb2xBWU4tZ2FJRDVISm1sWUoySnF5WWRvdEdfaWozb3NWTGhZbHhURWNRdl8za0E?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-04T07:58:51.753Z",
+      "verifiedAt": "2026-12-04T07:58:51.753Z",
+      "expiresAt": "2026-12-07T07:58:51.753Z"
+    },
     {
       "id": "ca-1e7c640fa8691b9c347e",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India, Bangladesh Hold 6th Joint Boundary Conference in New Delhi Utkarsh Classes",
@@ -163,222 +307,6 @@
       "createdAt": "2026-12-02T02:46:43.740Z",
       "verifiedAt": "2026-12-02T02:46:43.740Z",
       "expiresAt": "2026-12-05T02:46:43.740Z"
-    },
-    {
-      "id": "ca-e246d0438840404818a8",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Pakistan offers 500 fully funded scholarships to Bangladeshi students Jagonews24",
-      "options": [
-        "Bangladesh, Pakistan Sign Five-Year Essential Goods Trade Pact - Wisevoter",
-        "Pakistan offers 500 fully funded scholarships to Bangladeshi students - Jagonews24",
-        "Sanchez concedes defeat as Spain’s right-wing parties win election - Jagonews24",
-        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Jei00SXBscmQ0dElQWENmcV96Wm05LXhhYmJwVGxwZUpfV181YTI5VjRzeEQ5c1pYdi1vNzVQWXFCMk9LUmRjTURoWEs1NHJMS3pkWjFTLW94R1dTZ2pj?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-01T02:19:42.074Z",
-      "verifiedAt": "2026-12-01T02:19:42.074Z",
-      "expiresAt": "2026-12-04T02:19:42.074Z"
-    },
-    {
-      "id": "ca-fbd04bf8ccbf431f2d07",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: HSC supplementary exams begin Tuesday Jagonews24",
-      "options": [
-        "School Assembly News Headlines (28 November 2026): Top National, World, Business and Sports Updates - PW",
-        "Bangladesh, Pakistan Sign Five-Year Essential Goods Trade Pact - Wisevoter",
-        "HSC supplementary exams begin Tuesday - Jagonews24",
-        "School assembly news headlines today- November 30: Top national, sports and world news curated for you - India Today"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yRU1BZDVheWlEZUJpbHNwWTNCbzN4a0RzNmNkT25qS21JX0ZEMTJGVUhVbExpWlpzajZxaU13NUVkaUl5bno5eDQxWE1TVlFOdDV2U1ljT0ZuZF9oOWxR?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-01T02:19:42.074Z",
-      "verifiedAt": "2026-12-01T02:19:42.074Z",
-      "expiresAt": "2026-12-04T02:19:42.074Z"
-    },
-    {
-      "id": "ca-46696c38d8086bc86a11",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: DSHE removes age restrictions for school admission Jagonews24",
-      "options": [
-        "DSHE removes age restrictions for school admission - Jagonews24",
-        "Sanchez concedes defeat as Spain’s right-wing parties win election - Jagonews24",
-        "Pakistan offers 500 fully funded scholarships to Bangladeshi students - Jagonews24",
-        "School assembly news headlines today- November 30: Top national, sports and world news curated for you - India Today"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YSm00NGVEbmt3RmpXdzdCNU5CWkdFT0lnQ2hoUVdOTmMyR1JaTGtMNzExallkdG5UQ25XMmJoWXJIUEQ1ak1pRk5GalpaNXdWVmUzSGZVa09jSFdMeUJv?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-01T02:19:42.074Z",
-      "verifiedAt": "2026-12-01T02:19:42.074Z",
-      "expiresAt": "2026-12-04T02:19:42.074Z"
-    },
-    {
-      "id": "ca-52090bc7b7540d7ad38a",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh, Pakistan Sign Five-Year Essential Goods Trade Pact Wisevoter",
-      "options": [
-        "DSHE removes age restrictions for school admission - Jagonews24",
-        "School assembly news headlines today- November 30: Top national, sports and world news curated for you - India Today",
-        "Bangladesh, Pakistan Sign Five-Year Essential Goods Trade Pact - Wisevoter",
-        "Pakistan offers 500 fully funded scholarships to Bangladeshi students - Jagonews24"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVnBVdzRLUDdLLUxSdnRHN0l4ZUFwRFFsbDlXUkFxbjdLTFRtTmlEWWJna1hPOHRqZFRLdnJ4cVcyTGtPSlRtV0V0T3lDTHdsRThnQ3pLcnZQeFQyb09zVUtabHNRVkE0ZzNleUZVSTZ0TlREbzhIemhidDNEMDcxTkozSE9MaTV3WW43OEY5N2JwUXlwWUhMd3o1eW50YzR4N0tz?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-01T02:19:42.074Z",
-      "verifiedAt": "2026-12-01T02:19:42.074Z",
-      "expiresAt": "2026-12-04T02:19:42.074Z"
-    },
-    {
-      "id": "ca-d7f01d520e3e024cd9f6",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Sanchez concedes defeat as Spain’s right-wing parties win election Jagonews24",
-      "options": [
-        "HSC supplementary exams begin Tuesday - Jagonews24",
-        "Sanchez concedes defeat as Spain’s right-wing parties win election - Jagonews24",
-        "Bangladesh, Pakistan Sign Five-Year Essential Goods Trade Pact - Wisevoter",
-        "School assembly news headlines today- November 30: Top national, sports and world news curated for you - India Today"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TX1lGSnlMZHA3dUFzc2ltbFIzUFZRQ2ZteF9LNUc2ZDVOVHVNck5xMVN4V0ZUd2g2YjBCQkxEWVl3SEROZ1pkTmhldGZlSWo0RVFNT1djSTdHT1JSZFlVd1FZTFc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-01T02:19:42.074Z",
-      "verifiedAt": "2026-12-01T02:19:42.074Z",
-      "expiresAt": "2026-12-04T02:19:42.074Z"
-    },
-    {
-      "id": "ca-0ff71f3fae930112e51c",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: School assembly news headlines today- November 30: Top national, sports and world news curated for you India Today",
-      "options": [
-        "Sanchez concedes defeat as Spain’s right-wing parties win election - Jagonews24",
-        "Sheikh Hasina returns: Impact on India and Bangladesh Explained - Utkarsh Classes",
-        "DSHE removes age restrictions for school admission - Jagonews24",
-        "School assembly news headlines today- November 30: Top national, sports and world news curated for you - India Today"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"world international current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSTlENjdpMVkzZm1wYlNJX0QxXzREbjduX25nTEFfMnJNdlRzTnpvLVZRODVYM1ZpYTdBcmxDbWpCb3FlTXRsb0FScWV1eExlMXRFS2hsOFR1ZGpmdTJWOTJLX0lxNXVpTmhnekJIbnhHVjVhdVZVRDMyclpWZ002cXd1cHFrVllyMkV4LTJCb2tMZWpHX0txN1VIQ3FJX05IZXlMMnNBT29iMnhCMXNrMS1ILThCRl9pQ25sejJzX3haUnE3dkdOSnJoWVBLU1ctTUI3V1VveWQ3Um55bUtUbjNTSk9QOTA?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-01T02:19:42.074Z",
-      "verifiedAt": "2026-12-01T02:19:42.074Z",
-      "expiresAt": "2026-12-04T02:19:42.074Z"
-    },
-    {
-      "id": "ca-6e6756859a413f3e2d7c",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Kitex Garments Hits 20% Upper Circuit on Order Shift Wisevoter",
-      "options": [
-        "BPSC plans 50th BCS results next week, 52nd circular on Dec 14-15 - Jagonews24",
-        "School Assembly News Headlines (28 November 2026): Top National, World, Business and Sports Updates - PW",
-        "Kitex Garments Hits 20% Upper Circuit on Order Shift - Wisevoter",
-        "46th BCS: Govt appoints 1,416 candidates to different cadres - Jagonews24"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZnBoRzQ4OEs3ZkJJcjhFdk8xYjk3VGNyWnY5U1otUkNTeW03VWZhVmdjTE56U2QxOHdoOThmYzFUcUJJMkFJM29rTnRRalNZYmZwVkxWUjIwYkI1OGhqQjJreXN3M08zMUc0TXNNMkY4M3Qwdk9HMk9pV2hLZ1FaRW1UcnBza2pQckp1SXBnMENPOXNEb1E?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-11-30T08:32:40.450Z",
-      "verifiedAt": "2026-11-30T08:32:40.450Z",
-      "expiresAt": "2026-12-03T08:32:40.450Z"
-    },
-    {
-      "id": "ca-219be9be0bac18b39bc4",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Gold prices hiked again: 22-carat hits Tk203,653 per bhori Jagonews24",
-      "options": [
-        "Sheikh Hasina returns: Impact on India and Bangladesh Explained - Utkarsh Classes",
-        "News & Editorials 28 November 2026 | UPSC Current Affairs - Drishti IAS",
-        "BB brings five institutions on board for default loan recovery - Jagonews24",
-        "Gold prices hiked again: 22-carat hits Tk203,653 per bhori - Jagonews24"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvNXEtZlpOa2RlRDlNMm9vRXFjLWhPYTllc3JRakFpV2xKaUJCMUdoN2kxWTEzc1dWRDJPMVp1Q050YXlfRHI0TEp4SDZWUERrYlU3VXZZQmpKY2F3N3c?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-11-30T08:32:40.450Z",
-      "verifiedAt": "2026-11-30T08:32:40.450Z",
-      "expiresAt": "2026-12-03T08:32:40.450Z"
-    },
-    {
-      "id": "ca-773dca854cc0d3a1c464",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: BPSC plans 50th BCS results next week, 52nd circular on Dec 14-15 Jagonews24",
-      "options": [
-        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express",
-        "BPSC plans 50th BCS results next week, 52nd circular on Dec 14-15 - Jagonews24",
-        "BB brings five institutions on board for default loan recovery - Jagonews24",
-        "School Assembly News Headlines (28 November 2026): Top National, World, Business and Sports Updates - PW"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50Nnl5dXVyWDlYU1dNNldJdmsxTzdUcm9wREtRWHhGQ0dHS3ZMbUxsVFRUelIwUmhGZVhEZ2xDMFo5VlF1LW45UWtRNzMxMGZrX1JUZm13ZmwxZ2ZYZjhj?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-11-30T08:32:40.450Z",
-      "verifiedAt": "2026-11-30T08:32:40.450Z",
-      "expiresAt": "2026-12-03T08:32:40.450Z"
-    },
-    {
-      "id": "ca-96ef2d9c0096cd8cd757",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Important Days in December 2026, National and International Days List Vajiram & Ravi",
-      "options": [
-        "BB brings five institutions on board for default loan recovery - Jagonews24",
-        "Important Days in December 2026, National and International Days List - Vajiram & Ravi",
-        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express",
-        "BPSC plans 50th BCS results next week, 52nd circular on Dec 14-15 - Jagonews24"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"world international current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWm1WVzZYVUFZSE9nNnZtWmRoVmlKNkZJRzdKWnJ6Q01kcVE2aXQ5dDFLVG9OUzFpdEFIS1FlMnIxV3JpYWtHSTM1bEphSVJXN2dPaDBzdEliOHFoWGFvRnlKV1NBSWFvMjJ4TnN3bGRGMUNTT2VIX1Q1U0NIMWE3Mw?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-11-30T08:32:40.450Z",
-      "verifiedAt": "2026-11-30T08:32:40.450Z",
-      "expiresAt": "2026-12-03T08:32:40.450Z"
-    },
-    {
-      "id": "ca-03f3cccad92c0b17a756",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: School Assembly News Headlines (28 November 2026): Top National, World, Business and Sports Updates PW",
-      "options": [
-        "School Assembly News Headlines (28 November 2026): Top National, World, Business and Sports Updates - PW",
-        "BB brings five institutions on board for default loan recovery - Jagonews24",
-        "Important Days in December 2026, National and International Days List - Vajiram & Ravi",
-        "BPSC plans 50th BCS results next week, 52nd circular on Dec 14-15 - Jagonews24"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"world international current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9palBMRDlEVzNObDg0dVV0M1RidXZISTdsb25ySVZ5c3dPZFp2cUI5ejRHT1FVa0RKV25ZN1dIYWkwZWt0V3FuUHRrNXhidklFVUFneWIxTDhiZXJsWGIxOE5ja3lPM002SmxvM3ROMWdZWS0tTTJ1ZVlKczIwMFE?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-11-30T08:32:40.450Z",
-      "verifiedAt": "2026-11-30T08:32:40.450Z",
-      "expiresAt": "2026-12-03T08:32:40.450Z"
-    },
-    {
-      "id": "ca-1c48f3a01a7d7ae29827",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Sheikh Hasina returns: Impact on India and Bangladesh Explained Utkarsh Classes",
-      "options": [
-        "46th BCS: Govt appoints 1,416 candidates to different cadres - Jagonews24",
-        "Sheikh Hasina returns: Impact on India and Bangladesh Explained - Utkarsh Classes",
-        "Gold prices hiked again: 22-carat hits Tk203,653 per bhori - Jagonews24",
-        "BPSC plans 50th BCS results next week, 52nd circular on Dec 14-15 - Jagonews24"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQY0JGSGhxRnJnUUNjQ29DXzQ5MHRwSHNFQkdNalBubU1udDdZRHBIeTdsekRnS05RekptVG5xeWZjNnk0QnpXWkgxTWhfUUh5d1Q0MU1JdDBMb2diNjBPVmhUOXljR1pFOFhwWVZnRkZsLWI4M195dFJ1ZXp4UUxRLW9BekgtSDlramNvX2ZCcDZ0cE5nMUM2bW1RUWt5UnVVc19YSi1jbkJXZmdHXzVfQUx4MTJRZ3NHaEFPWDJTd3RxUndMZ3hKRWVYTXZUWTZMVWxPSDYwQTU1bU5VUUkwUGdiN0Y0bTVNN0ZLS0xwc3didEdOSHRudVgtckx1SFAxaXphSw?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-11-30T08:32:40.450Z",
-      "verifiedAt": "2026-11-30T08:32:40.450Z",
-      "expiresAt": "2026-12-03T08:32:40.450Z"
     }
   ]
 }
