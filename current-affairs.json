@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-04T07:58:51.753Z",
-  "total": 17,
+  "updatedAt": "2026-12-04T20:55:30.179Z",
+  "total": 21,
   "questions": [
+    {
+      "id": "ca-6d491987543c581ed10b",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Eastern Libya Bars Bangladeshi Nationals at All Ports Wisevoter",
+      "options": [
+        "Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates - Careers360",
+        "Govt betraying people by raising fuel prices: Parwar - Jagonews24",
+        "Eastern Libya Bars Bangladeshi Nationals at All Ports - Wisevoter",
+        "Govt directs Kalema Tayyeba display in all institutional heads’ offices - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObm5Mek9TT0pnTW9nTC1VTGJzNDNScEg3VzdNZ05idmFiTmdCSXB4WWtsdGpFeGdKVzBYR05NcF9vNExkeHRKaTZHYkpaaWRQSVZRQmkySFA0c1RUNDBlVTJTNm9WYmlLbzJQcHZQNmxoam9lZ25QcG82cWlZN1FsZF9yc05sdG9hRzJITWVn?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-04T20:55:30.179Z",
+      "verifiedAt": "2026-12-04T20:55:30.179Z",
+      "expiresAt": "2026-12-07T20:55:30.179Z"
+    },
+    {
+      "id": "ca-12700e4ff404606ca05a",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Assam panel seeks shoot-at-sight orders along Bangladesh border Jagonews24",
+      "options": [
+        "Assam panel seeks shoot-at-sight orders along Bangladesh border - Jagonews24",
+        "Eastern Libya Bars Bangladeshi Nationals at All Ports - Wisevoter",
+        "Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates - Careers360",
+        "Ganga Treaty Nears Expiry as Renewal Talks Remain Unscheduled - GK Today"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWTWwyUlpiQWVYQ012ZjlYdl9XY2NDZWcySDE5WXJNRWpHdGdyX0diamNpbElRenR3VTlzMjdhUEV6WmYzY3VSRjQ3UzlSSlVsZGVvWEgxSmJjMDVxYVItalBjUmU?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-04T20:55:30.179Z",
+      "verifiedAt": "2026-12-04T20:55:30.179Z",
+      "expiresAt": "2026-12-07T20:55:30.179Z"
+    },
+    {
+      "id": "ca-de0e7fd8adb81b293e18",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Libya’s Benghazi-based government bans entry of Bangladeshis Jagonews24",
+      "options": [
+        "ADB approves $245m loan to modernise Bangladesh’s rail services - Jagonews24",
+        "Ganga Treaty Nears Expiry as Renewal Talks Remain Unscheduled - GK Today",
+        "Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates - Careers360",
+        "Libya’s Benghazi-based government bans entry of Bangladeshis - Jagonews24"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hUVM1S1djcVBkR1o0eS1uNDFVMDFJc1E3N1pRRUVXcmVvOEF2RDBacGhOaWtTZEhjY2p1RmRXS2ExME5Fa1Vyemp4TzBzV1ZKamltU0oyckxwWUtYUGtkb241WXI?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-04T20:55:30.179Z",
+      "verifiedAt": "2026-12-04T20:55:30.179Z",
+      "expiresAt": "2026-12-07T20:55:30.179Z"
+    },
+    {
+      "id": "ca-1c67cab8f626b2f67216",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates Careers360",
+      "options": [
+        "Assam panel seeks shoot-at-sight orders along Bangladesh border - Jagonews24",
+        "Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates - Careers360",
+        "Govt directs Kalema Tayyeba display in all institutional heads’ offices - Jagonews24",
+        "Ganga Treaty Nears Expiry as Renewal Talks Remain Unscheduled - GK Today"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"world international current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE92U2JWUGdMd1ZxLUZmMGluXzJqX3FKb2Q1OEVEVlllWXpraW91enkwaVFwcU5ob0pCU2lGZnpnaE5xRy1EeVkxWWVkNGJxeXJZbnJMcHdjQU1qR0xTZ3pBcXhpWWVQMUNoSThzRFhrMTU3UQ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-04T20:55:30.179Z",
+      "verifiedAt": "2026-12-04T20:55:30.179Z",
+      "expiresAt": "2026-12-07T20:55:30.179Z"
+    },
     {
       "id": "ca-ec89ec28262703128082",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: 62 killed in Indonesia in clashes linked to Papua independence: Police Jagonews24",
