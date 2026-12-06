@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-05T20:35:32.915Z",
-  "total": 21,
+  "updatedAt": "2026-12-06T07:41:23.446Z",
+  "total": 19,
   "questions": [
+    {
+      "id": "ca-6d9f32039c97bddaa3eb",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: No political appointments in banking sector: Finance Minister Jagonews24",
+      "options": [
+        "No political appointments in banking sector: Finance Minister - Jagonews24",
+        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express",
+        "India-Bangladesh Ganga Water Sharing Treaty - ClearIAS",
+        "Vested groups at home, abroad conspiring to create anarchy: PM - Jagonews24"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lLTJTSWpMSnFvcmttc28yOGtEREN3Rl9rTnI4dmwyT09nT2l2Sk81c3pFRkQwaGgyVUhqZzB4aEdUNEZVVUFkWHRkSHFwTG9Cbk5qWGo5aHdSZjl4Z0E?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-06T07:41:23.446Z",
+      "verifiedAt": "2026-12-06T07:41:23.446Z",
+      "expiresAt": "2026-12-09T07:41:23.446Z"
+    },
+    {
+      "id": "ca-997517209a891af650df",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution The Indian Express",
+      "options": [
+        "Assam panel seeks shoot-at-sight orders along Bangladesh border - Jagonews24",
+        "Christine Lagarde Named to Chair World Economic Forum - GK Today",
+        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express",
+        "PM vows to cut fuel, electricity prices when economy allows - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVEthZXlWZ3FOalBTOFBYY1BoX3RmU3NyTWc1dVJ1WFpaRHg4bV9Hck95NEVzamU3ek1pRjZJQVRfQjFobzlBRHR1UHRPeHd5eG1zVmduN2RVOVRjeDdFaXNMNFVHRUhDUF9rUDViWmNna1pDMV8zZ0NXVW81ZmNTeFR2VEQtMlEwMGRFYjA0MFBkM2JSY2FfVmwtRC12Q2FjOG9TZW5MWTZ4b2hzR1c2dVBCeGFIcHYta2M3S1kwOUNEd0tmT0ttYnFpQlpJRDRPSXV0TDdJUdIB3gFBVV95cUxNZE01UWtrSDBTT0gzUzd1UTVzLWNrdEs3MHU2S3hXOUxteTJLMk51SFdaYkZTcE94NVpvRUUyYUdydXlfRnlUTFlzUHQyaEJVdVdad3dXWVJLbGJSa0xQTVNnSFZ1MF80YW00WkRSeHVLb1dxZ3NLa2pnZHpEYTRubVltci1mOUd1V3VuM0RQUnNlRWhPak9DUjdHYVJpWjAwNGhGV0lrQ0pNODBuS1F2eDBBUk12LTJreEg3Y1U0dkdveTd2RkdBcmZ4c2R4emExc0FUaTdydmZmRlBxbWc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-06T07:41:23.446Z",
+      "verifiedAt": "2026-12-06T07:41:23.446Z",
+      "expiresAt": "2026-12-09T07:41:23.446Z"
+    },
     {
       "id": "ca-ff07957f9c1b8f19a04b",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Ensure security of land, people, Shafiqur tells govt Jagonews24",
@@ -307,78 +343,6 @@
       "createdAt": "2026-12-04T07:58:51.753Z",
       "verifiedAt": "2026-12-04T07:58:51.753Z",
       "expiresAt": "2026-12-07T07:58:51.753Z"
-    },
-    {
-      "id": "ca-1e7c640fa8691b9c347e",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India, Bangladesh Hold 6th Joint Boundary Conference in New Delhi Utkarsh Classes",
-      "options": [
-        "$350mn ADB package to support education for 21 million Bangladesh students - bdnews24.com",
-        "India, Bangladesh Hold 6th Joint Boundary Conference in New Delhi - Utkarsh Classes",
-        "News & Editorials 28 November 2026 | UPSC Current Affairs - Drishti IAS",
-        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcklkSmtvcXp4S2VYa1IwTDFnODY0d3U3b1pvcy1NTWZCTml4NGd6dWozZm01V2xqTU53STdNRUJKcFlzZ3BvYV9WS3QwWnhjTzF6RkdWbGJiZHFiODkxWDFxLTFOVTFtbjVBanhNR3d1NlBSek1QcWFvUFhxLWRlZ190enU0R2E2SFQweERWNnhFeGpBT193VWxnMHlyTXBnczJjNWFRdGUxMnVDSkd2c2o3bzZwNFYwbFFmak15YTZtUnRXSEhhS2FEYWVMQQ?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-03T07:35:01.246Z",
-      "verifiedAt": "2026-12-03T07:35:01.246Z",
-      "expiresAt": "2026-12-06T07:35:01.246Z"
-    },
-    {
-      "id": "ca-20cd2710fcde484ae881",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: $350mn ADB package to support education for 21 million Bangladesh students bdnews24.com",
-      "options": [
-        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express",
-        "$350mn ADB package to support education for 21 million Bangladesh students - bdnews24.com",
-        "Ganga Treaty Nears Expiry as Renewal Talks Remain Unscheduled - GK Today",
-        "News & Editorials 28 November 2026 | UPSC Current Affairs - Drishti IAS"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4R01fS2hSSjNDXzRYblFXclhKVGp0YzV3ZnNvTVpOUGdEbEJReFUzbHhwQ203RUJkVTlrcWhVR19kSl9PbGpjMmo4Q1lVVDFZbUpr?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-03T07:35:01.246Z",
-      "verifiedAt": "2026-12-03T07:35:01.246Z",
-      "expiresAt": "2026-12-06T07:35:01.246Z"
-    },
-    {
-      "id": "ca-997517209a891af650df",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution The Indian Express",
-      "options": [
-        "India, Bangladesh Hold 6th Joint Boundary Conference in New Delhi - Utkarsh Classes",
-        "Ganga Treaty Nears Expiry as Renewal Talks Remain Unscheduled - GK Today",
-        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express",
-        "$350mn ADB package to support education for 21 million Bangladesh students - bdnews24.com"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVEthZXlWZ3FOalBTOFBYY1BoX3RmU3NyTWc1dVJ1WFpaRHg4bV9Hck95NEVzamU3ek1pRjZJQVRfQjFobzlBRHR1UHRPeHd5eG1zVmduN2RVOVRjeDdFaXNMNFVHRUhDUF9rUDViWmNna1pDMV8zZ0NXVW81ZmNTeFR2VEQtMlEwMGRFYjA0MFBkM2JSY2FfVmwtRC12Q2FjOG9TZW5MWTZ4b2hzR1c2dVBCeGFIcHYta2M3S1kwOUNEd0tmT0ttYnFpQlpJRDRPSXV0TDdJUdIB3gFBVV95cUxNZE01UWtrSDBTT0gzUzd1UTVzLWNrdEs3MHU2S3hXOUxteTJLMk51SFdaYkZTcE94NVpvRUUyYUdydXlfRnlUTFlzUHQyaEJVdVdad3dXWVJLbGJSa0xQTVNnSFZ1MF80YW00WkRSeHVLb1dxZ3NLa2pnZHpEYTRubVltci1mOUd1V3VuM0RQUnNlRWhPak9DUjdHYVJpWjAwNGhGV0lrQ0pNODBuS1F2eDBBUk12LTJreEg3Y1U0dkdveTd2RkdBcmZ4c2R4emExc0FUaTdydmZmRlBxbWc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-03T07:35:01.246Z",
-      "verifiedAt": "2026-12-03T07:35:01.246Z",
-      "expiresAt": "2026-12-06T07:35:01.246Z"
-    },
-    {
-      "id": "ca-62566ee926dac6eed2e8",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: News & Editorials 28 November 2026 | UPSC Current Affairs Drishti IAS",
-      "options": [
-        "India, Bangladesh Hold 6th Joint Boundary Conference in New Delhi - Utkarsh Classes",
-        "$350mn ADB package to support education for 21 million Bangladesh students - bdnews24.com",
-        "School Assembly News Headlines (28 November 2026): Top National, World, Business and Sports Updates - PW",
-        "News & Editorials 28 November 2026 | UPSC Current Affairs - Drishti IAS"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUU0xX1lfRFpLYl9BVmc3WDZKZkxYbnhZa3NwU1FJekRtam15elljdWNLdldSemlTMjk3UzVmY2M4dFBJV1NTR1BxVTNnNlYwMTFvclV3a0ZySHhWYUFVNFo5eGxnN01odk5DZm1iOUYwVHg2ZXhDdVNjc1dlb25uVllOOW45dXNYYVpVOWFiTkF5S0hKa2JLZUpR?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-03T07:35:01.246Z",
-      "verifiedAt": "2026-12-03T07:35:01.246Z",
-      "expiresAt": "2026-12-06T07:35:01.246Z"
     }
   ]
 }
