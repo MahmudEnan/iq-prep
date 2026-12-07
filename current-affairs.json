@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-06T20:36:37.019Z",
-  "total": 23,
+  "updatedAt": "2026-12-07T08:23:24.450Z",
+  "total": 18,
   "questions": [
+    {
+      "id": "ca-9be0b459a60f7d0d47ac",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh GK Today",
+      "options": [
+        "No political appointments in banking sector: Finance Minister - Jagonews24",
+        "School assembly news headlines today- December 7: Top national, sports and world news curated for you - India Today",
+        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today",
+        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWROUTlDME9qSjNSVXNzak1xU0RsdTZpejNFUE9RczBNVG1ENkFlZkczTUd2Q0tRczhfY2lSSUV6WXdGTmZyd0dEYWVyTm1mTDRxeWJxcW5hRG1DdFJJdmk4X0VSa2YtVDZtQnJzSlBwZ0pvbmREVDNMWk5XWDdGOFJfdWkxT0Q5ZlFCUjJsc2VmS2szTGQ4bFhHazJ1M0czV095RlZn?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-07T08:23:24.450Z",
+      "verifiedAt": "2026-12-07T08:23:24.450Z",
+      "expiresAt": "2026-12-10T08:23:24.450Z"
+    },
+    {
+      "id": "ca-4f0c1f1f9cd37531990d",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: School assembly news headlines today- December 7: Top national, sports and world news curated for you India Today",
+      "options": [
+        "No political appointments in banking sector: Finance Minister - Jagonews24",
+        "School assembly news headlines today- December 7: Top national, sports and world news curated for you - India Today",
+        "Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates - Careers360",
+        "PM vows to cut fuel, electricity prices when economy allows - Jagonews24"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"world international current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaFVTRTZNbWhCT3VyOEIwVU8tVTVJdzc2ZzUzREZXaEhxUURCaVRKNWFMb1dqNkl0dlZuR01xd3VJOTdZWnVDLXhhcDY5VXN4ZDhsbjFLRzR3QWR4Qjhpb1I2WTVITHBiWWF3M2VZb3lTZ21scG1BQTVwdnNBWUxqMVNDaWpGVW1rdGZBTFJXbkFNM0x2N2paYUhkRFRkb1VoUHQ1aGZwVlBhMHNwOUhVeFo2cThQSGk3ZFFGYkktODMxbmJxT2NUWVRqeFlnYXdDTjV3MnN6M3JuQXVPTTJXd1ZIQ2dEUQ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-07T08:23:24.450Z",
+      "verifiedAt": "2026-12-07T08:23:24.450Z",
+      "expiresAt": "2026-12-10T08:23:24.450Z"
+    },
+    {
+      "id": "ca-6b1e34bbb65eaf98b03e",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India-Bangladesh Ganga Water Sharing Treaty ClearIAS",
+      "options": [
+        "Ensure security of land, people, Shafiqur tells govt - Jagonews24",
+        "India-Bangladesh Ganga Water Sharing Treaty - ClearIAS",
+        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi",
+        "Govt won’t tolerate terrorism, says Humaiun over CHT attack - Jagonews24"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13cnRYVG5sY0E0cm1BQWlmWGxhcXliMC1ZeHVwSlpyREhlbk1yOXZDRzhGSUdFYmpaOHRPUnBqNzNZZ0tqR24zb2pMc0tZdFk1WllkZjFIT1l5SkZicHBCOHZMQkZCc09zZHduM3JLaEV0bW1USldpMw?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-07T08:23:24.450Z",
+      "verifiedAt": "2026-12-07T08:23:24.450Z",
+      "expiresAt": "2026-12-10T08:23:24.450Z"
+    },
     {
       "id": "ca-a57a97190684d6d90759",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Govt won’t tolerate terrorism, says Humaiun over CHT attack Jagonews24",
@@ -271,150 +325,6 @@
       "createdAt": "2026-12-04T20:55:30.179Z",
       "verifiedAt": "2026-12-04T20:55:30.179Z",
       "expiresAt": "2026-12-07T20:55:30.179Z"
-    },
-    {
-      "id": "ca-ec89ec28262703128082",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: 62 killed in Indonesia in clashes linked to Papua independence: Police Jagonews24",
-      "options": [
-        "ADB approves $245m loan to modernise Bangladesh’s rail services - Jagonews24",
-        "62 killed in Indonesia in clashes linked to Papua independence: Police - Jagonews24",
-        "ADB approves $100m loan for Bangladesh’s agriculture sector - Jagonews24",
-        "Govt directs Kalema Tayyeba display in all institutional heads’ offices - Jagonews24"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80eUdBSzNvR3JmLVJRUWkybU5PWGlPbmNneGp5T3loWWkwYnBJVTBYRXVHWmRsZThHN2Npam9DbWI1a21vdzJzblBJT25Vbl9nSU5mbElXRzB3WFRvSEJzdDBOUWk?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-04T07:58:51.753Z",
-      "verifiedAt": "2026-12-04T07:58:51.753Z",
-      "expiresAt": "2026-12-07T07:58:51.753Z"
-    },
-    {
-      "id": "ca-36cec92e2d50e161ca1c",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Little Andaman to Host World Surf League Events in 2027 GK Today",
-      "options": [
-        "Little Andaman to Host World Surf League Events in 2027 - GK Today",
-        "ADB approves $245m loan to modernise Bangladesh’s rail services - Jagonews24",
-        "News & Editorials 28 November 2026 | UPSC Current Affairs - Drishti IAS",
-        "Bangladesh Pavilion Showcases Goods at MIBS 2026 - Wisevoter"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"world international current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRmdkcHVQVklfanNQdjhieXJ2akZhdGRqcDFFclE1a0hBeXlpQ2dHV1pLeGlSQkowSmpqR3U0d01lTjNUV3hod1JLZFRzaVphUlBidW1sUy1EUk5lWmkwX2UzNEkxWkUxcWNfZ2M4X3pCOXFzY1Vub3lxVHhaS013SWl6QjYxQQ?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-04T07:58:51.753Z",
-      "verifiedAt": "2026-12-04T07:58:51.753Z",
-      "expiresAt": "2026-12-07T07:58:51.753Z"
-    },
-    {
-      "id": "ca-2f350e7c5ca6963d830b",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: ADB approves $245m loan to modernise Bangladesh’s rail services Jagonews24",
-      "options": [
-        "Little Andaman to Host World Surf League Events in 2027 - GK Today",
-        "Bangladesh Pavilion Showcases Goods at MIBS 2026 - Wisevoter",
-        "ADB approves $245m loan to modernise Bangladesh’s rail services - Jagonews24",
-        "ADB approves $100m loan for Bangladesh’s agriculture sector - Jagonews24"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jTUt4eGswNXlkZjJuLUc0WFdvSkIyZE9ybWk3UVpORWdWSE4tOUZ0SXQ3TDZpeXg5VmJxV01sZmxJZFVkQXhnUnRiNjIwYWVqVTBaejdTX0xYRi0xVXc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-04T07:58:51.753Z",
-      "verifiedAt": "2026-12-04T07:58:51.753Z",
-      "expiresAt": "2026-12-07T07:58:51.753Z"
-    },
-    {
-      "id": "ca-34775bec12b77d98d4fa",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh Pavilion Showcases Goods at MIBS 2026 Wisevoter",
-      "options": [
-        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express",
-        "Bangladesh Pavilion Showcases Goods at MIBS 2026 - Wisevoter",
-        "Major Events of 2026 | Pop Culture, Current Events, News, & Timeline - Britannica",
-        "62 killed in Indonesia in clashes linked to Papua independence: Police - Jagonews24"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdV9MY0VBT0FsODRINUdHallOd19DRHRDQUZROU5hZDMzUFBaNDBVQjN4a2ZPRnJfUzZuaGo2R25NMW9KYVhCbDRsc08ySWpZLTJKZ2RkRGZPNVRhNFV1dUxacldveGdhVVpqWEd5VXYtamlNY3d5SENmejljZjZzdHlKcWtBRnlK?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-04T07:58:51.753Z",
-      "verifiedAt": "2026-12-04T07:58:51.753Z",
-      "expiresAt": "2026-12-07T07:58:51.753Z"
-    },
-    {
-      "id": "ca-6b1e34bbb65eaf98b03e",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India-Bangladesh Ganga Water Sharing Treaty ClearIAS",
-      "options": [
-        "India-Bangladesh Ganga Water Sharing Treaty - ClearIAS",
-        "News & Editorials 28 November 2026 | UPSC Current Affairs - Drishti IAS",
-        "Govt directs Kalema Tayyeba display in all institutional heads’ offices - Jagonews24",
-        "Govt regularises jobs of 206 college professors - Jagonews24"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13cnRYVG5sY0E0cm1BQWlmWGxhcXliMC1ZeHVwSlpyREhlbk1yOXZDRzhGSUdFYmpaOHRPUnBqNzNZZ0tqR24zb2pMc0tZdFk1WllkZjFIT1l5SkZicHBCOHZMQkZCc09zZHduM3JLaEV0bW1USldpMw?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-04T07:58:51.753Z",
-      "verifiedAt": "2026-12-04T07:58:51.753Z",
-      "expiresAt": "2026-12-07T07:58:51.753Z"
-    },
-    {
-      "id": "ca-d4cfe6663f59320a955e",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Govt regularises jobs of 206 college professors Jagonews24",
-      "options": [
-        "62 killed in Indonesia in clashes linked to Papua independence: Police - Jagonews24",
-        "Little Andaman to Host World Surf League Events in 2027 - GK Today",
-        "$350mn ADB package to support education for 21 million Bangladesh students - bdnews24.com",
-        "Govt regularises jobs of 206 college professors - Jagonews24"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZanFHRm1fbl9Ca2F1UVRaVGhTOFNud0dIUkEtZjlHTXVfSThTM05YOXQzWExoOVJ1VW5WMXZqM0N4b3IwRjFFVW5xbkcwbHAyTDRfLXgwYmYxR1RMRWFJ?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-04T07:58:51.753Z",
-      "verifiedAt": "2026-12-04T07:58:51.753Z",
-      "expiresAt": "2026-12-07T07:58:51.753Z"
-    },
-    {
-      "id": "ca-92b16129c7aa3165a689",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Govt directs Kalema Tayyeba display in all institutional heads’ offices Jagonews24",
-      "options": [
-        "Govt directs Kalema Tayyeba display in all institutional heads’ offices - Jagonews24",
-        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express",
-        "Govt regularises jobs of 206 college professors - Jagonews24",
-        "62 killed in Indonesia in clashes linked to Papua independence: Police - Jagonews24"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hckRIREYyMTlUaDBYSG1QeTNRYVpxTHZSZHRrOEJWSm1saFREczhRWXJYRV9lWk9PX2FuTVJYREozTlQ3VUJnOVdQZWlVWUZ0UktlV0I3QTZra2pXemc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-04T07:58:51.753Z",
-      "verifiedAt": "2026-12-04T07:58:51.753Z",
-      "expiresAt": "2026-12-07T07:58:51.753Z"
-    },
-    {
-      "id": "ca-73533c68fb41538895fb",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Govt betraying people by raising fuel prices: Parwar Jagonews24",
-      "options": [
-        "Major Events of 2026 | Pop Culture, Current Events, News, & Timeline - Britannica",
-        "ADB approves $245m loan to modernise Bangladesh’s rail services - Jagonews24",
-        "62 killed in Indonesia in clashes linked to Papua independence: Police - Jagonews24",
-        "Govt betraying people by raising fuel prices: Parwar - Jagonews24"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WcGhTVnpYVzZwTW5ac2kwbTlXbUJfalI4cFRZT1ZldGtsN3FoVjIyb2xBWU4tZ2FJRDVISm1sWUoySnF5WWRvdEdfaWozb3NWTGhZbHhURWNRdl8za0E?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-04T07:58:51.753Z",
-      "verifiedAt": "2026-12-04T07:58:51.753Z",
-      "expiresAt": "2026-12-07T07:58:51.753Z"
     }
   ]
 }
