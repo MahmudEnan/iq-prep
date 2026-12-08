@@ -1,7 +1,133 @@
 {
-  "updatedAt": "2026-12-08T02:09:41.203Z",
-  "total": 19,
+  "updatedAt": "2026-12-08T18:37:51.529Z",
+  "total": 26,
   "questions": [
+    {
+      "id": "ca-6ef0bf580df91da4ec00",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Top three girls in annual exams to get bicycles: Mahdi Amin Jagonews24",
+      "options": [
+        "Top three girls in annual exams to get bicycles: Mahdi Amin - Jagonews24",
+        "Family awaits return of driver abducted by KNF - The Daily Star",
+        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today",
+        "Hasina not coming back to Bangladesh, says Dr Zahed - Jagonews24"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85UUF0WURHSURuYXNfdWo0U3RMYmp3U05kMDhvR3FLX0VKc1RXNlFqZFl1QmdkSVk4a2Z3OE1jaWRWdm41d0MtM3FXWV9zZ3FKU1FEdVY0dkVZaG85QVlN?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-08T18:37:51.529Z",
+      "verifiedAt": "2026-12-08T18:37:51.529Z",
+      "expiresAt": "2026-12-11T18:37:51.529Z"
+    },
+    {
+      "id": "ca-ea9bd1ba456b2e8ef32e",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Govt allowed Indian envoy to hold meetings at ministries: Nahid Jagonews24",
+      "options": [
+        "Govt allowed Indian envoy to hold meetings at ministries: Nahid - Jagonews24",
+        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today",
+        "3rd HSIA terminal set for operation as Bangladesh, Japan reach deal: Minister - Jagonews24",
+        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4MFoxVkhuRzk3YlJKYWJqZFR6MGFUNGxFWng2cTN5eV84QmRzRTRNMUVfLVp1bGc2QVRidEpOaUZLUHJvR2xPdzZUTTlETUtwVXViWEFyeVZzdUtBMVE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-08T18:37:51.529Z",
+      "verifiedAt": "2026-12-08T18:37:51.529Z",
+      "expiresAt": "2026-12-11T18:37:51.529Z"
+    },
+    {
+      "id": "ca-ea1b0b326d5d603fe7e0",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh condemns attack on workers' camp in Pakistan Jagonews24",
+      "options": [
+        "UK to ban under-16s from social media from May 2027 - Jagonews24",
+        "India-Bangladesh Ganga Water Sharing Treaty - ClearIAS",
+        "Bangladesh condemns attack on workers' camp in Pakistan - Jagonews24",
+        "3rd HSIA terminal set for operation as Bangladesh, Japan reach deal: Minister - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LRW1Xb2hPN2FRZlFaMzkzZzRMWWVmNWZ2bllldF92ZEdYWkhCU0tvdE9ySF9scHJFVEtLYVBCbERQQTNITXVhc0ZDYnNOTG5LQ1VReUtraktza2lxLWc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-08T18:37:51.529Z",
+      "verifiedAt": "2026-12-08T18:37:51.529Z",
+      "expiresAt": "2026-12-11T18:37:51.529Z"
+    },
+    {
+      "id": "ca-41b693ffe3055f531669",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: 3rd HSIA terminal set for operation as Bangladesh, Japan reach deal: Minister Jagonews24",
+      "options": [
+        "Bangladesh condemns attack on workers' camp in Pakistan - Jagonews24",
+        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today",
+        "India-Bangladesh Ganga Water Sharing Treaty - ClearIAS",
+        "3rd HSIA terminal set for operation as Bangladesh, Japan reach deal: Minister - Jagonews24"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tb3Y1M1N1M3h5UWpuZGZrZVhYeHczb29CSFBRTWh5ZHBQS3MwR1MteVZ1SHhsU3c1U293Vnl3NXdHakxnN2NKbGVLMm1XT0hTZy1lLTJFM182Rm4xaFE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-08T18:37:51.529Z",
+      "verifiedAt": "2026-12-08T18:37:51.529Z",
+      "expiresAt": "2026-12-11T18:37:51.529Z"
+    },
+    {
+      "id": "ca-4a434cef45d898124898",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: UK to ban under-16s from social media from May 2027 Jagonews24",
+      "options": [
+        "Family awaits return of driver abducted by KNF - The Daily Star",
+        "UK to ban under-16s from social media from May 2027 - Jagonews24",
+        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today",
+        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4T1h3NURKWi1IVUU0OWNfMlA3bE9jNkRvS01OWDM3eHdITF9NT0pvLWN4bjZlWVFXYmdsWGhTcmtudzVieUJpb0FWYktLc3oxSWgxbTYxTHBBbWs3ZGc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-08T18:37:51.529Z",
+      "verifiedAt": "2026-12-08T18:37:51.529Z",
+      "expiresAt": "2026-12-11T18:37:51.529Z"
+    },
+    {
+      "id": "ca-28253a3b0e8b398b06cd",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Hasina not coming back to Bangladesh, says Dr Zahed Jagonews24",
+      "options": [
+        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi",
+        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today",
+        "Bangladesh condemns attack on workers' camp in Pakistan - Jagonews24",
+        "Hasina not coming back to Bangladesh, says Dr Zahed - Jagonews24"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11OW50TjVodUJyS3RNN1QwNGxwSU51X1c5SzROMl84RVcwVl9Sa085ZTFIeVpzLVUteXV3d3d4S1RBT1REWmtCUTlvbk1LZ2hrd3ItcC16R2poYWRtZ3c?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-08T18:37:51.529Z",
+      "verifiedAt": "2026-12-08T18:37:51.529Z",
+      "expiresAt": "2026-12-11T18:37:51.529Z"
+    },
+    {
+      "id": "ca-7758837198fa6bfddf9f",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Family awaits return of driver abducted by KNF The Daily Star",
+      "options": [
+        "Bangladesh condemns attack on workers' camp in Pakistan - Jagonews24",
+        "Family awaits return of driver abducted by KNF - The Daily Star",
+        "3rd HSIA terminal set for operation as Bangladesh, Japan reach deal: Minister - Jagonews24",
+        "Govt allowed Indian envoy to hold meetings at ministries: Nahid - Jagonews24"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUzVzQmttNnlER0xLRDlPS0RWMmwxaTFoMk9BY0RTZFQ0RTItaEVoUjc2ZXpFLWtUR2dhcWVLVUVYanFrbXZXRXN1OEtvNm8wWW1UQXRHeWIxMldtRnFWWExuRkRWLTBHLUtoZHVwWm01RzB4bllXaEVuV0hwcWY3bHEzaHFCUFJUYWZlMWx0di14SzkwY3E5TEw3VWlWVUhtd0s3T0xB?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-08T18:37:51.529Z",
+      "verifiedAt": "2026-12-08T18:37:51.529Z",
+      "expiresAt": "2026-12-11T18:37:51.529Z"
+    },
     {
       "id": "ca-567581c70e541e75333f",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Protect native fish: HC orders destruction of invasive sucker fish in Dhaka waterbodies The Daily Star",
