@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-07T08:23:24.450Z",
-  "total": 18,
+  "updatedAt": "2026-12-08T02:09:41.203Z",
+  "total": 19,
   "questions": [
+    {
+      "id": "ca-567581c70e541e75333f",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Protect native fish: HC orders destruction of invasive sucker fish in Dhaka waterbodies The Daily Star",
+      "options": [
+        "Protect native fish: HC orders destruction of invasive sucker fish in Dhaka waterbodies - The Daily Star",
+        "School assembly news headlines today- December 7: Top national, sports and world news curated for you - India Today",
+        "KNF Attack in Chittagong Hill Tracts | 3 BGB men killed in KNF ambush - The Daily Star",
+        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaEFTLWhLVDFEUFA4enFfNzJ2RXgyUXY2ZHJRMmFTbmktN1F2a2phT1hOcE5LcjY2WXphS3ZOU0xpazN3UFh5UTN1NGRnMVdWdDktNXZpVG5uU0QzU3NaWkw2c1FmUkhyT2VDUDlyc0JFM0o1QlpJSk1kOUpNMHhKZ3JyQV9jY1MyOG9CalNtcm9mYnhMWU51bnFXNmZ0RXdPeENoTlJSQnY1RXFJR29teng5UXdGOWFBMTNTTmw5M2laOW92emRUeTE5STlNNnd6NmtyMFBB?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-08T02:09:41.203Z",
+      "verifiedAt": "2026-12-08T02:09:41.203Z",
+      "expiresAt": "2026-12-11T02:09:41.203Z"
+    },
+    {
+      "id": "ca-131e51340fbbbc2e4d76",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: July Uprising unity Bangladesh’s backbone, won’t tolerate any attack: Humaiun Jagonews24",
+      "options": [
+        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi",
+        "KNF Attack in Chittagong Hill Tracts | 3 BGB men killed in KNF ambush - The Daily Star",
+        "Govt won’t tolerate terrorism, says Humaiun over CHT attack - Jagonews24",
+        "July Uprising unity Bangladesh’s backbone, won’t tolerate any attack: Humaiun - Jagonews24"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PeUdmdGVVTTN1MWJ3Yk80MGE3VUU4S3FqQkxwa21WRGE0ZWdGdHVGTEFBbF9QazhHUkMyYy1hOG44MTVTWDdVZHQ1dnhCa2xwXzZ2SW5DR09WbFRuLUE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-08T02:09:41.203Z",
+      "verifiedAt": "2026-12-08T02:09:41.203Z",
+      "expiresAt": "2026-12-11T02:09:41.203Z"
+    },
+    {
+      "id": "ca-1d74685fef564a76442b",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Nipah virus alert issued in southern India after new infections Jagonews24",
+      "options": [
+        "July Uprising unity Bangladesh’s backbone, won’t tolerate any attack: Humaiun - Jagonews24",
+        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi",
+        "Nipah virus alert issued in southern India after new infections - Jagonews24",
+        "Govt won’t tolerate terrorism, says Humaiun over CHT attack - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuRktwLUkxUzFjelNRcHpSZ05vamo3RnVMWEVaUHAyQ0RGWEtRTzFUZkI2N3F5UENwcDF2dGpNZzAyRXJPYU5nSVotcXBfclZaUklMYkFxMzFaX2Q1Z1VoRm1NWk0?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-08T02:09:41.203Z",
+      "verifiedAt": "2026-12-08T02:09:41.203Z",
+      "expiresAt": "2026-12-11T02:09:41.203Z"
+    },
+    {
+      "id": "ca-d7702f6d8c49c20e91ec",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: KNF Attack in Chittagong Hill Tracts | 3 BGB men killed in KNF ambush The Daily Star",
+      "options": [
+        "School assembly news headlines today- December 7: Top national, sports and world news curated for you - India Today",
+        "KNF Attack in Chittagong Hill Tracts | 3 BGB men killed in KNF ambush - The Daily Star",
+        "India-Bangladesh Ganga Water Sharing Treaty - ClearIAS",
+        "Nipah virus alert issued in southern India after new infections - Jagonews24"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSExRRkcxOVdKUFFhbkNjcVIzb0lWTWd4Wm5KUFViRnpKSUIzZENGNlBrdzBqMEdtdnJhUG5BbEZWaW9JY0NwNjF2bmpIVWlwZWVoWjcyZ0w5OGN3dkZ2MmdXOUVXX1FWNHMwQ2RxUkQ5MS1nWkpXSHJhT0l5eTRMQ2J4V2VQbHRaX3dzcl8zWUQxUQ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-08T02:09:41.203Z",
+      "verifiedAt": "2026-12-08T02:09:41.203Z",
+      "expiresAt": "2026-12-11T02:09:41.203Z"
+    },
+    {
+      "id": "ca-1c67cab8f626b2f67216",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates Careers360",
+      "options": [
+        "Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates - Careers360",
+        "India-Bangladesh Ganga Water Sharing Treaty - ClearIAS",
+        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi",
+        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"world international current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE92U2JWUGdMd1ZxLUZmMGluXzJqX3FKb2Q1OEVEVlllWXpraW91enkwaVFwcU5ob0pCU2lGZnpnaE5xRy1EeVkxWWVkNGJxeXJZbnJMcHdjQU1qR0xTZ3pBcXhpWWVQMUNoSThzRFhrMTU3UQ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-08T02:09:41.203Z",
+      "verifiedAt": "2026-12-08T02:09:41.203Z",
+      "expiresAt": "2026-12-11T02:09:41.203Z"
+    },
     {
       "id": "ca-9be0b459a60f7d0d47ac",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh GK Today",
@@ -253,78 +343,6 @@
       "createdAt": "2026-12-05T20:35:32.915Z",
       "verifiedAt": "2026-12-05T20:35:32.915Z",
       "expiresAt": "2026-12-08T20:35:32.915Z"
-    },
-    {
-      "id": "ca-6d491987543c581ed10b",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Eastern Libya Bars Bangladeshi Nationals at All Ports Wisevoter",
-      "options": [
-        "Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates - Careers360",
-        "Govt betraying people by raising fuel prices: Parwar - Jagonews24",
-        "Eastern Libya Bars Bangladeshi Nationals at All Ports - Wisevoter",
-        "Govt directs Kalema Tayyeba display in all institutional heads’ offices - Jagonews24"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObm5Mek9TT0pnTW9nTC1VTGJzNDNScEg3VzdNZ05idmFiTmdCSXB4WWtsdGpFeGdKVzBYR05NcF9vNExkeHRKaTZHYkpaaWRQSVZRQmkySFA0c1RUNDBlVTJTNm9WYmlLbzJQcHZQNmxoam9lZ25QcG82cWlZN1FsZF9yc05sdG9hRzJITWVn?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-04T20:55:30.179Z",
-      "verifiedAt": "2026-12-04T20:55:30.179Z",
-      "expiresAt": "2026-12-07T20:55:30.179Z"
-    },
-    {
-      "id": "ca-12700e4ff404606ca05a",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Assam panel seeks shoot-at-sight orders along Bangladesh border Jagonews24",
-      "options": [
-        "Assam panel seeks shoot-at-sight orders along Bangladesh border - Jagonews24",
-        "Eastern Libya Bars Bangladeshi Nationals at All Ports - Wisevoter",
-        "Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates - Careers360",
-        "Ganga Treaty Nears Expiry as Renewal Talks Remain Unscheduled - GK Today"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWTWwyUlpiQWVYQ012ZjlYdl9XY2NDZWcySDE5WXJNRWpHdGdyX0diamNpbElRenR3VTlzMjdhUEV6WmYzY3VSRjQ3UzlSSlVsZGVvWEgxSmJjMDVxYVItalBjUmU?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-04T20:55:30.179Z",
-      "verifiedAt": "2026-12-04T20:55:30.179Z",
-      "expiresAt": "2026-12-07T20:55:30.179Z"
-    },
-    {
-      "id": "ca-de0e7fd8adb81b293e18",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Libya’s Benghazi-based government bans entry of Bangladeshis Jagonews24",
-      "options": [
-        "ADB approves $245m loan to modernise Bangladesh’s rail services - Jagonews24",
-        "Ganga Treaty Nears Expiry as Renewal Talks Remain Unscheduled - GK Today",
-        "Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates - Careers360",
-        "Libya’s Benghazi-based government bans entry of Bangladeshis - Jagonews24"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hUVM1S1djcVBkR1o0eS1uNDFVMDFJc1E3N1pRRUVXcmVvOEF2RDBacGhOaWtTZEhjY2p1RmRXS2ExME5Fa1Vyemp4TzBzV1ZKamltU0oyckxwWUtYUGtkb241WXI?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-04T20:55:30.179Z",
-      "verifiedAt": "2026-12-04T20:55:30.179Z",
-      "expiresAt": "2026-12-07T20:55:30.179Z"
-    },
-    {
-      "id": "ca-1c67cab8f626b2f67216",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates Careers360",
-      "options": [
-        "Assam panel seeks shoot-at-sight orders along Bangladesh border - Jagonews24",
-        "Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates - Careers360",
-        "Govt directs Kalema Tayyeba display in all institutional heads’ offices - Jagonews24",
-        "Ganga Treaty Nears Expiry as Renewal Talks Remain Unscheduled - GK Today"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"world international current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE92U2JWUGdMd1ZxLUZmMGluXzJqX3FKb2Q1OEVEVlllWXpraW91enkwaVFwcU5ob0pCU2lGZnpnaE5xRy1EeVkxWWVkNGJxeXJZbnJMcHdjQU1qR0xTZ3pBcXhpWWVQMUNoSThzRFhrMTU3UQ?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-04T20:55:30.179Z",
-      "verifiedAt": "2026-12-04T20:55:30.179Z",
-      "expiresAt": "2026-12-07T20:55:30.179Z"
     }
   ]
 }
