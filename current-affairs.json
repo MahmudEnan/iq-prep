@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-08T18:37:51.529Z",
-  "total": 26,
+  "updatedAt": "2026-12-09T11:33:49.764Z",
+  "total": 22,
   "questions": [
+    {
+      "id": "ca-6f61ed51516fc66ce3c2",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: South Africa Sweeps Bangladesh 3-0 as Stubbs Gains in ICC ODI Rankings Wisevoter",
+      "options": [
+        "Family awaits return of driver abducted by KNF - The Daily Star",
+        "South Africa Sweeps Bangladesh 3-0 as Stubbs Gains in ICC ODI Rankings - Wisevoter",
+        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi",
+        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZUN2Y3Y0RnhLc0pXNFl4SXI3WXNyS2pDekpMeFlRc1RjZEdrNWh4dXNhNHQxR2Z1RExtUjVhWnJ6bFBqc1pVMEVzcTk5Tjh0TmpEOG9LLW9LWDdMdWFPWjJjMnVBelhjVnl0Ujk0TUR3dlZTdlFuejhvV3JvZ3JpQ0tpd0ZTR1dTczlR?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-09T11:33:49.764Z",
+      "verifiedAt": "2026-12-09T11:33:49.764Z",
+      "expiresAt": "2026-12-12T11:33:49.764Z"
+    },
+    {
+      "id": "ca-91516b0e1e8662a71b26",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Islami Bank crisis needs political settlement, neutral board: Ahsan Mansur Jagonews24",
+      "options": [
+        "Islami Bank crisis needs political settlement, neutral board: Ahsan Mansur - Jagonews24",
+        "India-Bangladesh Ganga Water Sharing Treaty - ClearIAS",
+        "Bangladesh condemns attack on workers' camp in Pakistan - Jagonews24",
+        "South Africa Sweeps Bangladesh 3-0 as Stubbs Gains in ICC ODI Rankings - Wisevoter"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zSTRHZy1aMGNWOUNoci1IeHVTZ2tyS1hud3dDaV9OeVZsdUlBcEpuZlZkVmZKNkpqRVBkM3o5djRlQTE4clVkd2EtYnhuQ2F1TXE1U3VMel9nQ1lRbGc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-09T11:33:49.764Z",
+      "verifiedAt": "2026-12-09T11:33:49.764Z",
+      "expiresAt": "2026-12-12T11:33:49.764Z"
+    },
+    {
+      "id": "ca-ca6f7b3fc89ad4d87ce8",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Important Summits and Conferences 2025-2026, Key Outcomes Vajiram & Ravi",
+      "options": [
+        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi",
+        "Family awaits return of driver abducted by KNF - The Daily Star",
+        "India-Bangladesh Ganga Water Sharing Treaty - ClearIAS",
+        "Govt allowed Indian envoy to hold meetings at ministries: Nahid - Jagonews24"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"world international current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUnRNYkpQY0pMUUdtOW8yQnpGdmZ6TXJqZHA1eWQyS0pUUS1NcFpDajRIUVp3TDU4UGtadEhfNU1zOTZ1Sl9GRVJwUEU0SC1sUWQzUjZEVFdOb1BlMjBwcjVJdkRQN2dVWmx1MzRwa3BGa3BKamVmNW1oaGlmSGVNVmFMVQ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-09T11:33:49.764Z",
+      "verifiedAt": "2026-12-09T11:33:49.764Z",
+      "expiresAt": "2026-12-12T11:33:49.764Z"
+    },
     {
       "id": "ca-6ef0bf580df91da4ec00",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Top three girls in annual exams to get bicycles: Mahdi Amin Jagonews24",
@@ -343,132 +397,6 @@
       "createdAt": "2026-12-06T20:36:37.019Z",
       "verifiedAt": "2026-12-06T20:36:37.019Z",
       "expiresAt": "2026-12-09T20:36:37.019Z"
-    },
-    {
-      "id": "ca-6d9f32039c97bddaa3eb",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: No political appointments in banking sector: Finance Minister Jagonews24",
-      "options": [
-        "No political appointments in banking sector: Finance Minister - Jagonews24",
-        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express",
-        "India-Bangladesh Ganga Water Sharing Treaty - ClearIAS",
-        "Vested groups at home, abroad conspiring to create anarchy: PM - Jagonews24"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lLTJTSWpMSnFvcmttc28yOGtEREN3Rl9rTnI4dmwyT09nT2l2Sk81c3pFRkQwaGgyVUhqZzB4aEdUNEZVVUFkWHRkSHFwTG9Cbk5qWGo5aHdSZjl4Z0E?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-06T07:41:23.446Z",
-      "verifiedAt": "2026-12-06T07:41:23.446Z",
-      "expiresAt": "2026-12-09T07:41:23.446Z"
-    },
-    {
-      "id": "ca-997517209a891af650df",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution The Indian Express",
-      "options": [
-        "Assam panel seeks shoot-at-sight orders along Bangladesh border - Jagonews24",
-        "Christine Lagarde Named to Chair World Economic Forum - GK Today",
-        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express",
-        "PM vows to cut fuel, electricity prices when economy allows - Jagonews24"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVEthZXlWZ3FOalBTOFBYY1BoX3RmU3NyTWc1dVJ1WFpaRHg4bV9Hck95NEVzamU3ek1pRjZJQVRfQjFobzlBRHR1UHRPeHd5eG1zVmduN2RVOVRjeDdFaXNMNFVHRUhDUF9rUDViWmNna1pDMV8zZ0NXVW81ZmNTeFR2VEQtMlEwMGRFYjA0MFBkM2JSY2FfVmwtRC12Q2FjOG9TZW5MWTZ4b2hzR1c2dVBCeGFIcHYta2M3S1kwOUNEd0tmT0ttYnFpQlpJRDRPSXV0TDdJUdIB3gFBVV95cUxNZE01UWtrSDBTT0gzUzd1UTVzLWNrdEs3MHU2S3hXOUxteTJLMk51SFdaYkZTcE94NVpvRUUyYUdydXlfRnlUTFlzUHQyaEJVdVdad3dXWVJLbGJSa0xQTVNnSFZ1MF80YW00WkRSeHVLb1dxZ3NLa2pnZHpEYTRubVltci1mOUd1V3VuM0RQUnNlRWhPak9DUjdHYVJpWjAwNGhGV0lrQ0pNODBuS1F2eDBBUk12LTJreEg3Y1U0dkdveTd2RkdBcmZ4c2R4emExc0FUaTdydmZmRlBxbWc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-06T07:41:23.446Z",
-      "verifiedAt": "2026-12-06T07:41:23.446Z",
-      "expiresAt": "2026-12-09T07:41:23.446Z"
-    },
-    {
-      "id": "ca-ff07957f9c1b8f19a04b",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Ensure security of land, people, Shafiqur tells govt Jagonews24",
-      "options": [
-        "Christine Lagarde Named to Chair World Economic Forum - GK Today",
-        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi",
-        "Ensure security of land, people, Shafiqur tells govt - Jagonews24",
-        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qZ3pJWXJwV1hqNnVBa2ZjWG1MdWhlM19rcU8tMzBreUFBUkZRRE1nZzVVZVVFUVZ0LUNqeTc3UW82SHBwQ1Z4RmxJRVJtVEdONmlhcTg4MUhuN2xuZ2c?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-05T20:35:32.915Z",
-      "verifiedAt": "2026-12-05T20:35:32.915Z",
-      "expiresAt": "2026-12-08T20:35:32.915Z"
-    },
-    {
-      "id": "ca-a4bb9f56e61d02869866",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Vested groups at home, abroad conspiring to create anarchy: PM Jagonews24",
-      "options": [
-        "Vested groups at home, abroad conspiring to create anarchy: PM - Jagonews24",
-        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi",
-        "Assam panel seeks shoot-at-sight orders along Bangladesh border - Jagonews24",
-        "Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates - Careers360"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WaEhKX24zTUtBcmotWmplLXg2M29xMnlSMzFjdnBNUEdabUlHN0RuVV8zR01nMnBaUW9YemFxaEkxdzJKaHRKWTVaMkQ4ZkxMUkx1YmYxVTEwZ3lrVWc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-05T20:35:32.915Z",
-      "verifiedAt": "2026-12-05T20:35:32.915Z",
-      "expiresAt": "2026-12-08T20:35:32.915Z"
-    },
-    {
-      "id": "ca-7f82109665fd9df49536",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: PM vows to cut fuel, electricity prices when economy allows Jagonews24",
-      "options": [
-        "Vested groups at home, abroad conspiring to create anarchy: PM - Jagonews24",
-        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi",
-        "PM vows to cut fuel, electricity prices when economy allows - Jagonews24",
-        "Ensure security of land, people, Shafiqur tells govt - Jagonews24"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqR0xEYVRKMTM3VFpaa2RkV2lscjRSRXVjLWpMNXFkbVFuMTlDY2ZUX3JNNTZkOVhEeFJMWm5QelZ4UDcyV2NZWG1BTU4xaDlfZklyX2lCWGVKMlozWVE?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-05T20:35:32.915Z",
-      "verifiedAt": "2026-12-05T20:35:32.915Z",
-      "expiresAt": "2026-12-08T20:35:32.915Z"
-    },
-    {
-      "id": "ca-10c93a9d201eb86b6b5e",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Christine Lagarde Named to Chair World Economic Forum GK Today",
-      "options": [
-        "UPSC KEY: Sheikh Hasina eyes return to Bangladesh, delimitation, and air pollution - The Indian Express",
-        "Ensure security of land, people, Shafiqur tells govt - Jagonews24",
-        "PM vows to cut fuel, electricity prices when economy allows - Jagonews24",
-        "Christine Lagarde Named to Chair World Economic Forum - GK Today"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"world international current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNmlKbmtVWEllSzBmZ2RYMDlpb2pwLUlVUW1HSVNnRHBRQUxkZVFDS3RoWDB1VmJXRDBUN3JYa1lMcWNrZWdmbkVoX2xDVzFwNkhhMTJSX0tiQTRCMFdBZXFnVVA5VWhiVzhUdEVzMFVwck01Q19XcXFWaS1vMEpJdnRXOA?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-05T20:35:32.915Z",
-      "verifiedAt": "2026-12-05T20:35:32.915Z",
-      "expiresAt": "2026-12-08T20:35:32.915Z"
-    },
-    {
-      "id": "ca-ca6f7b3fc89ad4d87ce8",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Important Summits and Conferences 2025-2026, Key Outcomes Vajiram & Ravi",
-      "options": [
-        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi",
-        "Assam panel seeks shoot-at-sight orders along Bangladesh border - Jagonews24",
-        "Vested groups at home, abroad conspiring to create anarchy: PM - Jagonews24",
-        "India-Bangladesh Ganga Water Sharing Treaty - ClearIAS"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"world international current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUnRNYkpQY0pMUUdtOW8yQnpGdmZ6TXJqZHA1eWQyS0pUUS1NcFpDajRIUVp3TDU4UGtadEhfNU1zOTZ1Sl9GRVJwUEU0SC1sUWQzUjZEVFdOb1BlMjBwcjVJdkRQN2dVWmx1MzRwa3BGa3BKamVmNW1oaGlmSGVNVmFMVQ?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-05T20:35:32.915Z",
-      "verifiedAt": "2026-12-05T20:35:32.915Z",
-      "expiresAt": "2026-12-08T20:35:32.915Z"
     }
   ]
 }
