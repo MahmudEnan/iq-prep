@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-09T11:33:49.764Z",
-  "total": 22,
+  "updatedAt": "2026-12-10T03:12:12.264Z",
+  "total": 23,
   "questions": [
+    {
+      "id": "ca-5f1f7fa9be9f97fdff79",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh Seeks Global Support for LDC Graduation cwibc.co.id",
+      "options": [
+        "Bangladesh Seeks Global Support for LDC Graduation - cwibc.co.id",
+        "Protect native fish: HC orders destruction of invasive sucker fish in Dhaka waterbodies - The Daily Star",
+        "India sheltering Hasina to create unrest in Bangladesh: Rizvi - Jagonews24",
+        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkNE5lY2QwWXREYnRPZGROMHkwYUgzbXBxTjQ3bW1HWjdoWkl1UEZXV0s5Vi1UdExNelUxZkRsUWFjWERoWTdhLWtRZWFSd1FjbFpJYjA1QS1ybkM5dl8ydVBn?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-10T03:12:12.264Z",
+      "verifiedAt": "2026-12-10T03:12:12.264Z",
+      "expiresAt": "2026-12-13T03:12:12.264Z"
+    },
+    {
+      "id": "ca-5dff52d3c72aef215845",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh Seeks Ganges Pact with Guarantee Clause GK Today",
+      "options": [
+        "Bangladesh condemns deadly attack on workers' camp at Pakistan's Reko Diq mining project - ANI News",
+        "India-Bangladesh Ganga Water Sharing Treaty - ClearIAS",
+        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today",
+        "Bangladesh Seeks Ganges Pact with Guarantee Clause - GK Today"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KUTVnc2wzeWNENjB3aUwzaXNOQ3FsVEFmYnN5ZXJ4dVNkdVlrTXhKUXpwaFpRRWF1cExUTXN5LWFHUWhDbFlnZ3ZtRmg4Nk4tSzhkZk1SaEd5TENTM185ZS04bTBXRmRNSW9XYmVBWU1aRjFEU3lwVnB2ckxtckk?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-10T03:12:12.264Z",
+      "verifiedAt": "2026-12-10T03:12:12.264Z",
+      "expiresAt": "2026-12-13T03:12:12.264Z"
+    },
+    {
+      "id": "ca-71699b1b87a93c2c3819",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India sheltering Hasina to create unrest in Bangladesh: Rizvi Jagonews24",
+      "options": [
+        "Family awaits return of driver abducted by KNF - The Daily Star",
+        "India sheltering Hasina to create unrest in Bangladesh: Rizvi - Jagonews24",
+        "Bangladesh Seeks Ganges Pact with Guarantee Clause - GK Today",
+        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZejRsY3AxUkp1UFYzeTQzalRvc1JaRWZHeHZWODV4UDBodVVBU1BYNjFxbzF3SUtNOElwa3FuNUIwZ1llTVZIMUQ3X0R1RHI5LVB6VVJZeWlHelFFanc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-10T03:12:12.264Z",
+      "verifiedAt": "2026-12-10T03:12:12.264Z",
+      "expiresAt": "2026-12-13T03:12:12.264Z"
+    },
+    {
+      "id": "ca-1f58a95b65a551a755bb",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Govt to buy of 105,000 tonnes of fertiliser, 8,000 tonnes of sugar Jagonews24",
+      "options": [
+        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi",
+        "India sheltering Hasina to create unrest in Bangladesh: Rizvi - Jagonews24",
+        "Govt to buy of 105,000 tonnes of fertiliser, 8,000 tonnes of sugar - Jagonews24",
+        "Bangladesh condemns deadly attack on workers' camp at Pakistan's Reko Diq mining project - ANI News"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Vc1VZRGNJdXJDRU0yTE9haVk0bnI1amRmRWtUQXhONzFISExmbWNpRFVwanpxRzFKbXg3S1ZIYjlwMW1fdmZNZ1hnX0NNb25wN2dPTndIWmxzZ05tb0E?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-10T03:12:12.264Z",
+      "verifiedAt": "2026-12-10T03:12:12.264Z",
+      "expiresAt": "2026-12-13T03:12:12.264Z"
+    },
+    {
+      "id": "ca-351443b9a54cf6910b06",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh condemns deadly attack on workers' camp at Pakistan's Reko Diq mining project ANI News",
+      "options": [
+        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today",
+        "Bangladesh condemns deadly attack on workers' camp at Pakistan's Reko Diq mining project - ANI News",
+        "Family awaits return of driver abducted by KNF - The Daily Star",
+        "Bangladesh Seeks Global Support for LDC Graduation - cwibc.co.id"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWkxEME5uVFFHcmZCNFRSQlZHeEg5M3VrbUE0ekREdzJDR29VZktzNkx0akFEWUY1WklOLTllamd4NDVyY2E1V1ZUd3NwQ1VXQUJFcy1BTEE5M1ZEbGZEWnpRMG9FdERSQ01mODhoUFg4U212eDA2QXktcXN4WkItSWRmUnJiNUswaGlhOTB1d0hhZ05QeWFwU0VDeHZ6alpwNF9VeElIWkhfWF9nR3VMWnFJYWFNT0pnQ3JRTkdRNFE1alVrNE5WVHN1dlNkRnkxb19kbWVRNA?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-10T03:12:12.264Z",
+      "verifiedAt": "2026-12-10T03:12:12.264Z",
+      "expiresAt": "2026-12-13T03:12:12.264Z"
+    },
     {
       "id": "ca-6f61ed51516fc66ce3c2",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: South Africa Sweeps Bangladesh 3-0 as Stubbs Gains in ICC ODI Rankings Wisevoter",
@@ -325,78 +415,6 @@
       "createdAt": "2026-12-07T08:23:24.450Z",
       "verifiedAt": "2026-12-07T08:23:24.450Z",
       "expiresAt": "2026-12-10T08:23:24.450Z"
-    },
-    {
-      "id": "ca-a57a97190684d6d90759",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Govt won’t tolerate terrorism, says Humaiun over CHT attack Jagonews24",
-      "options": [
-        "India-Bangladesh Ganga Water Sharing Treaty - ClearIAS",
-        "Govt won’t tolerate terrorism, says Humaiun over CHT attack - Jagonews24",
-        "Rizvi warns against attempts to undermine Bangladesh's sovereignty - Jagonews24",
-        "Jamaat objects to additional secretary’s presence at EC dialogue - Jagonews24"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCS3dyUm1TM3VWTWVZYUFPNl9QVzFwVk92Rk9nMHozbUxQNjdVRURuMm0tUzRhb3ZHVjM2a3I1WWdfdEp6ZGU2S2dCcVBrYzhEQWxtdXBXM0tGdHVyQ2c?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-06T20:36:37.019Z",
-      "verifiedAt": "2026-12-06T20:36:37.019Z",
-      "expiresAt": "2026-12-09T20:36:37.019Z"
-    },
-    {
-      "id": "ca-4b3d1478175c74867f3e",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Rizvi warns against attempts to undermine Bangladesh's sovereignty Jagonews24",
-      "options": [
-        "Govt won’t tolerate terrorism, says Humaiun over CHT attack - Jagonews24",
-        "Ensure security of land, people, Shafiqur tells govt - Jagonews24",
-        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi",
-        "Rizvi warns against attempts to undermine Bangladesh's sovereignty - Jagonews24"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBETVlRbEhjemdMLUc2TC1GNEJtN0JLMUhuRXE2azNrV1luYmVVeEJfRzcyRWJTY0ZFTjMwbkZJaVNETm9OanZ2Mi1XME90ci1LSWJtYlcybkM0MUZ1WGc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-06T20:36:37.019Z",
-      "verifiedAt": "2026-12-06T20:36:37.019Z",
-      "expiresAt": "2026-12-09T20:36:37.019Z"
-    },
-    {
-      "id": "ca-d76cebbbf57a3fd1ed5d",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Jamaat objects to additional secretary’s presence at EC dialogue Jagonews24",
-      "options": [
-        "No political appointments in banking sector: Finance Minister - Jagonews24",
-        "Vested groups at home, abroad conspiring to create anarchy: PM - Jagonews24",
-        "Ensure security of land, people, Shafiqur tells govt - Jagonews24",
-        "Jamaat objects to additional secretary’s presence at EC dialogue - Jagonews24"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wNzJ4TkZTcEM3cG5EaGJWV3YwNmJrUklEMmFYU05nc2k2VEZ3SlJseFJqUXhkVGRFelVoUWJBeEtldERyTnlsem9CeVFmZFpxSXRpQk91ZkZaZkhMWlE?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-06T20:36:37.019Z",
-      "verifiedAt": "2026-12-06T20:36:37.019Z",
-      "expiresAt": "2026-12-09T20:36:37.019Z"
-    },
-    {
-      "id": "ca-13202a13cad8f77583fb",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Rohingya refugees urgently need more aid: Bangladesh official Yeni Şafak English",
-      "options": [
-        "Ensure security of land, people, Shafiqur tells govt - Jagonews24",
-        "Govt won’t tolerate terrorism, says Humaiun over CHT attack - Jagonews24",
-        "Rohingya refugees urgently need more aid: Bangladesh official - Yeni Şafak English",
-        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUY0RXRZQndCeFQ2OC1pTTZiRVpsa2JRMXRRMFI1VkZYMnFSSkxUbFZSbjBRMjlBSDNZNE1zT2xXWWtvWEMzaV9BQlE1ZUo5dEpMcVlNbHhfN1V3SURueXFpM0g5bUtwRUlLYzF6MWpDMVdhaVhIX3pobUI3UHpCU2RnZW9jRnZyMVNrODlfV3F6bDNyaHc2WHpvVFViNk0?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-06T20:36:37.019Z",
-      "verifiedAt": "2026-12-06T20:36:37.019Z",
-      "expiresAt": "2026-12-09T20:36:37.019Z"
     }
   ]
 }
