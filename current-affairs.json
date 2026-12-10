@@ -1,7 +1,133 @@
 {
-  "updatedAt": "2026-12-10T03:12:12.264Z",
-  "total": 23,
+  "updatedAt": "2026-12-10T22:55:19.210Z",
+  "total": 27,
   "questions": [
+    {
+      "id": "ca-f69c40f926cf9a6e835f",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: 5 district judges among 116 transferred Jagonews24",
+      "options": [
+        "Bangladesh begins talks with KNF to secure release of three hostages after deadly ambush - ANI News",
+        "5 district judges among 116 transferred - Jagonews24",
+        "Bangladesh Seeks Ganges Pact with Guarantee Clause - GK Today",
+        "Protest held in Bangladesh over alleged remarks against religious minorities by MP Amir Hamza, directive on religious banners in govt offices - ANI News"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82S28xbWJyZ0tfcHNQS3ZpNzVFazNpcVBiVjZBOFNKemtSVWdrTzZMUjBoYVNHUEp1Mmp0ZERoSkYyeXJYSGxHTWFoUGUwVFlpelI3UnhqaDQ0MDctOGc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-10T22:55:19.210Z",
+      "verifiedAt": "2026-12-10T22:55:19.210Z",
+      "expiresAt": "2026-12-13T22:55:19.210Z"
+    },
+    {
+      "id": "ca-2988d04be1acf409209f",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Govt won't prolong talks over abducted BGB member, civilians: Home Minister Jagonews24",
+      "options": [
+        "5 district judges among 116 transferred - Jagonews24",
+        "Govt won't prolong talks over abducted BGB member, civilians: Home Minister - Jagonews24",
+        "Rational tariff cuts can boost revenue, GDP growth: Muktadir - Jagonews24",
+        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5leDhVRll5d0JubENCVjJqQVdZSGg5amJkVVF1WVVoREt2NFVhSGhSdEEtb1NldWxXNWZkbHJzZmJZMnpMN2Nab1NZeDZoVnRkbDJCUWNabE5TNUgzMGc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-10T22:55:19.210Z",
+      "verifiedAt": "2026-12-10T22:55:19.210Z",
+      "expiresAt": "2026-12-13T22:55:19.210Z"
+    },
+    {
+      "id": "ca-1f3b014e4d85ba78d4e1",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Rational tariff cuts can boost revenue, GDP growth: Muktadir Jagonews24",
+      "options": [
+        "Rational tariff cuts can boost revenue, GDP growth: Muktadir - Jagonews24",
+        "5 district judges among 116 transferred - Jagonews24",
+        "Govt won't prolong talks over abducted BGB member, civilians: Home Minister - Jagonews24",
+        "Protest held in Bangladesh over alleged remarks against religious minorities by MP Amir Hamza, directive on religious banners in govt offices - ANI News"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nQ19LTTRFS2VSOUhTQWxGcm9QTjJIaVA0WFNpZGV3R3Jib2plNFRCcVY1V1hsOXA1WFBfZWp0MnYxVFpOX0NfenhGVDlOWVpldUNxY0hFWmRadW5QRlE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-10T22:55:19.210Z",
+      "verifiedAt": "2026-12-10T22:55:19.210Z",
+      "expiresAt": "2026-12-13T22:55:19.210Z"
+    },
+    {
+      "id": "ca-348b7e32d41684da8b08",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India-Bangladesh political differences mustn’t affect Ganga treaty: Deve Gowda Jagonews24",
+      "options": [
+        "Rational tariff cuts can boost revenue, GDP growth: Muktadir - Jagonews24",
+        "Bangladesh Seeks Global Support for LDC Graduation - cwibc.co.id",
+        "India-Bangladesh political differences mustn’t affect Ganga treaty: Deve Gowda - Jagonews24",
+        "5 district judges among 116 transferred - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MU1dKemJ6c0JHOUFrdnR6a0tsX2loMmlsX1lCSUJsZk10cFJ6QjNuUlhmQkpqYWFxdXZEVE1lc0lfT1JfakI1cWs1dnBDQkxpckNuNTEzY044TWlfa1RzV183WjE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-10T22:55:19.210Z",
+      "verifiedAt": "2026-12-10T22:55:19.210Z",
+      "expiresAt": "2026-12-13T22:55:19.210Z"
+    },
+    {
+      "id": "ca-6625bef9c512e89c983f",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Protest held in Bangladesh over alleged remarks against religious minorities by MP Amir Hamza, directive on religious banners in govt offices ANI News",
+      "options": [
+        "Bangladesh begins talks with KNF to secure release of three hostages after deadly ambush - ANI News",
+        "Bangladesh Seeks Ganges Pact with Guarantee Clause - GK Today",
+        "Bangladesh Seeks Global Support for LDC Graduation - cwibc.co.id",
+        "Protest held in Bangladesh over alleged remarks against religious minorities by MP Amir Hamza, directive on religious banners in govt offices - ANI News"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPbkdkdjRKNHRtVjFIQU03cmFnMWladGh6VHBaQjMxMlZSUlZhTDZIbXZhclNvNVNXTE5wRDRoV0lhS3VtSzVDYjR3QXB3UU5QdDRZX1diSXVWYVdGOHdOeUdDaE9Oc1RNa2lHMDVBU19UZ1BxdkhQWkxZTW1GWHBjQmlZNEEtcXNSYy1XcHhiMEpQbWxmT1gzeWVWdkRZckJJUm10VWFST2FYcHp6VzhiZ1lES3JYSm1RekRmbjNHenpkSy05YjVkLUI2cUVKN3d4UkhBNHg3c2FzWWdfcWFHdG1CQjhSaG5xTGhnajk4RV91cWRPdWU3amhfNXNyek1wUXVPVVFQWDlPREJDZHNadjVtTV94XzNtNEpwbFg1ONIBpgJBVV95cUxQZzZtbnlLcmNLZkxvWU9QRjF1dHFUdk5tTFkxbEd6OFRaX015bktQTnJDVU9mZk8tUW9xbGRKWVdYUXl0WGd1bjVPSVN3MDNSQWpnTnlkb185aXBaVXllX3hBTFVkSTdCU2FzcktONW1sdlNFNHN3d0xKbUZFTTlCSGJPOC1WNTdSVThtdUlhb2lqenVuVkhMTVVqYkNobEtZdUVpd3hBVnllXzFYSUhGaFdsbFdpcFh4QlMtQkF3VVBOejlrN08zVWxnRmVwSVdwX1BzZ3dTdXllMFJxYXBBWEZseUNtQTk4bldHd21YWXNMbnBZcnZoMXE3Xy1CZXdwUkI4TndiZEw5M1VsQ3hibFh5R1NwNFozUWtnYW92Y1BaWTJlZGc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-10T22:55:19.210Z",
+      "verifiedAt": "2026-12-10T22:55:19.210Z",
+      "expiresAt": "2026-12-13T22:55:19.210Z"
+    },
+    {
+      "id": "ca-9be0b459a60f7d0d47ac",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh GK Today",
+      "options": [
+        "Govt won't prolong talks over abducted BGB member, civilians: Home Minister - Jagonews24",
+        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today",
+        "5 district judges among 116 transferred - Jagonews24",
+        "Bangladesh condemns deadly attack on workers' camp at Pakistan's Reko Diq mining project - ANI News"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWROUTlDME9qSjNSVXNzak1xU0RsdTZpejNFUE9RczBNVG1ENkFlZkczTUd2Q0tRczhfY2lSSUV6WXdGTmZyd0dEYWVyTm1mTDRxeWJxcW5hRG1DdFJJdmk4X0VSa2YtVDZtQnJzSlBwZ0pvbmREVDNMWk5XWDdGOFJfdWkxT0Q5ZlFCUjJsc2VmS2szTGQ4bFhHazJ1M0czV095RlZn?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-10T22:55:19.210Z",
+      "verifiedAt": "2026-12-10T22:55:19.210Z",
+      "expiresAt": "2026-12-13T22:55:19.210Z"
+    },
+    {
+      "id": "ca-96f482b3bf5bf97b3458",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh begins talks with KNF to secure release of three hostages after deadly ambush ANI News",
+      "options": [
+        "Bangladesh begins talks with KNF to secure release of three hostages after deadly ambush - ANI News",
+        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today",
+        "Bangladesh Seeks Ganges Pact with Guarantee Clause - GK Today",
+        "India-Bangladesh political differences mustn’t affect Ganga treaty: Deve Gowda - Jagonews24"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWEFZT01CQmV2MjBvbHljRjBJZ2dwS0hObUZUMzFpNVVPc19WelAtdFZzS2NwTXFpZjZENVhyMWdINkI3UVBmeUtJeEJCVThHODlzN2ZJSmpydktJUjAwXzAxTE5fREpKbEExY0dJc0ZSUGRTRlZwT0FBWnFGWHlLYnRtampocGl1UC1QQWFNR1Ytc09xV1FiajdTaVFwRkFQZHJrZ0w0d0h4cHZTcE8yNUtNZk11Z3pUbTF3d2F2VUQtNk0tUXZ6SEhZaWVGcFpteU5zZEVJX3JRZ9IB4AFBVV95cUxQOEdibk4tNXEtbHR5N3Y2cEFVUFdtc0lPSkNXYkk5ck1qWXZ2RjVtSklVVE40Wl9xM0hCYnhPMVREUFJzS3hUbVRKUy1DeUhxdGc2TGhQZUV1dFRyMi15UDliczlzVGxxNkFUdlF5X1lscEt0WlZpV0pvWWNyS1NRR05tOVdKYkViU3cxMVVKUWhCMDJINXczbXoxRTR0c3pJY0RvRkhJX3Jxakc1MDF5V2ZKS3VMQXhHN19ZOEtrSGJKVzVieEdrcjBJQl9wWjZjaV9hVHpKbHd3dHNYVFBXaA?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-10T22:55:19.210Z",
+      "verifiedAt": "2026-12-10T22:55:19.210Z",
+      "expiresAt": "2026-12-13T22:55:19.210Z"
+    },
     {
       "id": "ca-5f1f7fa9be9f97fdff79",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh Seeks Global Support for LDC Graduation cwibc.co.id",
@@ -361,60 +487,6 @@
       "createdAt": "2026-12-08T02:09:41.203Z",
       "verifiedAt": "2026-12-08T02:09:41.203Z",
       "expiresAt": "2026-12-11T02:09:41.203Z"
-    },
-    {
-      "id": "ca-9be0b459a60f7d0d47ac",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh GK Today",
-      "options": [
-        "No political appointments in banking sector: Finance Minister - Jagonews24",
-        "School assembly news headlines today- December 7: Top national, sports and world news curated for you - India Today",
-        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today",
-        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWROUTlDME9qSjNSVXNzak1xU0RsdTZpejNFUE9RczBNVG1ENkFlZkczTUd2Q0tRczhfY2lSSUV6WXdGTmZyd0dEYWVyTm1mTDRxeWJxcW5hRG1DdFJJdmk4X0VSa2YtVDZtQnJzSlBwZ0pvbmREVDNMWk5XWDdGOFJfdWkxT0Q5ZlFCUjJsc2VmS2szTGQ4bFhHazJ1M0czV095RlZn?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-07T08:23:24.450Z",
-      "verifiedAt": "2026-12-07T08:23:24.450Z",
-      "expiresAt": "2026-12-10T08:23:24.450Z"
-    },
-    {
-      "id": "ca-4f0c1f1f9cd37531990d",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: School assembly news headlines today- December 7: Top national, sports and world news curated for you India Today",
-      "options": [
-        "No political appointments in banking sector: Finance Minister - Jagonews24",
-        "School assembly news headlines today- December 7: Top national, sports and world news curated for you - India Today",
-        "Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates - Careers360",
-        "PM vows to cut fuel, electricity prices when economy allows - Jagonews24"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"world international current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaFVTRTZNbWhCT3VyOEIwVU8tVTVJdzc2ZzUzREZXaEhxUURCaVRKNWFMb1dqNkl0dlZuR01xd3VJOTdZWnVDLXhhcDY5VXN4ZDhsbjFLRzR3QWR4Qjhpb1I2WTVITHBiWWF3M2VZb3lTZ21scG1BQTVwdnNBWUxqMVNDaWpGVW1rdGZBTFJXbkFNM0x2N2paYUhkRFRkb1VoUHQ1aGZwVlBhMHNwOUhVeFo2cThQSGk3ZFFGYkktODMxbmJxT2NUWVRqeFlnYXdDTjV3MnN6M3JuQXVPTTJXd1ZIQ2dEUQ?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-07T08:23:24.450Z",
-      "verifiedAt": "2026-12-07T08:23:24.450Z",
-      "expiresAt": "2026-12-10T08:23:24.450Z"
-    },
-    {
-      "id": "ca-6b1e34bbb65eaf98b03e",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India-Bangladesh Ganga Water Sharing Treaty ClearIAS",
-      "options": [
-        "Ensure security of land, people, Shafiqur tells govt - Jagonews24",
-        "India-Bangladesh Ganga Water Sharing Treaty - ClearIAS",
-        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi",
-        "Govt won’t tolerate terrorism, says Humaiun over CHT attack - Jagonews24"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13cnRYVG5sY0E0cm1BQWlmWGxhcXliMC1ZeHVwSlpyREhlbk1yOXZDRzhGSUdFYmpaOHRPUnBqNzNZZ0tqR24zb2pMc0tZdFk1WllkZjFIT1l5SkZicHBCOHZMQkZCc09zZHduM3JLaEV0bW1USldpMw?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-07T08:23:24.450Z",
-      "verifiedAt": "2026-12-07T08:23:24.450Z",
-      "expiresAt": "2026-12-10T08:23:24.450Z"
     }
   ]
 }
