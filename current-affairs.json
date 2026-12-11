@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-10T22:55:19.210Z",
-  "total": 27,
+  "updatedAt": "2026-12-11T15:15:19.354Z",
+  "total": 26,
   "questions": [
+    {
+      "id": "ca-ed41b9b1ee9b239e5a7c",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Hasina's execution to burry politics of disappearances, killings: Law minister Jagonews24",
+      "options": [
+        "Rizvi stresses cultural heritage to uphold national identity, sovereignty - Jagonews24",
+        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today",
+        "Hasina's execution to burry politics of disappearances, killings: Law minister - Jagonews24",
+        "Gold prices rise again hours after morning cut - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41S3d5ZlVhSFk4bFE5TjhQZXFNc2dQNDl2QktydkpuUjAxakVRaWxTeGdRZkxCU3N3TGV0SXEwMXB2UTdraDRwTUJzRkpLZ19NOVp2Um9Ib3NldEhLLWc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-11T15:15:19.354Z",
+      "verifiedAt": "2026-12-11T15:15:19.354Z",
+      "expiresAt": "2026-12-14T15:15:19.354Z"
+    },
+    {
+      "id": "ca-74a154d53e1c51eeff6c",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Gold prices rise again hours after morning cut Jagonews24",
+      "options": [
+        "Gold prices rise again hours after morning cut - Jagonews24",
+        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today",
+        "Hasina's execution to burry politics of disappearances, killings: Law minister - Jagonews24",
+        "Bangladesh Seeks Ganges Pact with Guarantee Clause - GK Today"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04VG5Gd0ZmTkpfMHRyTUNTUEpaam0yVFdkMDZveUJQangzUS1vVXIzRlppVHlwdEFybENwUE13MGpQX0JBT2RRNGkwRHdXeWFjdXpsYVZ6UU9BeU1meHc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-11T15:15:19.354Z",
+      "verifiedAt": "2026-12-11T15:15:19.354Z",
+      "expiresAt": "2026-12-14T15:15:19.354Z"
+    },
+    {
+      "id": "ca-12037b730b9dd04b9331",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Rizvi stresses cultural heritage to uphold national identity, sovereignty Jagonews24",
+      "options": [
+        "Hasina's execution to burry politics of disappearances, killings: Law minister - Jagonews24",
+        "Rizvi stresses cultural heritage to uphold national identity, sovereignty - Jagonews24",
+        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today",
+        "Bangladesh Seeks Ganges Pact with Guarantee Clause - GK Today"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00WUFONkZrUUVDU183Q0JnY1NjQ2loSGhoYUMtME5nY3BLTnhfWXk5OEtiNG9zbmk1MjFWeEJsUlVoVXdmMFBtM3VTdk84azd1V2F6aHU4dUxRNUJtMnc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-11T15:15:19.354Z",
+      "verifiedAt": "2026-12-11T15:15:19.354Z",
+      "expiresAt": "2026-12-14T15:15:19.354Z"
+    },
+    {
+      "id": "ca-a3bcd062d335be0b29f9",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Invest Bangladesh board gets four private-sector representatives Jagonews24",
+      "options": [
+        "Bangladesh Seeks Ganges Pact with Guarantee Clause - GK Today",
+        "Rizvi stresses cultural heritage to uphold national identity, sovereignty - Jagonews24",
+        "Invest Bangladesh board gets four private-sector representatives - Jagonews24",
+        "Gold prices rise again hours after morning cut - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95aV9uTUZhY0MtaUtSd0tnQWpSaTVzbUNsRjNBX2xYTEo4YzZIX3Z5eUlzY1lmOW9iQjJ5TDdidDM4THlFQ2JUZGRKQVVWZE4yQkhBMlMtM1BCNW5oNlE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-11T15:15:19.354Z",
+      "verifiedAt": "2026-12-11T15:15:19.354Z",
+      "expiresAt": "2026-12-14T15:15:19.354Z"
+    },
     {
       "id": "ca-f69c40f926cf9a6e835f",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: 5 district judges among 116 transferred Jagonews24",
@@ -397,96 +469,6 @@
       "createdAt": "2026-12-08T18:37:51.529Z",
       "verifiedAt": "2026-12-08T18:37:51.529Z",
       "expiresAt": "2026-12-11T18:37:51.529Z"
-    },
-    {
-      "id": "ca-567581c70e541e75333f",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Protect native fish: HC orders destruction of invasive sucker fish in Dhaka waterbodies The Daily Star",
-      "options": [
-        "Protect native fish: HC orders destruction of invasive sucker fish in Dhaka waterbodies - The Daily Star",
-        "School assembly news headlines today- December 7: Top national, sports and world news curated for you - India Today",
-        "KNF Attack in Chittagong Hill Tracts | 3 BGB men killed in KNF ambush - The Daily Star",
-        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaEFTLWhLVDFEUFA4enFfNzJ2RXgyUXY2ZHJRMmFTbmktN1F2a2phT1hOcE5LcjY2WXphS3ZOU0xpazN3UFh5UTN1NGRnMVdWdDktNXZpVG5uU0QzU3NaWkw2c1FmUkhyT2VDUDlyc0JFM0o1QlpJSk1kOUpNMHhKZ3JyQV9jY1MyOG9CalNtcm9mYnhMWU51bnFXNmZ0RXdPeENoTlJSQnY1RXFJR29teng5UXdGOWFBMTNTTmw5M2laOW92emRUeTE5STlNNnd6NmtyMFBB?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-08T02:09:41.203Z",
-      "verifiedAt": "2026-12-08T02:09:41.203Z",
-      "expiresAt": "2026-12-11T02:09:41.203Z"
-    },
-    {
-      "id": "ca-131e51340fbbbc2e4d76",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: July Uprising unity Bangladesh’s backbone, won’t tolerate any attack: Humaiun Jagonews24",
-      "options": [
-        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi",
-        "KNF Attack in Chittagong Hill Tracts | 3 BGB men killed in KNF ambush - The Daily Star",
-        "Govt won’t tolerate terrorism, says Humaiun over CHT attack - Jagonews24",
-        "July Uprising unity Bangladesh’s backbone, won’t tolerate any attack: Humaiun - Jagonews24"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PeUdmdGVVTTN1MWJ3Yk80MGE3VUU4S3FqQkxwa21WRGE0ZWdGdHVGTEFBbF9QazhHUkMyYy1hOG44MTVTWDdVZHQ1dnhCa2xwXzZ2SW5DR09WbFRuLUE?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-08T02:09:41.203Z",
-      "verifiedAt": "2026-12-08T02:09:41.203Z",
-      "expiresAt": "2026-12-11T02:09:41.203Z"
-    },
-    {
-      "id": "ca-1d74685fef564a76442b",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Nipah virus alert issued in southern India after new infections Jagonews24",
-      "options": [
-        "July Uprising unity Bangladesh’s backbone, won’t tolerate any attack: Humaiun - Jagonews24",
-        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi",
-        "Nipah virus alert issued in southern India after new infections - Jagonews24",
-        "Govt won’t tolerate terrorism, says Humaiun over CHT attack - Jagonews24"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuRktwLUkxUzFjelNRcHpSZ05vamo3RnVMWEVaUHAyQ0RGWEtRTzFUZkI2N3F5UENwcDF2dGpNZzAyRXJPYU5nSVotcXBfclZaUklMYkFxMzFaX2Q1Z1VoRm1NWk0?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-08T02:09:41.203Z",
-      "verifiedAt": "2026-12-08T02:09:41.203Z",
-      "expiresAt": "2026-12-11T02:09:41.203Z"
-    },
-    {
-      "id": "ca-d7702f6d8c49c20e91ec",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: KNF Attack in Chittagong Hill Tracts | 3 BGB men killed in KNF ambush The Daily Star",
-      "options": [
-        "School assembly news headlines today- December 7: Top national, sports and world news curated for you - India Today",
-        "KNF Attack in Chittagong Hill Tracts | 3 BGB men killed in KNF ambush - The Daily Star",
-        "India-Bangladesh Ganga Water Sharing Treaty - ClearIAS",
-        "Nipah virus alert issued in southern India after new infections - Jagonews24"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSExRRkcxOVdKUFFhbkNjcVIzb0lWTWd4Wm5KUFViRnpKSUIzZENGNlBrdzBqMEdtdnJhUG5BbEZWaW9JY0NwNjF2bmpIVWlwZWVoWjcyZ0w5OGN3dkZ2MmdXOUVXX1FWNHMwQ2RxUkQ5MS1nWkpXSHJhT0l5eTRMQ2J4V2VQbHRaX3dzcl8zWUQxUQ?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-08T02:09:41.203Z",
-      "verifiedAt": "2026-12-08T02:09:41.203Z",
-      "expiresAt": "2026-12-11T02:09:41.203Z"
-    },
-    {
-      "id": "ca-1c67cab8f626b2f67216",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates Careers360",
-      "options": [
-        "Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates - Careers360",
-        "India-Bangladesh Ganga Water Sharing Treaty - ClearIAS",
-        "Important Summits and Conferences 2025-2026, Key Outcomes - Vajiram & Ravi",
-        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"world international current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE92U2JWUGdMd1ZxLUZmMGluXzJqX3FKb2Q1OEVEVlllWXpraW91enkwaVFwcU5ob0pCU2lGZnpnaE5xRy1EeVkxWWVkNGJxeXJZbnJMcHdjQU1qR0xTZ3pBcXhpWWVQMUNoSThzRFhrMTU3UQ?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-08T02:09:41.203Z",
-      "verifiedAt": "2026-12-08T02:09:41.203Z",
-      "expiresAt": "2026-12-11T02:09:41.203Z"
     }
   ]
 }
