@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-14T14:18:38.481Z",
-  "total": 11,
+  "updatedAt": "2026-12-15T14:00:02.118Z",
+  "total": 9,
   "questions": [
+    {
+      "id": "ca-8c261d35d3eeda74331d",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Maldives welcomes Bangladeshi enterprise, expertise, ambition: Muizzu Jagonews24",
+      "options": [
+        "Bangladesh Seeks Ganges Pact with Guarantee Clause - GK Today",
+        "50th BCS final results published, 1,434 recommended for cadre posts - Jagonews24",
+        "India-Bangladesh Ganga Water Treaty Expires After 30 Years - Adda247",
+        "Maldives welcomes Bangladeshi enterprise, expertise, ambition: Muizzu - Jagonews24"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LVTVyNHBDYmtiWW13WllHWUltNllIMG5ZMlJ3UlFfQk1tdjVSZ1NrNzJ1anlYUEM5OWw3bjc5X0U3TlVXeEpuWkNfeWprbVVBN0RELXBnTnNSTHBrQ0E?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-15T14:00:02.118Z",
+      "verifiedAt": "2026-12-15T14:00:02.118Z",
+      "expiresAt": "2026-12-18T14:00:02.118Z"
+    },
+    {
+      "id": "ca-8034c8bf88217a8b3fe7",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: 50th BCS final results published, 1,434 recommended for cadre posts Jagonews24",
+      "options": [
+        "Bangladesh Seeks Ganges Pact with Guarantee Clause - GK Today",
+        "Bangladesh awaits UAE decision on Benazir’s extradition: Zahed - Jagonews24",
+        "50th BCS final results published, 1,434 recommended for cadre posts - Jagonews24",
+        "Maldives welcomes Bangladeshi enterprise, expertise, ambition: Muizzu - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84blc4bFNsT0JuMUZ6RVBDM3dod0l2TFZJR08zc1ZDTUx2d29KUl94U19udmlkUERxWlNac0k3OU9TYU5hcGI0SXRkVjFJNExoc1JHejQwajZuRG5xbDZj?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-15T14:00:02.118Z",
+      "verifiedAt": "2026-12-15T14:00:02.118Z",
+      "expiresAt": "2026-12-18T14:00:02.118Z"
+    },
+    {
+      "id": "ca-75a6bfe05ee5fc602c21",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh awaits UAE decision on Benazir’s extradition: Zahed Jagonews24",
+      "options": [
+        "50th BCS final results published, 1,434 recommended for cadre posts - Jagonews24",
+        "Bangladesh awaits UAE decision on Benazir’s extradition: Zahed - Jagonews24",
+        "India-Bangladesh Ganga Water Treaty Expires After 30 Years - Adda247",
+        "Bangladesh and Maldives sign 11 agreements, including direct shipping | Asia News - Yeni Safak English"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zRERNXy1NdXVDUnJNM21EWXl4OWluRHlyNlpYUTFaYm9GaGkwU0k5NDhrbnpHOXoxMlh1MHhhaW9YSnBaS1pub1pBemFwLVRCUVREWFdkb3huX244Snc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-15T14:00:02.118Z",
+      "verifiedAt": "2026-12-15T14:00:02.118Z",
+      "expiresAt": "2026-12-18T14:00:02.118Z"
+    },
     {
       "id": "ca-018d15299e6fd740fd41",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: No killer can be granted impunity under political identity: Taher Jagonews24",
@@ -109,96 +163,6 @@
       "createdAt": "2026-12-13T04:33:42.819Z",
       "verifiedAt": "2026-12-13T04:33:42.819Z",
       "expiresAt": "2026-12-16T04:33:42.819Z"
-    },
-    {
-      "id": "ca-21bd659f14304b71e427",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Jamaat demands cancellation of 1997 CHT Peace Accord Jagonews24",
-      "options": [
-        "Jamaat demands cancellation of 1997 CHT Peace Accord - Jagonews24",
-        "Invest Bangladesh board gets four private-sector representatives - Jagonews24",
-        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today",
-        "Gold prices rise again hours after morning cut - Jagonews24"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMbGw1MDZEdFJWZEJuWDVNS3dtSkRhUFVfcGFrdVNEVDE4X01SSTBsRjU5VF9DdXlISzFfMDRXalpGYkgxZC1iOWktcHYzUjZDYklMWWhnN21CR084UFE?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-12T09:40:59.475Z",
-      "verifiedAt": "2026-12-12T09:40:59.475Z",
-      "expiresAt": "2026-12-15T09:40:59.475Z"
-    },
-    {
-      "id": "ca-ed41b9b1ee9b239e5a7c",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Hasina's execution to burry politics of disappearances, killings: Law minister Jagonews24",
-      "options": [
-        "Rizvi stresses cultural heritage to uphold national identity, sovereignty - Jagonews24",
-        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today",
-        "Hasina's execution to burry politics of disappearances, killings: Law minister - Jagonews24",
-        "Gold prices rise again hours after morning cut - Jagonews24"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41S3d5ZlVhSFk4bFE5TjhQZXFNc2dQNDl2QktydkpuUjAxakVRaWxTeGdRZkxCU3N3TGV0SXEwMXB2UTdraDRwTUJzRkpLZ19NOVp2Um9Ib3NldEhLLWc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-11T15:15:19.354Z",
-      "verifiedAt": "2026-12-11T15:15:19.354Z",
-      "expiresAt": "2026-12-14T15:15:19.354Z"
-    },
-    {
-      "id": "ca-74a154d53e1c51eeff6c",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Gold prices rise again hours after morning cut Jagonews24",
-      "options": [
-        "Gold prices rise again hours after morning cut - Jagonews24",
-        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today",
-        "Hasina's execution to burry politics of disappearances, killings: Law minister - Jagonews24",
-        "Bangladesh Seeks Ganges Pact with Guarantee Clause - GK Today"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04VG5Gd0ZmTkpfMHRyTUNTUEpaam0yVFdkMDZveUJQangzUS1vVXIzRlppVHlwdEFybENwUE13MGpQX0JBT2RRNGkwRHdXeWFjdXpsYVZ6UU9BeU1meHc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-11T15:15:19.354Z",
-      "verifiedAt": "2026-12-11T15:15:19.354Z",
-      "expiresAt": "2026-12-14T15:15:19.354Z"
-    },
-    {
-      "id": "ca-12037b730b9dd04b9331",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Rizvi stresses cultural heritage to uphold national identity, sovereignty Jagonews24",
-      "options": [
-        "Hasina's execution to burry politics of disappearances, killings: Law minister - Jagonews24",
-        "Rizvi stresses cultural heritage to uphold national identity, sovereignty - Jagonews24",
-        "Mandalgarh Cargo Terminal begins loading marble powder for export to Bangladesh - GK Today",
-        "Bangladesh Seeks Ganges Pact with Guarantee Clause - GK Today"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00WUFONkZrUUVDU183Q0JnY1NjQ2loSGhoYUMtME5nY3BLTnhfWXk5OEtiNG9zbmk1MjFWeEJsUlVoVXdmMFBtM3VTdk84azd1V2F6aHU4dUxRNUJtMnc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-11T15:15:19.354Z",
-      "verifiedAt": "2026-12-11T15:15:19.354Z",
-      "expiresAt": "2026-12-14T15:15:19.354Z"
-    },
-    {
-      "id": "ca-a3bcd062d335be0b29f9",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Invest Bangladesh board gets four private-sector representatives Jagonews24",
-      "options": [
-        "Bangladesh Seeks Ganges Pact with Guarantee Clause - GK Today",
-        "Rizvi stresses cultural heritage to uphold national identity, sovereignty - Jagonews24",
-        "Invest Bangladesh board gets four private-sector representatives - Jagonews24",
-        "Gold prices rise again hours after morning cut - Jagonews24"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95aV9uTUZhY0MtaUtSd0tnQWpSaTVzbUNsRjNBX2xYTEo4YzZIX3Z5eUlzY1lmOW9iQjJ5TDdidDM4THlFQ2JUZGRKQVVWZE4yQkhBMlMtM1BCNW5oNlE?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-11T15:15:19.354Z",
-      "verifiedAt": "2026-12-11T15:15:19.354Z",
-      "expiresAt": "2026-12-14T15:15:19.354Z"
     }
   ]
 }
