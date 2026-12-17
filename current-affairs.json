@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-17T05:59:03.533Z",
-  "total": 16,
+  "updatedAt": "2026-12-17T13:16:00.383Z",
+  "total": 19,
   "questions": [
+    {
+      "id": "ca-6bc6d68765d27a0fe73a",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Discussions over PM's India visit, Ganges treaty underway : Humaiun Jagonews24",
+      "options": [
+        "Aim is to make Bangladesh next generation’s first choice, says Tarique - bdnews24.com",
+        "Discussions over PM's India visit, Ganges treaty underway : Humaiun - Jagonews24",
+        "Path to $1 trillion economy by 2034: Titumir - Bangladesh Sangbad Sangstha (BSS)",
+        "Govt issues gazette renaming police ATU as Special Response Unit - Jagonews24"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02bjdQdzUxc1IxeGpmRjZOREVCY2dFVkp6S1FDYXk3Wll1NUFFSmgwTVNrOUc2Qlc0WnFyand2dHZIaVRMV2pBM1FCYmFreFVseTI5RjJpNGFnZHVOUUE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-17T13:16:00.383Z",
+      "verifiedAt": "2026-12-17T13:16:00.383Z",
+      "expiresAt": "2026-12-20T13:16:00.383Z"
+    },
+    {
+      "id": "ca-aac6658c44f1a2ecbb79",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: NTRCA teacher recruitment circular planned by Dec 31: Minister Jagonews24",
+      "options": [
+        "NTRCA teacher recruitment circular planned by Dec 31: Minister - Jagonews24",
+        "How a Dutchman helped Bangladesh fight for independence - Jagonews24",
+        "Discussions over PM's India visit, Ganges treaty underway : Humaiun - Jagonews24",
+        "Aim is to make Bangladesh next generation’s first choice, says Tarique - bdnews24.com"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4V2huZXpsd0tYUUdyVG1PaGNlSExzRWJDRGJQRWxGWC1feHN2LWNLV2RIM3VLdHpZTnZjU01Ubnk5M0dJX2VjcnZTaXVzQWpQQjZMck0yOXZ1X2ZoQ3ZV?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-17T13:16:00.383Z",
+      "verifiedAt": "2026-12-17T13:16:00.383Z",
+      "expiresAt": "2026-12-20T13:16:00.383Z"
+    },
+    {
+      "id": "ca-8bafbc638d1d636690aa",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Govt issues gazette renaming police ATU as Special Response Unit Jagonews24",
+      "options": [
+        "Path to $1 trillion economy by 2034: Titumir - Bangladesh Sangbad Sangstha (BSS)",
+        "How a Dutchman helped Bangladesh fight for independence - Jagonews24",
+        "Govt issues gazette renaming police ATU as Special Response Unit - Jagonews24",
+        "NTRCA teacher recruitment circular planned by Dec 31: Minister - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1NFB0TTY2bE5UN0FPUjJjQUVUZERuOHN3QV9ZV1QxWWlwSGFyaTVPZC1EcERaUlBGTFdzc1FaeFRXNm9KM0dybkZXLXczOEgtSXNXLW5XR3lDa3lHMUE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-17T13:16:00.383Z",
+      "verifiedAt": "2026-12-17T13:16:00.383Z",
+      "expiresAt": "2026-12-20T13:16:00.383Z"
+    },
     {
       "id": "ca-27014fa7f189bf5a176b",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Path to $1 trillion economy by 2034: Titumir Bangladesh Sangbad Sangstha (BSS)",
