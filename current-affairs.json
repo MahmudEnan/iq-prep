@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-17T13:16:00.383Z",
-  "total": 19,
+  "updatedAt": "2026-12-17T22:09:44.054Z",
+  "total": 18,
   "questions": [
+    {
+      "id": "ca-0af21268f0a4d5304544",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Tk 17,000 inadequate for garment workers: Porwar Jagonews24",
+      "options": [
+        "Discussions over PM's India visit, Ganges treaty underway : Humaiun - Jagonews24",
+        "Govt issues gazette renaming police ATU as Special Response Unit - Jagonews24",
+        "Tk 17,000 inadequate for garment workers: Porwar - Jagonews24",
+        "Path to $1 trillion economy by 2034: Titumir - Bangladesh Sangbad Sangstha (BSS)"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1M0htdXhERnJZQTQzMEVPbVNyZHlVSExaeXl2ekZRZHNGRkxVUVpnazlEYWh5c001b2ItRGo2WlpDbEF6Q0psdVRiUGN6WF9VaXdmeG03NEs3TFB5YlE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-17T22:09:44.054Z",
+      "verifiedAt": "2026-12-17T22:09:44.054Z",
+      "expiresAt": "2026-12-20T22:09:44.054Z"
+    },
+    {
+      "id": "ca-20ae105c1ce73310955a",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Hasina tied Bangladesh’s sovereignty to ‘Delhi’s throne’: Rizvi Jagonews24",
+      "options": [
+        "Hasina tied Bangladesh’s sovereignty to ‘Delhi’s throne’: Rizvi - Jagonews24",
+        "Path to $1 trillion economy by 2034: Titumir - Bangladesh Sangbad Sangstha (BSS)",
+        "Aim is to make Bangladesh next generation’s first choice, says Tarique - bdnews24.com",
+        "India-Bangladesh Water Cooperation: What shapes transboundary river governance? - The Indian Express"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54cEVjNktCZDJhUlRsd19IUDZJcGVZQ1p6Yk9RTGJocFljeFA4QWZzUEFVOVpraEYwcTFZRTFLajljWnlhTDBDbnBOd1FYb3BxdnE1RU83Rlp5bWYwc1E?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-17T22:09:44.054Z",
+      "verifiedAt": "2026-12-17T22:09:44.054Z",
+      "expiresAt": "2026-12-20T22:09:44.054Z"
+    },
     {
       "id": "ca-6bc6d68765d27a0fe73a",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Discussions over PM's India visit, Ganges treaty underway : Humaiun Jagonews24",
@@ -289,60 +325,6 @@
       "createdAt": "2026-12-15T14:00:02.118Z",
       "verifiedAt": "2026-12-15T14:00:02.118Z",
       "expiresAt": "2026-12-18T14:00:02.118Z"
-    },
-    {
-      "id": "ca-018d15299e6fd740fd41",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: No killer can be granted impunity under political identity: Taher Jagonews24",
-      "options": [
-        "Bangladesh Seeks Ganges Pact with Guarantee Clause - GK Today",
-        "No killer can be granted impunity under political identity: Taher - Jagonews24",
-        "Bangladesh and Maldives sign 11 agreements, including direct shipping - Yeni Safak English",
-        "Bangladesh won't legitimise KNF as terrorists, says Humaiun Kobir - Jagonews24"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pNVJubmRvcXRKQlFFUXljeEVIQklZVV9sU0pFLXJXVXFTZE5kdDBZNWUyOXo3LUVzWmNKZ0hHRTlIRjc5bjdIZWRDX3JnRFR1WXk4b1pOOE1qYUU4WWc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-14T14:18:38.481Z",
-      "verifiedAt": "2026-12-14T14:18:38.481Z",
-      "expiresAt": "2026-12-17T14:18:38.481Z"
-    },
-    {
-      "id": "ca-c9682831589f2107ded9",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh won't legitimise KNF as terrorists, says Humaiun Kobir Jagonews24",
-      "options": [
-        "No killer can be granted impunity under political identity: Taher - Jagonews24",
-        "Bangladesh won't legitimise KNF as terrorists, says Humaiun Kobir - Jagonews24",
-        "Bangladesh Seeks Ganges Pact with Guarantee Clause - GK Today",
-        "India-Bangladesh Ganga Water Treaty Expires After 30 Years - Adda247"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mT1I0aWJuN0p2YXpzaFNGZWQ2OE1WbGI3enJhNmZFaExrN05mLVFEOERsbmt4b2txdnI0S3FsRHJlZEdRbFQyTDFTSFUzTGtiMURGZmpxUUZCZnk4MFE?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-14T14:18:38.481Z",
-      "verifiedAt": "2026-12-14T14:18:38.481Z",
-      "expiresAt": "2026-12-17T14:18:38.481Z"
-    },
-    {
-      "id": "ca-0825d760dfcb242a8fb9",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh and Maldives sign 11 agreements, including direct shipping Yeni Safak English",
-      "options": [
-        "Bangladesh Seeks Ganges Pact with Guarantee Clause - GK Today",
-        "Bangladesh and Maldives sign 11 agreements, including direct shipping - Yeni Safak English",
-        "No killer can be granted impunity under political identity: Taher - Jagonews24",
-        "Bangladesh won't legitimise KNF as terrorists, says Humaiun Kobir - Jagonews24"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUTl5YzdNYjVwY3UyRDZYSkRwbWdvdTlwMUNFa0xtUkU3eXVyZ0xGdllsMXpSdXFuZnliOERFb0lKUXNrbjhSUlo4b1ZRcmg5YUNMRXVpNDBHV2NmaXJXejZkRDRDRUVyVVAwWWNPcVpORktnVmtWcVVaWlRzX0pEQzVMWGdQcy1zTGxRY3VhaS0zV19ub0xVb3lsbWV5VmplWDM0aXpONzh6RTQ?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-14T14:18:38.481Z",
-      "verifiedAt": "2026-12-14T14:18:38.481Z",
-      "expiresAt": "2026-12-17T14:18:38.481Z"
     }
   ]
 }
