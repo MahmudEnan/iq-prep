@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-18T05:29:56.616Z",
-  "total": 18,
+  "updatedAt": "2026-12-18T12:53:40.730Z",
+  "total": 19,
   "questions": [
+    {
+      "id": "ca-ec2e2900cc4001fc9aa5",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh disputes Saudi claim over burial of 2 executed nationals Jagonews24",
+      "options": [
+        "Discussions over PM's India visit, Ganges treaty underway : Humaiun - Jagonews24",
+        "Govt issues gazette renaming police ATU as Special Response Unit - Jagonews24",
+        "Bangladesh disputes Saudi claim over burial of 2 executed nationals - Jagonews24",
+        "Path to $1 trillion economy by 2034: Titumir - Bangladesh Sangbad Sangstha (BSS)"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oaENCY25uUWhNYTZFMm5Xdm1FNGt5N3YyTERtYkJrbG5yZ05oSkMwQ1dsX0pzV0hlT3d5cTFvOFdXUmwzSEhoTGlUa0lVYVRmTlFMOHlDMUxwOVoxMWc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-18T12:53:40.730Z",
+      "verifiedAt": "2026-12-18T12:53:40.730Z",
+      "expiresAt": "2026-12-21T12:53:40.730Z"
+    },
     {
       "id": "ca-0af21268f0a4d5304544",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Tk 17,000 inadequate for garment workers: Porwar Jagonews24",
