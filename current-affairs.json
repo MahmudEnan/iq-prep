@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-19T12:20:21.263Z",
-  "total": 17,
+  "updatedAt": "2026-12-19T21:24:58.760Z",
+  "total": 15,
   "questions": [
+    {
+      "id": "ca-33730d2621680f78696b",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh Secures 795 Million Dollars in ADB Loans BeritaJejaring.co.id",
+      "options": [
+        "Bangladesh Secures 795 Million Dollars in ADB Loans as India Talks Advance - cwibc.co.id",
+        "Bangladesh Secures 795 Million Dollars in ADB Loans - BeritaJejaring.co.id",
+        "Govt tells BCB not to issue NOC to Shakib Al Hasan - Jagonews24",
+        "Govt ready to collectively counter any plot against Bangladesh: Humaiun - Jagonews24"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SamdGWDJIanFmUkVYeUJOb1R0UWRla2VINFQ4aEEwZHg5dGJtWGRWV3pidElOYlVWR255ekh3V2Nzcmk0QUhXTE1wSzlNVjduSm5mRjhZYUI0ZjhnUWhqRWU3SGQxU3BmYm0yRVpIZlhwZw?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-19T21:24:58.760Z",
+      "verifiedAt": "2026-12-19T21:24:58.760Z",
+      "expiresAt": "2026-12-22T21:24:58.760Z"
+    },
+    {
+      "id": "ca-2c681dbf30310c2d5f87",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh Secures 795 Million Dollars in ADB Loans as India Talks Advance cwibc.co.id",
+      "options": [
+        "Govt ready to collectively counter any plot against Bangladesh: Humaiun - Jagonews24",
+        "Bangladesh Secures 795 Million Dollars in ADB Loans as India Talks Advance - cwibc.co.id",
+        "India-Bangladesh Ganga Water Treaty lapses after 30 years without renewal - Decode Civils",
+        "Bangladesh Secures 795 Million Dollars in ADB Loans - BeritaJejaring.co.id"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53VDZzU0t0a0w5d0NMSDhmN3lCdVFTM3h6clBzOUJUb3BfUGFTZmt6NTZBNGRERkZ3Q1BPekVmYnhOaXdZeWxzTXJDd2hmM1czM2JISHRYVzFaWGkwNk5aQTA3RXlidw?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-19T21:24:58.760Z",
+      "verifiedAt": "2026-12-19T21:24:58.760Z",
+      "expiresAt": "2026-12-22T21:24:58.760Z"
+    },
     {
       "id": "ca-59aef02766638735b560",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India-Bangladesh Ganga Water Treaty lapses after 30 years without renewal Decode Civils",
@@ -235,78 +271,6 @@
       "createdAt": "2026-12-17T05:59:03.533Z",
       "verifiedAt": "2026-12-17T05:59:03.533Z",
       "expiresAt": "2026-12-20T05:59:03.533Z"
-    },
-    {
-      "id": "ca-46b057124f0308d10583",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: How a Dutchman helped Bangladesh fight for independence Jagonews24",
-      "options": [
-        "India-Bangladesh Water Cooperation: What shapes transboundary river governance? - The Indian Express",
-        "Aim is to make Bangladesh next generation’s first choice, says Tarique - bdnews24.com",
-        "Knowledge, technology vital to protecting sovereignty: PM tells children - Jagonews24",
-        "How a Dutchman helped Bangladesh fight for independence - Jagonews24"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01cGM2ekNMM0VtT1YtSHRlMl80N0J4UHpndnRZUUxGNnl3REpwZFpGUlpPWnhMeXdyNG9Ua29FTE9qUW1FUF81Y0UtMFA3UHlkTEVYRlZ2WVZBajdyM3c?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-16T21:08:41.921Z",
-      "verifiedAt": "2026-12-16T21:08:41.921Z",
-      "expiresAt": "2026-12-19T21:08:41.921Z"
-    },
-    {
-      "id": "ca-23ab70a61b804fa8616c",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India-Bangladesh Water Cooperation: What shapes transboundary river governance? The Indian Express",
-      "options": [
-        "India-Bangladesh Ganga Water Treaty lapses after 30 years without renewal - Decode Civils",
-        "Maldives welcomes Bangladeshi enterprise, expertise, ambition: Muizzu - Jagonews24",
-        "India-Bangladesh Water Cooperation: What shapes transboundary river governance? - The Indian Express",
-        "Bangladesh and Maldives sign 11 agreements, including direct shipping | Asia News - Yeni Safak English"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc1VZMzZZajhHU2pzd2xmajlOQ2sxOGVKd1ZtM1hldHZWMDhGNmsyOW5zc3hPeW5XcVlVRmo5bExqaHRWMzRUQ1BUWFBpVk9iTGtvYkhuZlAzQnVwMXJkaFozMndjM0xfZ1ZnaGhVRFk3MlRxNHdtc1ZDMkFabExpSkwwb0Rqel9PSm5tQmNVQ2l3NzlKRWs1ZnpBaGRhMDRiUUJMang1eGZCRlpzS1dFVzBoRWEzMVFLaXRwbnlsQjA4NUtDbV9wZ1JvYkHSAdMBQVVfeXFMTUxMUng3d2xfYlFPWlk3R08yT0MxUmJXbVI3OHhRX0lEbUtIZ2FhLWszRlU5RHlYeE5oSS04QlBBZ2wwYlU3RUZZM0tyemY0RFdlMVJ0dDJENEhiNmRWN2FvZjUtMl9wemlSSFdVbHJHOWxad1gxWG53a3lvNTYwby02Tk1iVU9oVEl1b2tHaEFyVmtQLW94dGFHV3ZVMjBXb1JGRTZWVWNfMUpodGMtbG04azQwSmRBZmVXS3l0cGd4emZUdW9WR0hBOWZlbHVXNF9qbw?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-16T21:08:41.921Z",
-      "verifiedAt": "2026-12-16T21:08:41.921Z",
-      "expiresAt": "2026-12-19T21:08:41.921Z"
-    },
-    {
-      "id": "ca-c255a44f059b0e5390cd",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India committed to stronger ties with Bangladesh: Jaishankar Jagonews24",
-      "options": [
-        "Knowledge, technology vital to protecting sovereignty: PM tells children - Jagonews24",
-        "Bangladesh and Maldives sign 11 agreements, including direct shipping | Asia News - Yeni Safak English",
-        "Maldives welcomes Bangladeshi enterprise, expertise, ambition: Muizzu - Jagonews24",
-        "India committed to stronger ties with Bangladesh: Jaishankar - Jagonews24"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EUDIyQlVycGxHTnZ2MzVrTVhBVmg5aUx6X0kzYWE0TXlrU2swcGwxVlYwQWx3UUJOdkZNdzJNWkZDemxxTFZIM1NWYmc0OVpZTWl2MUJjTGJCbC1LbFE?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-16T21:08:41.921Z",
-      "verifiedAt": "2026-12-16T21:08:41.921Z",
-      "expiresAt": "2026-12-19T21:08:41.921Z"
-    },
-    {
-      "id": "ca-fed318c3becf59014c74",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Nahid calls for compensation from Pakistan, India for looting during Liberation War Jagonews24",
-      "options": [
-        "How a Dutchman helped Bangladesh fight for independence - Jagonews24",
-        "Nahid calls for compensation from Pakistan, India for looting during Liberation War - Jagonews24",
-        "Aim is to make Bangladesh next generation’s first choice, says Tarique - bdnews24.com",
-        "India-Bangladesh Water Cooperation: What shapes transboundary river governance? - The Indian Express"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80MzJ6Sy1BaGpMMFJmZDZzWnNkYkJnN3JkcE5xeTRpVjhzbzVCNXVwU0FHb0tLRjVkeVMtb2RJTnljeF9LN3BVSFlEQVZkdy15VEN0ZzY3cWNGeFpCRmc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-16T21:08:41.921Z",
-      "verifiedAt": "2026-12-16T21:08:41.921Z",
-      "expiresAt": "2026-12-19T21:08:41.921Z"
     }
   ]
 }
