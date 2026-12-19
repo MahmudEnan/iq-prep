@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-18T22:04:32.411Z",
-  "total": 21,
+  "updatedAt": "2026-12-19T12:20:21.263Z",
+  "total": 17,
   "questions": [
+    {
+      "id": "ca-59aef02766638735b560",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India-Bangladesh Ganga Water Treaty lapses after 30 years without renewal Decode Civils",
+      "options": [
+        "Plimmer hits ton as New Zealand beat Bangladesh by 8 wickets - Jagonews24",
+        "India-Bangladesh Ganga Water Treaty lapses after 30 years without renewal - Decode Civils",
+        "HSTU raises undergraduate admission seats to 2,225 - Jagonews24",
+        "Govt tells BCB not to issue NOC to Shakib Al Hasan - Jagonews24"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaHViakFJY3FXbURzUVZFMEtUM09aU194dW9QNWJkZUVHV0YyTzlRbGRsc1lzUm9xaEpRNmlTbTZHcldqQ0xDTUJWOGpzVzVlV0lMUW4wQkRRYXlMMVdIYzI3WksyQlltMDdlUFdhTFZiYTIybDNBSlhIb3FWLXhlSHNyS05xalo5Z0hNYkN2SlN0Z2lDRlI4VVQ3TloyQXZFc0gtZGJaQnpxd2NGLXpkRTcydGcydE0wTDNWNGNRZGJZOXdCZ1czc095c0RUNWl1a2wzMlpyT0lCTnM3aF94Vk9HMnBzRWNnRFV5QkpIQ0MzTm1DdWhKQkV3?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-19T12:20:21.263Z",
+      "verifiedAt": "2026-12-19T12:20:21.263Z",
+      "expiresAt": "2026-12-22T12:20:21.263Z"
+    },
     {
       "id": "ca-b380c8dd16ad676ab4d5",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: HSTU raises undergraduate admission seats to 2,225 Jagonews24",
@@ -289,96 +307,6 @@
       "createdAt": "2026-12-16T21:08:41.921Z",
       "verifiedAt": "2026-12-16T21:08:41.921Z",
       "expiresAt": "2026-12-19T21:08:41.921Z"
-    },
-    {
-      "id": "ca-2288b847310e14ea11d3",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Aim is to make Bangladesh next generation’s first choice, says Tarique bdnews24.com",
-      "options": [
-        "Knowledge, technology vital to protecting sovereignty: PM tells children - Jagonews24",
-        "Aim is to make Bangladesh next generation’s first choice, says Tarique - bdnews24.com",
-        "Bangladesh Seeks Ganges Pact with Guarantee Clause - GK Today",
-        "Bangladesh and Maldives sign 11 agreements, including direct shipping | Asia News - Yeni Safak English"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Ob01IWDZzS0VnSkZqOUM4S0pBbWptaU5SWE5TUW4yeHFtQ2RCaUV1aS0wWEZBemhabGZRWk5YWmdOTzNUM3FMRTNCR0UtREJSdHFuUQ?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-16T08:38:48.141Z",
-      "verifiedAt": "2026-12-16T08:38:48.141Z",
-      "expiresAt": "2026-12-19T08:38:48.141Z"
-    },
-    {
-      "id": "ca-c7596151cfc9c6e96452",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Knowledge, technology vital to protecting sovereignty: PM tells children Jagonews24",
-      "options": [
-        "Bangladesh awaits UAE decision on Benazir’s extradition: Zahed - Jagonews24",
-        "Knowledge, technology vital to protecting sovereignty: PM tells children - Jagonews24",
-        "Bangladesh and Maldives sign 11 agreements, including direct shipping | Asia News - Yeni Safak English",
-        "Maldives welcomes Bangladeshi enterprise, expertise, ambition: Muizzu - Jagonews24"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YQXhXNFJUVnYzRjFEUHVmXzRYUFYta1ZXYjJqbVBUYTZsaGhYNngwQTdpUUNFWlNkQjFhUHAyN3pPRm1NeTdqT2QxQ0JfNWpESERVSFloVFlsRmotV1E?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-16T08:38:48.141Z",
-      "verifiedAt": "2026-12-16T08:38:48.141Z",
-      "expiresAt": "2026-12-19T08:38:48.141Z"
-    },
-    {
-      "id": "ca-e597ca42ed351334d273",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: ECNEC approves 21 projects involving Tk 53,525.15cr Jagonews24",
-      "options": [
-        "Maldives welcomes Bangladeshi enterprise, expertise, ambition: Muizzu - Jagonews24",
-        "Knowledge, technology vital to protecting sovereignty: PM tells children - Jagonews24",
-        "Bangladesh awaits UAE decision on Benazir’s extradition: Zahed - Jagonews24",
-        "ECNEC approves 21 projects involving Tk 53,525.15cr - Jagonews24"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzSFlPemxyS0VsZWdCamNkOTJod2JOcXlkay01MExfa3VhNUNobmlYbm9jRzVDc1JLVjZ3WTVPZGoyZ19RRDgxN3BoaGcyQ29pem81RlJkVlk5c2FHMmc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-16T08:38:48.141Z",
-      "verifiedAt": "2026-12-16T08:38:48.141Z",
-      "expiresAt": "2026-12-19T08:38:48.141Z"
-    },
-    {
-      "id": "ca-59aef02766638735b560",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India-Bangladesh Ganga Water Treaty lapses after 30 years without renewal Decode Civils",
-      "options": [
-        "ECNEC approves 21 projects involving Tk 53,525.15cr - Jagonews24",
-        "India-Bangladesh Ganga Water Treaty lapses after 30 years without renewal - Decode Civils",
-        "Aim is to make Bangladesh next generation’s first choice, says Tarique - bdnews24.com",
-        "Bangladesh awaits UAE decision on Benazir’s extradition: Zahed - Jagonews24"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaHViakFJY3FXbURzUVZFMEtUM09aU194dW9QNWJkZUVHV0YyTzlRbGRsc1lzUm9xaEpRNmlTbTZHcldqQ0xDTUJWOGpzVzVlV0lMUW4wQkRRYXlMMVdIYzI3WksyQlltMDdlUFdhTFZiYTIybDNBSlhIb3FWLXhlSHNyS05xalo5Z0hNYkN2SlN0Z2lDRlI4VVQ3TloyQXZFc0gtZGJaQnpxd2NGLXpkRTcydGcydE0wTDNWNGNRZGJZOXdCZ1czc095c0RUNWl1a2wzMlpyT0lCTnM3aF94Vk9HMnBzRWNnRFV5QkpIQ0MzTm1DdWhKQkV3?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-16T08:38:48.141Z",
-      "verifiedAt": "2026-12-16T08:38:48.141Z",
-      "expiresAt": "2026-12-19T08:38:48.141Z"
-    },
-    {
-      "id": "ca-5dff52d3c72aef215845",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh Seeks Ganges Pact with Guarantee Clause GK Today",
-      "options": [
-        "ECNEC approves 21 projects involving Tk 53,525.15cr - Jagonews24",
-        "Maldives welcomes Bangladeshi enterprise, expertise, ambition: Muizzu - Jagonews24",
-        "Bangladesh awaits UAE decision on Benazir’s extradition: Zahed - Jagonews24",
-        "Bangladesh Seeks Ganges Pact with Guarantee Clause - GK Today"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KUTVnc2wzeWNENjB3aUwzaXNOQ3FsVEFmYnN5ZXJ4dVNkdVlrTXhKUXpwaFpRRWF1cExUTXN5LWFHUWhDbFlnZ3ZtRmg4Nk4tSzhkZk1SaEd5TENTM185ZS04bTBXRmRNSW9XYmVBWU1aRjFEU3lwVnB2ckxtckk?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-16T08:38:48.141Z",
-      "verifiedAt": "2026-12-16T08:38:48.141Z",
-      "expiresAt": "2026-12-19T08:38:48.141Z"
     }
   ]
 }
