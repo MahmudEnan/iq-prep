@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-20T12:27:23.606Z",
-  "total": 14,
+  "updatedAt": "2026-12-20T21:40:30.235Z",
+  "total": 15,
   "questions": [
+    {
+      "id": "ca-975c38ee08a92c2a146f",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Govt not taking Hasina’s return remarks seriously: Salahuddin Jagonews24",
+      "options": [
+        "Govt not taking Hasina’s return remarks seriously: Salahuddin - Jagonews24",
+        "MBBS, BDS admission test results today: Here’s how to check - Jagonews24",
+        "HSTU student found dead at female hostel in Dinajpur - Jagonews24",
+        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mZjdoNFZYY0hETmh5SXo0RjdoQlVkLXVLMktMZmVrOGlheW5HMmtJUHQ3N291YVh5SmM1T19FNVRUMjdSU0JsX3BEZzJUaGJoNWFfcXNzTGJkckF5WVE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-20T21:40:30.235Z",
+      "verifiedAt": "2026-12-20T21:40:30.235Z",
+      "expiresAt": "2026-12-23T21:40:30.235Z"
+    },
+    {
+      "id": "ca-b901835c724c0971c666",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: HSTU student found dead at female hostel in Dinajpur Jagonews24",
+      "options": [
+        "MBBS, BDS admission test results today: Here’s how to check - Jagonews24",
+        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
+        "HSTU student found dead at female hostel in Dinajpur - Jagonews24",
+        "Govt not taking Hasina’s return remarks seriously: Salahuddin - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oNXNsa2lHNzJGWm4zUDZ6N1RBbmVUVVVEdU5zZ1Zzd1FKR0g3X1RJY1NZOElSdXlZMmxfb3dxNUYzZ3g0dzB0SEhsVW5HOURkeWwya3Q4MEdDTGRtVVFF?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-20T21:40:30.235Z",
+      "verifiedAt": "2026-12-20T21:40:30.235Z",
+      "expiresAt": "2026-12-23T21:40:30.235Z"
+    },
+    {
+      "id": "ca-1b8e6d0b46ae6e218fd7",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: MBBS, BDS admission test results today: Here’s how to check Jagonews24",
+      "options": [
+        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
+        "MBBS, BDS admission test results today: Here’s how to check - Jagonews24",
+        "HSTU student found dead at female hostel in Dinajpur - Jagonews24",
+        "Govt not taking Hasina’s return remarks seriously: Salahuddin - Jagonews24"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oaWZrX1VkdG9GbnlkNjZwMDF4OHBieXZQUTJWRE43ZHRrVEY1QmMxTHIzeWZrN1lpcmdKUEhkX0k2RmloNjBKN0IwWDJXRmNkdHllLVVjdjBTX0JwTU1z?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-20T21:40:30.235Z",
+      "verifiedAt": "2026-12-20T21:40:30.235Z",
+      "expiresAt": "2026-12-23T21:40:30.235Z"
+    },
+    {
+      "id": "ca-58362a4a34f6de71371d",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh set for 7-day lockdown to curb virus Yeni Safak English",
+      "options": [
+        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
+        "HSTU student found dead at female hostel in Dinajpur - Jagonews24",
+        "MBBS, BDS admission test results today: Here’s how to check - Jagonews24",
+        "Govt not taking Hasina’s return remarks seriously: Salahuddin - Jagonews24"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZEJqSnNfa2lYWWppNGdpam9adkwtUXFvbzBzZEd3SkwwN0Y2aUZpNE56Q3ZKVHo0QWMxdkJSY2pGSkxjdjRlSXM3WEg0TzBaTkpxWHNFdXQ4WTVBSzU3Sk9wUzZRTWpaYzR3WFlqWVRCNDgxNWhBQUFrOU5CTXdITHdKZWxGMVJoLTR6cmFPcw?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-20T21:40:30.235Z",
+      "verifiedAt": "2026-12-20T21:40:30.235Z",
+      "expiresAt": "2026-12-23T21:40:30.235Z"
+    },
     {
       "id": "ca-33730d2621680f78696b",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh Secures 795 Million Dollars in ADB Loans BeritaJejaring.co.id",
@@ -199,60 +271,6 @@
       "createdAt": "2026-12-17T22:09:44.054Z",
       "verifiedAt": "2026-12-17T22:09:44.054Z",
       "expiresAt": "2026-12-20T22:09:44.054Z"
-    },
-    {
-      "id": "ca-6bc6d68765d27a0fe73a",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Discussions over PM's India visit, Ganges treaty underway : Humaiun Jagonews24",
-      "options": [
-        "Aim is to make Bangladesh next generation’s first choice, says Tarique - bdnews24.com",
-        "Discussions over PM's India visit, Ganges treaty underway : Humaiun - Jagonews24",
-        "Path to $1 trillion economy by 2034: Titumir - Bangladesh Sangbad Sangstha (BSS)",
-        "Govt issues gazette renaming police ATU as Special Response Unit - Jagonews24"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02bjdQdzUxc1IxeGpmRjZOREVCY2dFVkp6S1FDYXk3Wll1NUFFSmgwTVNrOUc2Qlc0WnFyand2dHZIaVRMV2pBM1FCYmFreFVseTI5RjJpNGFnZHVOUUE?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-17T13:16:00.383Z",
-      "verifiedAt": "2026-12-17T13:16:00.383Z",
-      "expiresAt": "2026-12-20T13:16:00.383Z"
-    },
-    {
-      "id": "ca-aac6658c44f1a2ecbb79",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: NTRCA teacher recruitment circular planned by Dec 31: Minister Jagonews24",
-      "options": [
-        "NTRCA teacher recruitment circular planned by Dec 31: Minister - Jagonews24",
-        "How a Dutchman helped Bangladesh fight for independence - Jagonews24",
-        "Discussions over PM's India visit, Ganges treaty underway : Humaiun - Jagonews24",
-        "Aim is to make Bangladesh next generation’s first choice, says Tarique - bdnews24.com"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4V2huZXpsd0tYUUdyVG1PaGNlSExzRWJDRGJQRWxGWC1feHN2LWNLV2RIM3VLdHpZTnZjU01Ubnk5M0dJX2VjcnZTaXVzQWpQQjZMck0yOXZ1X2ZoQ3ZV?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-17T13:16:00.383Z",
-      "verifiedAt": "2026-12-17T13:16:00.383Z",
-      "expiresAt": "2026-12-20T13:16:00.383Z"
-    },
-    {
-      "id": "ca-8bafbc638d1d636690aa",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Govt issues gazette renaming police ATU as Special Response Unit Jagonews24",
-      "options": [
-        "Path to $1 trillion economy by 2034: Titumir - Bangladesh Sangbad Sangstha (BSS)",
-        "How a Dutchman helped Bangladesh fight for independence - Jagonews24",
-        "Govt issues gazette renaming police ATU as Special Response Unit - Jagonews24",
-        "NTRCA teacher recruitment circular planned by Dec 31: Minister - Jagonews24"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1NFB0TTY2bE5UN0FPUjJjQUVUZERuOHN3QV9ZV1QxWWlwSGFyaTVPZC1EcERaUlBGTFdzc1FaeFRXNm9KM0dybkZXLXczOEgtSXNXLW5XR3lDa3lHMUE?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-17T13:16:00.383Z",
-      "verifiedAt": "2026-12-17T13:16:00.383Z",
-      "expiresAt": "2026-12-20T13:16:00.383Z"
     }
   ]
 }
