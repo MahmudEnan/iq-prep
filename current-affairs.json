@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T05:10:16.738Z",
-  "total": 15,
+  "updatedAt": "2026-12-20T12:27:23.606Z",
+  "total": 14,
   "questions": [
     {
       "id": "ca-33730d2621680f78696b",
@@ -253,24 +253,6 @@
       "createdAt": "2026-12-17T13:16:00.383Z",
       "verifiedAt": "2026-12-17T13:16:00.383Z",
       "expiresAt": "2026-12-20T13:16:00.383Z"
-    },
-    {
-      "id": "ca-27014fa7f189bf5a176b",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Path to $1 trillion economy by 2034: Titumir Bangladesh Sangbad Sangstha (BSS)",
-      "options": [
-        "Path to $1 trillion economy by 2034: Titumir - Bangladesh Sangbad Sangstha (BSS)",
-        "How a Dutchman helped Bangladesh fight for independence - Jagonews24",
-        "Aim is to make Bangladesh next generation’s first choice, says Tarique - bdnews24.com",
-        "India committed to stronger ties with Bangladesh: Jaishankar - Jagonews24"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FTlk1V3diRlNVMzN6YzQ5OENuX1RtUjJxaTROektPQk1mZlN5alRDcnFXRVo1Ql9UclAwdlB2dUViZTROT3k2QVctOA?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-17T05:59:03.533Z",
-      "verifiedAt": "2026-12-17T05:59:03.533Z",
-      "expiresAt": "2026-12-20T05:59:03.533Z"
     }
   ]
 }
