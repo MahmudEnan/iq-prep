@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-21T05:47:51.044Z",
-  "total": 17,
+  "updatedAt": "2026-12-21T15:34:57.303Z",
+  "total": 19,
   "questions": [
+    {
+      "id": "ca-ed811365c61bf6011d96",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: School assembly headlines for December 22: Read the latest updates across India, world, business and sport The Economic Times",
+      "options": [
+        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
+        "School assembly headlines for December 22: Read the latest updates across India, world, business and sport - The Economic Times",
+        "Some financial services run on limited basis amid cyber threats: Khosru - Jagonews24",
+        "India-Bangladesh Water Cooperation: What shapes transboundary river governance? - The Indian Express"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQmNXYjhqTkthc21ncHdXMHV3S25yUDFiVkNodnJYWGpBeERvUVhSaWVsaV9PUFVoOVcxT21INW1LcFVJbmtrNG5EN1FocEhEaGcyR3RrVU10cmREd1JILTRlWW1UOGVKUUF4ZFdNTXlWM3M3ZThNMDFvSHFwNjc4Q1o4S2JidEZpT3FfajEtd25oYlBfNHhpTjV6UVc2bncxVWNQUmh3eGdsTGhSVmc0MWgwZzloQ3VLSVhLUkE3TUNRWGRWeXdTdmRMbG5rbmt3b2h5bENaZnFBX0lSekp6WWZCZTVnVHBPbmxTTkRyRlpVdFB6Z0JlTk43M3lfRGtKTDBVeE1R0gGLAkFVX3lxTE13YjBZbmlyZ3NINzVJdGt3blBrVVVib3RGQjVobnVwUGhKTnplN3JKMGZfQTFzajRMV2NuaUthRGZnQ09uYmRPVzN1WUd6UzZuYVNfSDM3OFdsM3RQS2RrVmx2OU9qM1pmSzFCSHBhczhXcUNacENXZ3J6cTlfa1VRTGlvRkVfWnY5NlBKdG5XSi1CNHRfa2FyN3BMN1NWUmx6VmkyRlJwUGJhRVBLTFR5dllIanhEZVZoaV9zRDFBd2xpZHNpLXZMeHNpbzRRVjFNVVNJZlpBUEprOUJOT250SkIyN2ZkSE9hTTczOElxVUZ3QXVFT3F1Y2NjNmVLUS1PenRzbVctQ2hTYw?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-21T15:34:57.303Z",
+      "verifiedAt": "2026-12-21T15:34:57.303Z",
+      "expiresAt": "2026-12-24T15:34:57.303Z"
+    },
+    {
+      "id": "ca-cd4705feac8d370cab74",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Some financial services run on limited basis amid cyber threats: Khosru Jagonews24",
+      "options": [
+        "School assembly headlines for December 22: Read the latest updates across India, world, business and sport - The Economic Times",
+        "Some financial services run on limited basis amid cyber threats: Khosru - Jagonews24",
+        "How to stay safe while using internet and mobile banking - Jagonews24",
+        "India-Bangladesh Water Cooperation: What shapes transboundary river governance? - The Indian Express"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4WVNKZFFMc3JfV1NQc3FGcTNTSEN1UjhYOE9VYzZNVk5iYXgyUXBFSW1SSnBCbXpwS243b1dPREY0aUVXY1RHZHQ5anFsZ2NjZGctQ3BzYV94dVpkTUE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-21T15:34:57.303Z",
+      "verifiedAt": "2026-12-21T15:34:57.303Z",
+      "expiresAt": "2026-12-24T15:34:57.303Z"
+    },
+    {
+      "id": "ca-f7a62cd0721f683e1757",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh Grants Magistrate Powers to Army Officers on Border Duty GK Today",
+      "options": [
+        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today",
+        "Sports state minister Aminul Haq clarifies government position on Shakib NOC - bdglobaltimes.com",
+        "Army officers on deputation to BGB get special magistracy powers - Jagonews24",
+        "How to stay safe while using internet and mobile banking - Jagonews24"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWTZfdW1hSjMyWkRYWWtma0huaVNWeEM0WENzaHdFS3FETTVYWDI0UjVkSnR1dW96eUQ4OXJid1JYNWZCcU5OMW9GTWJfWlBqMWh2VXBaZ0V2WWhYeWFlWnB1X09wZ0pjMjZHTmZYSWNkMzFwT29fRWdFS0g4YmRfWTJDQVJpVWlmV3ZuVDZwckpKNHlZSUE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-21T15:34:57.303Z",
+      "verifiedAt": "2026-12-21T15:34:57.303Z",
+      "expiresAt": "2026-12-24T15:34:57.303Z"
+    },
     {
       "id": "ca-892d0ae929901d6181fd",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: How to stay safe while using internet and mobile banking Jagonews24",
@@ -289,24 +343,6 @@
       "createdAt": "2026-12-18T22:04:32.411Z",
       "verifiedAt": "2026-12-18T22:04:32.411Z",
       "expiresAt": "2026-12-21T22:04:32.411Z"
-    },
-    {
-      "id": "ca-ec2e2900cc4001fc9aa5",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh disputes Saudi claim over burial of 2 executed nationals Jagonews24",
-      "options": [
-        "Discussions over PM's India visit, Ganges treaty underway : Humaiun - Jagonews24",
-        "Govt issues gazette renaming police ATU as Special Response Unit - Jagonews24",
-        "Bangladesh disputes Saudi claim over burial of 2 executed nationals - Jagonews24",
-        "Path to $1 trillion economy by 2034: Titumir - Bangladesh Sangbad Sangstha (BSS)"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oaENCY25uUWhNYTZFMm5Xdm1FNGt5N3YyTERtYkJrbG5yZ05oSkMwQ1dsX0pzV0hlT3d5cTFvOFdXUmwzSEhoTGlUa0lVYVRmTlFMOHlDMUxwOVoxMWc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-18T12:53:40.730Z",
-      "verifiedAt": "2026-12-18T12:53:40.730Z",
-      "expiresAt": "2026-12-21T12:53:40.730Z"
     }
   ]
 }
