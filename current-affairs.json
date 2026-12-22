@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-22T14:11:13.513Z",
-  "total": 22,
+  "updatedAt": "2026-12-22T23:12:36.513Z",
+  "total": 23,
   "questions": [
+    {
+      "id": "ca-eb919dfc88e03ab1f5ee",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: BB names 14 banks, financial entities hit by cyberattacks Jagonews24",
+      "options": [
+        "Bangladesh opposition alliance to contest polls 'to rescue democracy' - Yeni Safak English",
+        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
+        "BB names 14 banks, financial entities hit by cyberattacks - Jagonews24",
+        "Hasina “dead episode”, Dhaka, Delhi need to explore new horizons: Humaiun - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HM2p1blJReDN3ZHNpY3ViTmYzSWVOdkRJdkJJLWpITXcwYVhlY1FNWUxUZGxUMFRFTEE1Tjgwb0Jxb2RObXJhd3poWWxVZkpSRWRuV3BYVW10S2NjLWc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-22T23:12:36.513Z",
+      "verifiedAt": "2026-12-22T23:12:36.513Z",
+      "expiresAt": "2026-12-25T23:12:36.513Z"
+    },
+    {
+      "id": "ca-c0d247de13b857ac5c60",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Hasina “dead episode”, Dhaka, Delhi need to explore new horizons: Humaiun Jagonews24",
+      "options": [
+        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today",
+        "Sheikh Hasina announces Dec 25-27 as possible return dates - Jagonews24",
+        "Hasina “dead episode”, Dhaka, Delhi need to explore new horizons: Humaiun - Jagonews24",
+        "Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates - Careers360"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ibUxmenI1eUI5TjEyNTZwSkYyYm92N0llbjBybTNJRHdXamxmUVAwSkczZWdiRDdyTXl0cTRyTHRpYjNTaUU5OGlQMFR0dDg0YzZ1aDhMUW93bmwwbFE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-22T23:12:36.513Z",
+      "verifiedAt": "2026-12-22T23:12:36.513Z",
+      "expiresAt": "2026-12-25T23:12:36.513Z"
+    },
+    {
+      "id": "ca-8b48afbe866c114bed6b",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh opposition alliance to contest polls 'to rescue democracy' Yeni Safak English",
+      "options": [
+        "Wage board formed for EPZ workers - Jagonews24",
+        "Hasina “dead episode”, Dhaka, Delhi need to explore new horizons: Humaiun - Jagonews24",
+        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today",
+        "Bangladesh opposition alliance to contest polls 'to rescue democracy' - Yeni Safak English"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOHZ1eTl0RG44bFhiY3M3bDhZTVVkY1BIalFkcHRxZmtxMWF6dWNDWXlOTHlhcDZLTVczQWxHQVVjVDBHbXFldlVVVFd6MHZTMlE2cmZrYnMxY1JXS2I3THpNeWVRWjBCSDBnakVCQnctdWQ2Sll6SzY2V0d3TmszaTN2Ti1qeVkzUW43OGVuR2pfVTdKOG5iaTM2VG5TN09DbXVVaFhqYy1WZw?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-22T23:12:36.513Z",
+      "verifiedAt": "2026-12-22T23:12:36.513Z",
+      "expiresAt": "2026-12-25T23:12:36.513Z"
+    },
     {
       "id": "ca-6e7f61a4680af48d96a9",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Dhaka, Delhi must move beyond irritants, explore new horizons: Humaiun Jagonews24",
@@ -361,42 +415,6 @@
       "createdAt": "2026-12-20T21:40:30.235Z",
       "verifiedAt": "2026-12-20T21:40:30.235Z",
       "expiresAt": "2026-12-23T21:40:30.235Z"
-    },
-    {
-      "id": "ca-33730d2621680f78696b",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh Secures 795 Million Dollars in ADB Loans BeritaJejaring.co.id",
-      "options": [
-        "Bangladesh Secures 795 Million Dollars in ADB Loans as India Talks Advance - cwibc.co.id",
-        "Bangladesh Secures 795 Million Dollars in ADB Loans - BeritaJejaring.co.id",
-        "Govt tells BCB not to issue NOC to Shakib Al Hasan - Jagonews24",
-        "Govt ready to collectively counter any plot against Bangladesh: Humaiun - Jagonews24"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SamdGWDJIanFmUkVYeUJOb1R0UWRla2VINFQ4aEEwZHg5dGJtWGRWV3pidElOYlVWR255ekh3V2Nzcmk0QUhXTE1wSzlNVjduSm5mRjhZYUI0ZjhnUWhqRWU3SGQxU3BmYm0yRVpIZlhwZw?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-19T21:24:58.760Z",
-      "verifiedAt": "2026-12-19T21:24:58.760Z",
-      "expiresAt": "2026-12-22T21:24:58.760Z"
-    },
-    {
-      "id": "ca-2c681dbf30310c2d5f87",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh Secures 795 Million Dollars in ADB Loans as India Talks Advance cwibc.co.id",
-      "options": [
-        "Govt ready to collectively counter any plot against Bangladesh: Humaiun - Jagonews24",
-        "Bangladesh Secures 795 Million Dollars in ADB Loans as India Talks Advance - cwibc.co.id",
-        "India-Bangladesh Ganga Water Treaty lapses after 30 years without renewal - Decode Civils",
-        "Bangladesh Secures 795 Million Dollars in ADB Loans - BeritaJejaring.co.id"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53VDZzU0t0a0w5d0NMSDhmN3lCdVFTM3h6clBzOUJUb3BfUGFTZmt6NTZBNGRERkZ3Q1BPekVmYnhOaXdZeWxzTXJDd2hmM1czM2JISHRYVzFaWGkwNk5aQTA3RXlidw?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-19T21:24:58.760Z",
-      "verifiedAt": "2026-12-19T21:24:58.760Z",
-      "expiresAt": "2026-12-22T21:24:58.760Z"
     }
   ]
 }
