@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-21T15:34:57.303Z",
-  "total": 19,
+  "updatedAt": "2026-12-22T00:42:08.782Z",
+  "total": 15,
   "questions": [
+    {
+      "id": "ca-1c67cab8f626b2f67216",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates Careers360",
+      "options": [
+        "Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates - Careers360",
+        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today",
+        "Army officers on deputation to BGB get special magistracy powers - Jagonews24",
+        "Govt not taking Hasina’s return remarks seriously: Salahuddin - Jagonews24"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"world international current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE92U2JWUGdMd1ZxLUZmMGluXzJqX3FKb2Q1OEVEVlllWXpraW91enkwaVFwcU5ob0pCU2lGZnpnaE5xRy1EeVkxWWVkNGJxeXJZbnJMcHdjQU1qR0xTZ3pBcXhpWWVQMUNoSThzRFhrMTU3UQ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-22T00:42:08.782Z",
+      "verifiedAt": "2026-12-22T00:42:08.782Z",
+      "expiresAt": "2026-12-25T00:42:08.782Z"
+    },
     {
       "id": "ca-ed811365c61bf6011d96",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: School assembly headlines for December 22: Read the latest updates across India, world, business and sport The Economic Times",
@@ -253,96 +271,6 @@
       "createdAt": "2026-12-19T12:20:21.263Z",
       "verifiedAt": "2026-12-19T12:20:21.263Z",
       "expiresAt": "2026-12-22T12:20:21.263Z"
-    },
-    {
-      "id": "ca-b380c8dd16ad676ab4d5",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: HSTU raises undergraduate admission seats to 2,225 Jagonews24",
-      "options": [
-        "Hasina tied Bangladesh’s sovereignty to ‘Delhi’s throne’: Rizvi - Jagonews24",
-        "HSTU raises undergraduate admission seats to 2,225 - Jagonews24",
-        "Discussions over PM's India visit, Ganges treaty underway : Humaiun - Jagonews24",
-        "Plimmer hits ton as New Zealand beat Bangladesh by 8 wickets - Jagonews24"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PODVYVUFGcFZaOUFHSGY1VHo4STZRd1RBYThmcGNrcElvd0F6c2ZwRDZoS1hvblg5Skw3MmNsVmtkTVhFdllnemIwRUR5RDZYbjBOS0x5SW5ydmt1NWlR?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-18T22:04:32.411Z",
-      "verifiedAt": "2026-12-18T22:04:32.411Z",
-      "expiresAt": "2026-12-21T22:04:32.411Z"
-    },
-    {
-      "id": "ca-baaa736c7a96931c4803",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Govt ready to collectively counter any plot against Bangladesh: Humaiun Jagonews24",
-      "options": [
-        "Tk 17,000 inadequate for garment workers: Porwar - Jagonews24",
-        "Discussions over PM's India visit, Ganges treaty underway : Humaiun - Jagonews24",
-        "India-Bangladesh Ganga Water Treaty lapses after 30 years without renewal - Decode Civils",
-        "Govt ready to collectively counter any plot against Bangladesh: Humaiun - Jagonews24"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CNEpLYlZlWHZFTkFGTmVJMXV1RnJrRG5NSzB3NVZjdFF4MUF2c0pKUnRWQWJaTG5NdGhFMTlQOEczSVc2SDg3c3pkSVhubmR1MzNIREpkMy1xU0Z2Rmc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-18T22:04:32.411Z",
-      "verifiedAt": "2026-12-18T22:04:32.411Z",
-      "expiresAt": "2026-12-21T22:04:32.411Z"
-    },
-    {
-      "id": "ca-daa8a77fe650de24ebd2",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Govt tells BCB not to issue NOC to Shakib Al Hasan Jagonews24",
-      "options": [
-        "Govt tells BCB not to issue NOC to Shakib Al Hasan - Jagonews24",
-        "Tk 17,000 inadequate for garment workers: Porwar - Jagonews24",
-        "Govt ready to collectively counter any plot against Bangladesh: Humaiun - Jagonews24",
-        "India-Bangladesh Ganga Water Treaty lapses after 30 years without renewal - Decode Civils"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9naXVhSkdDd294U0UtS0NuLXhzdHZnaEU3WUVsQ2NLb3BIbEFfOWxqRGotU2lCWnhheld4dE5HeWxMSGY2cFkxbS01Ynk1YXUzbUZyMGUwVE1uU3c?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-18T22:04:32.411Z",
-      "verifiedAt": "2026-12-18T22:04:32.411Z",
-      "expiresAt": "2026-12-21T22:04:32.411Z"
-    },
-    {
-      "id": "ca-6bc260cce03f23293bf7",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Plimmer hits ton as New Zealand beat Bangladesh by 8 wickets Jagonews24",
-      "options": [
-        "Plimmer hits ton as New Zealand beat Bangladesh by 8 wickets - Jagonews24",
-        "Govt ready to collectively counter any plot against Bangladesh: Humaiun - Jagonews24",
-        "Path to $1 trillion economy by 2034: Titumir - Bangladesh Sangbad Sangstha (BSS)",
-        "Tk 17,000 inadequate for garment workers: Porwar - Jagonews24"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LT0VJUG1zbHlOTTJ6MzF2QVBzV01ZeER3eWh0NVJkRXJXRzZhUThtaUJ3a0E5NV9FRmJyMkFNd3djSnM0azFqQzlMNjJoQllDWVk0ZzQ3cEpQNjA?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-18T22:04:32.411Z",
-      "verifiedAt": "2026-12-18T22:04:32.411Z",
-      "expiresAt": "2026-12-21T22:04:32.411Z"
-    },
-    {
-      "id": "ca-ceb82f3fd2e4a3c34417",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: MBBS, BDS admission tests held Jagonews24",
-      "options": [
-        "India-Bangladesh Ganga Water Treaty lapses after 30 years without renewal - Decode Civils",
-        "MBBS, BDS admission tests held - Jagonews24",
-        "HSTU raises undergraduate admission seats to 2,225 - Jagonews24",
-        "Hasina tied Bangladesh’s sovereignty to ‘Delhi’s throne’: Rizvi - Jagonews24"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZSDZhdm9jOUMweXFDaUI5bTJManRVd3ZsblIxYnMzNktHQ0JHNWs3T2l4VjN3dVRoOXZZUW1FUmRDYmJjbE5PRXBmd2FxTFZOeVo0b3BwcDJFdXRTR2FN?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-18T22:04:32.411Z",
-      "verifiedAt": "2026-12-18T22:04:32.411Z",
-      "expiresAt": "2026-12-21T22:04:32.411Z"
     }
   ]
 }
