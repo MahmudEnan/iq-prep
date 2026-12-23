@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-23T13:55:55.849Z",
-  "total": 30,
+  "updatedAt": "2026-12-23T23:04:23.926Z",
+  "total": 32,
   "questions": [
+    {
+      "id": "ca-6e7afda037b1b0a4a008",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: AIDCQ eyes January start for $2bn AI data centre in Bangladesh Jagonews24",
+      "options": [
+        "Pakistan's export growth tops India, Bangladesh: Leader - Yeni Safak English",
+        "AIDCQ eyes January start for $2bn AI data centre in Bangladesh - Jagonews24",
+        "Humaiun briefs diplomats on current situation - Bangladesh Sangbad Sangstha (BSS)",
+        "Bangladesh to import 100,000 tonnes of diesel from India in six months - Jagonews24"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MQ3RZYmszVkJOaVRtWjJnZko2ak5INWRHNDhOOWxMemNIUUd4c2piQ0FCbmVaZEJiYnlwSXVfTl9GeWFFOWRkWU9QWEhXX3Y0ZW9ibDBwam9JcndUM3c?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-23T23:04:23.926Z",
+      "verifiedAt": "2026-12-23T23:04:23.926Z",
+      "expiresAt": "2026-12-26T23:04:23.926Z"
+    },
+    {
+      "id": "ca-f7bd243ecd6249d5d3ed",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: BB cuts interest rate in effort to rejuvenate economy Jagonews24",
+      "options": [
+        "AIDCQ eyes January start for $2bn AI data centre in Bangladesh - Jagonews24",
+        "BB cuts interest rate in effort to rejuvenate economy - Jagonews24",
+        "Plan to help women hit by climate change in Bangladesh - Yeni Safak English",
+        "Humaiun briefs diplomats on current situation - Bangladesh Sangbad Sangstha (BSS)"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5VHE0ZVVXOUlfeXN1LWdiQU84TV93eGNPM1l6SXZ0Q0h0a2Z3cDk5MlhMY3hYTE1NMXBjQTRxUlFvZGdIbTIzZEg2b3RycUVENmxfSFp1RzJTVVVCZHc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-23T23:04:23.926Z",
+      "verifiedAt": "2026-12-23T23:04:23.926Z",
+      "expiresAt": "2026-12-26T23:04:23.926Z"
+    },
+    {
+      "id": "ca-fe91d8dec8f7ebbd4519",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: PM to inaugurate Dhaka Int'l Trade Fair on January 1 Jagonews24",
+      "options": [
+        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today",
+        "Switzerland, UNFPA sign CHF 2m deal to support Rohingyas, host communities - Jagonews24",
+        "PM to inaugurate Dhaka Int'l Trade Fair on January 1 - Jagonews24",
+        "Shafiqul Alam gets back Tk 10 lakh stolen in cyberattack - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54S3lGVEhOV3k0Qk8temJGN3ZEaFN1YlhvOFNLMjNwLUpwWVlOaXVmdVZmZ3BlcXQwcmlyNnVzNm1CNWIxSDY1dzdOdGRyZ2NzSFl4c0lJLUlOaEZ0Zmc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-23T23:04:23.926Z",
+      "verifiedAt": "2026-12-23T23:04:23.926Z",
+      "expiresAt": "2026-12-26T23:04:23.926Z"
+    },
+    {
+      "id": "ca-e8e4ee10930d85f43bf3",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Humaiun briefs diplomats on current situation Bangladesh Sangbad Sangstha (BSS)",
+      "options": [
+        "Pakistan's export growth tops India, Bangladesh: Leader - Yeni Safak English",
+        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
+        "AIDCQ eyes January start for $2bn AI data centre in Bangladesh - Jagonews24",
+        "Humaiun briefs diplomats on current situation - Bangladesh Sangbad Sangstha (BSS)"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wbXlTRTVFLV9BVlg3T1ItdVJHSjVmZzZ0VjN1STBySkpKTlhPZ09HbXJGQ3F0TFM1NFpMMmV5NEotMWMwVHFXUnFlRUJvQVRZZHpv?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-23T23:04:23.926Z",
+      "verifiedAt": "2026-12-23T23:04:23.926Z",
+      "expiresAt": "2026-12-26T23:04:23.926Z"
+    },
+    {
+      "id": "ca-2e628483e80b1029066c",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Plan to help women hit by climate change in Bangladesh Yeni Safak English",
+      "options": [
+        "Humaiun briefs diplomats on current situation - Bangladesh Sangbad Sangstha (BSS)",
+        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
+        "Plan to help women hit by climate change in Bangladesh - Yeni Safak English",
+        "Shafiqul Alam gets back Tk 10 lakh stolen in cyberattack - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR1RWRHlqUGZkQ3pLVlZtX2pTbDQ2LXdJUU91VnFjZ0xMVk9MRi0xYVpVU0xLTXhuRHZLYmFad0k0Unp1Vmt1aGlzS0VjTUN5bHVfdlhGNlp2TVNYQjZZRHU5TWZocng1bG9xSk5UWF8wT0QtWURiYWNJVXdTLXFlLVFyal9pQ05TdjRYVHV3dVhpd1JST2YxXw?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-23T23:04:23.926Z",
+      "verifiedAt": "2026-12-23T23:04:23.926Z",
+      "expiresAt": "2026-12-26T23:04:23.926Z"
+    },
+    {
+      "id": "ca-58362a4a34f6de71371d",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh set for 7-day lockdown to curb virus Yeni Safak English",
+      "options": [
+        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
+        "Switzerland, UNFPA sign CHF 2m deal to support Rohingyas, host communities - Jagonews24",
+        "Shafiqul Alam gets back Tk 10 lakh stolen in cyberattack - Jagonews24",
+        "PRAN launches Bangladesh’s first commercial egg export to Bhutan - Jagonews24"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZEJqSnNfa2lYWWppNGdpam9adkwtUXFvbzBzZEd3SkwwN0Y2aUZpNE56Q3ZKVHo0QWMxdkJSY2pGSkxjdjRlSXM3WEg0TzBaTkpxWHNFdXQ4WTVBSzU3Sk9wUzZRTWpaYzR3WFlqWVRCNDgxNWhBQUFrOU5CTXdITHdKZWxGMVJoLTR6cmFPcw?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-23T23:04:23.926Z",
+      "verifiedAt": "2026-12-23T23:04:23.926Z",
+      "expiresAt": "2026-12-26T23:04:23.926Z"
+    },
     {
       "id": "ca-ffa69b631bb29c22372b",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh to import 100,000 tonnes of diesel from India in six months Jagonews24",
@@ -469,78 +577,6 @@
       "createdAt": "2026-12-21T05:47:51.044Z",
       "verifiedAt": "2026-12-21T05:47:51.044Z",
       "expiresAt": "2026-12-24T05:47:51.044Z"
-    },
-    {
-      "id": "ca-975c38ee08a92c2a146f",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Govt not taking Hasina’s return remarks seriously: Salahuddin Jagonews24",
-      "options": [
-        "Govt not taking Hasina’s return remarks seriously: Salahuddin - Jagonews24",
-        "MBBS, BDS admission test results today: Here’s how to check - Jagonews24",
-        "HSTU student found dead at female hostel in Dinajpur - Jagonews24",
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mZjdoNFZYY0hETmh5SXo0RjdoQlVkLXVLMktMZmVrOGlheW5HMmtJUHQ3N291YVh5SmM1T19FNVRUMjdSU0JsX3BEZzJUaGJoNWFfcXNzTGJkckF5WVE?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-20T21:40:30.235Z",
-      "verifiedAt": "2026-12-20T21:40:30.235Z",
-      "expiresAt": "2026-12-23T21:40:30.235Z"
-    },
-    {
-      "id": "ca-b901835c724c0971c666",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: HSTU student found dead at female hostel in Dinajpur Jagonews24",
-      "options": [
-        "MBBS, BDS admission test results today: Here’s how to check - Jagonews24",
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
-        "HSTU student found dead at female hostel in Dinajpur - Jagonews24",
-        "Govt not taking Hasina’s return remarks seriously: Salahuddin - Jagonews24"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oNXNsa2lHNzJGWm4zUDZ6N1RBbmVUVVVEdU5zZ1Zzd1FKR0g3X1RJY1NZOElSdXlZMmxfb3dxNUYzZ3g0dzB0SEhsVW5HOURkeWwya3Q4MEdDTGRtVVFF?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-20T21:40:30.235Z",
-      "verifiedAt": "2026-12-20T21:40:30.235Z",
-      "expiresAt": "2026-12-23T21:40:30.235Z"
-    },
-    {
-      "id": "ca-1b8e6d0b46ae6e218fd7",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: MBBS, BDS admission test results today: Here’s how to check Jagonews24",
-      "options": [
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
-        "MBBS, BDS admission test results today: Here’s how to check - Jagonews24",
-        "HSTU student found dead at female hostel in Dinajpur - Jagonews24",
-        "Govt not taking Hasina’s return remarks seriously: Salahuddin - Jagonews24"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oaWZrX1VkdG9GbnlkNjZwMDF4OHBieXZQUTJWRE43ZHRrVEY1QmMxTHIzeWZrN1lpcmdKUEhkX0k2RmloNjBKN0IwWDJXRmNkdHllLVVjdjBTX0JwTU1z?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-20T21:40:30.235Z",
-      "verifiedAt": "2026-12-20T21:40:30.235Z",
-      "expiresAt": "2026-12-23T21:40:30.235Z"
-    },
-    {
-      "id": "ca-58362a4a34f6de71371d",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh set for 7-day lockdown to curb virus Yeni Safak English",
-      "options": [
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
-        "HSTU student found dead at female hostel in Dinajpur - Jagonews24",
-        "MBBS, BDS admission test results today: Here’s how to check - Jagonews24",
-        "Govt not taking Hasina’s return remarks seriously: Salahuddin - Jagonews24"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZEJqSnNfa2lYWWppNGdpam9adkwtUXFvbzBzZEd3SkwwN0Y2aUZpNE56Q3ZKVHo0QWMxdkJSY2pGSkxjdjRlSXM3WEg0TzBaTkpxWHNFdXQ4WTVBSzU3Sk9wUzZRTWpaYzR3WFlqWVRCNDgxNWhBQUFrOU5CTXdITHdKZWxGMVJoLTR6cmFPcw?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-20T21:40:30.235Z",
-      "verifiedAt": "2026-12-20T21:40:30.235Z",
-      "expiresAt": "2026-12-23T21:40:30.235Z"
     }
   ]
 }
