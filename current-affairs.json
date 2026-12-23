@@ -1,7 +1,115 @@
 {
-  "updatedAt": "2026-12-23T06:08:10.173Z",
-  "total": 24,
+  "updatedAt": "2026-12-23T13:55:55.849Z",
+  "total": 30,
   "questions": [
+    {
+      "id": "ca-ffa69b631bb29c22372b",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh to import 100,000 tonnes of diesel from India in six months Jagonews24",
+      "options": [
+        "Shafiqul Alam gets back Tk 10 lakh stolen in cyberattack - Jagonews24",
+        "Bangladesh to import 100,000 tonnes of diesel from India in six months - Jagonews24",
+        "Save the Children seeks help for Bangladesh amid virus - Yeni Safak English",
+        "Switzerland, UNFPA sign CHF 2m deal to support Rohingyas, host communities - Jagonews24"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SWXo3RWtaU21PVS1BUUJTQnlmUnhmMXBNSlNvekd4dU9iMWpzM1dHemxSZm92c0lNSWpaRWNPb3JDLWFSc2VUMzNBZ01BazVxZ3dSSVo4dXZkMzgyUWc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-23T13:55:55.849Z",
+      "verifiedAt": "2026-12-23T13:55:55.849Z",
+      "expiresAt": "2026-12-26T13:55:55.849Z"
+    },
+    {
+      "id": "ca-43dd4f40f941a2a28bb5",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: World Bank approves $378m for Bangladesh's health, digital sectors Jagonews24",
+      "options": [
+        "Save the Children seeks help for Bangladesh amid virus - Yeni Safak English",
+        "World Bank approves $378m for Bangladesh's health, digital sectors - Jagonews24",
+        "Bangladesh to import 100,000 tonnes of diesel from India in six months - Jagonews24",
+        "Shafiqul Alam gets back Tk 10 lakh stolen in cyberattack - Jagonews24"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05QUVIYTRNSVh5d1JVT0dzSGdLUFkxaERDOTB6em1GdEZMTkRpS1ljblNpcTVxcGhUNWJWczkxNTlpRFdtblRNM2hnbENTMUY1Tlh1NzA3SjdQR2hNSlE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-23T13:55:55.849Z",
+      "verifiedAt": "2026-12-23T13:55:55.849Z",
+      "expiresAt": "2026-12-26T13:55:55.849Z"
+    },
+    {
+      "id": "ca-0bbb02f7ab650da81b69",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Switzerland, UNFPA sign CHF 2m deal to support Rohingyas, host communities Jagonews24",
+      "options": [
+        "Shafiqul Alam gets back Tk 10 lakh stolen in cyberattack - Jagonews24",
+        "Switzerland, UNFPA sign CHF 2m deal to support Rohingyas, host communities - Jagonews24",
+        "World Bank approves $378m for Bangladesh's health, digital sectors - Jagonews24",
+        "PRAN launches Bangladesh’s first commercial egg export to Bhutan - Jagonews24"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnS0M3dTI0aGQ3OEU1UmNRUHUxM1N2aVYyRHVoTHFJRF9HV2dBMkdpbWk1Z2RWaXlaM1FKMjZUeFQtWXlIZjJGY25WOERwUXp6QkFEcVBRQng4UnFHTGc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-23T13:55:55.849Z",
+      "verifiedAt": "2026-12-23T13:55:55.849Z",
+      "expiresAt": "2026-12-26T13:55:55.849Z"
+    },
+    {
+      "id": "ca-120d28a292a29abea7d3",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: PRAN launches Bangladesh’s first commercial egg export to Bhutan Jagonews24",
+      "options": [
+        "PRAN launches Bangladesh’s first commercial egg export to Bhutan - Jagonews24",
+        "Switzerland, UNFPA sign CHF 2m deal to support Rohingyas, host communities - Jagonews24",
+        "Bangladesh to import 100,000 tonnes of diesel from India in six months - Jagonews24",
+        "World Bank approves $378m for Bangladesh's health, digital sectors - Jagonews24"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HcTdrU01kMVBINS1MQU9VRlQtNzJ2Q2FWOGtKaklXQUFiZkRiLUNFaFRaTW9RdzYwRGFvTGM5bGZNVGtzOVZad3BMSTZ0Wmk2dzdiejhzYjYzS3o4emc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-23T13:55:55.849Z",
+      "verifiedAt": "2026-12-23T13:55:55.849Z",
+      "expiresAt": "2026-12-26T13:55:55.849Z"
+    },
+    {
+      "id": "ca-69985acaf571330addbc",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Shafiqul Alam gets back Tk 10 lakh stolen in cyberattack Jagonews24",
+      "options": [
+        "PRAN launches Bangladesh’s first commercial egg export to Bhutan - Jagonews24",
+        "World Bank approves $378m for Bangladesh's health, digital sectors - Jagonews24",
+        "Shafiqul Alam gets back Tk 10 lakh stolen in cyberattack - Jagonews24",
+        "Save the Children seeks help for Bangladesh amid virus - Yeni Safak English"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3UUt3ZXRGTU01ZnF1c2J0Y0pqM05uT3ZZaWxnaGxIX1laWEEyMmx5SEVaVEl5SThWZHF0MURPcHY2VUNaRVIzaldoUUVhQU0zYlJwa0xIb3pwZi1FdUE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-23T13:55:55.849Z",
+      "verifiedAt": "2026-12-23T13:55:55.849Z",
+      "expiresAt": "2026-12-26T13:55:55.849Z"
+    },
+    {
+      "id": "ca-84d9525d421ad1240c1c",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Save the Children seeks help for Bangladesh amid virus Yeni Safak English",
+      "options": [
+        "Pakistan's export growth tops India, Bangladesh: Leader - Yeni Safak English",
+        "Save the Children seeks help for Bangladesh amid virus - Yeni Safak English",
+        "Shafiqul Alam gets back Tk 10 lakh stolen in cyberattack - Jagonews24",
+        "Switzerland, UNFPA sign CHF 2m deal to support Rohingyas, host communities - Jagonews24"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVhQTXlteEJselYzb2llQnhQX3RLYVdtUEwxTHY3M0lDc1UycjZQNFdKVDliYk05X1FSTW91SE92UnExbktBUGJFbkJyN2FTQ3J6UFhCRlcxNWZ0VUJOOEI4RzBZTFFydXRfVEMwWHBpY1EyZE9kZi1KRE9vNml6RUZMVGp1TXRCVGczNjhjYWJyc1BxRU95Mg?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-23T13:55:55.849Z",
+      "verifiedAt": "2026-12-23T13:55:55.849Z",
+      "expiresAt": "2026-12-26T13:55:55.849Z"
+    },
     {
       "id": "ca-9690dd147c48e2045984",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Turkey's Erdogan may visit Bangladesh next year Yeni Safak English",
