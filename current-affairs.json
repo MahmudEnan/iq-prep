@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-22T23:12:36.513Z",
-  "total": 23,
+  "updatedAt": "2026-12-23T06:08:10.173Z",
+  "total": 24,
   "questions": [
+    {
+      "id": "ca-9690dd147c48e2045984",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Turkey's Erdogan may visit Bangladesh next year Yeni Safak English",
+      "options": [
+        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
+        "Hasina “dead episode”, Dhaka, Delhi need to explore new horizons: Humaiun - Jagonews24",
+        "Dhaka, Delhi must move beyond irritants, explore new horizons: Humaiun - Jagonews24",
+        "Turkey's Erdogan may visit Bangladesh next year - Yeni Safak English"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOTZXM204a0JhdUhUXzJYMGdZcHZwNXlGTmdKUEdkcGYwTWtXanJqbzNEalMyU3NqQ1VtZWVweFgyR1pob25fbTM0RlVjdEpBSGE5ZXhQUlNINEM1WS1ZdHlkV1laU1Q3clVkVjZHZllMd0hUV1hWc0YtdG9IU2RZRTgyb0hkbWVpQ3V6REdR?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-23T06:08:10.173Z",
+      "verifiedAt": "2026-12-23T06:08:10.173Z",
+      "expiresAt": "2026-12-26T06:08:10.173Z"
+    },
     {
       "id": "ca-eb919dfc88e03ab1f5ee",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: BB names 14 banks, financial entities hit by cyberattacks Jagonews24",
