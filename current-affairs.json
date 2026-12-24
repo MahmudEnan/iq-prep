@@ -1,7 +1,151 @@
 {
-  "updatedAt": "2026-12-24T06:14:40.652Z",
-  "total": 31,
+  "updatedAt": "2026-12-24T14:04:04.334Z",
+  "total": 39,
   "questions": [
+    {
+      "id": "ca-662561ad98e53978de09",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: PM urges students to prepare for building a better Bangladesh Jagonews24",
+      "options": [
+        "Crude bombs explode beside Bangladesh Bank HQ, 3 detained - Jagonews24",
+        "PM urges students to prepare for building a better Bangladesh - Jagonews24",
+        "Bangladesh Asks India to Halt Darshana–Gede Rail Freight Until December 31 - GK Today",
+        "Two dead, dozens injured in Bangladesh clashes as election nears - Yeni Safak English"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzakp3cV93QzREWVBheUVZSVRXZjJHaXEzQ3ZWRjhxbVBDdVJCcVdyUUdobG9ndFpKQTcxVWU3NHZDZUNvUjNFb2VsUjRpRHhDNWFuSDBQZFd3amNBbEE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-24T14:04:04.334Z",
+      "verifiedAt": "2026-12-24T14:04:04.334Z",
+      "expiresAt": "2026-12-27T14:04:04.334Z"
+    },
+    {
+      "id": "ca-903b743cf3358aca56fd",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Two dead, dozens injured in Bangladesh clashes as election nears Yeni Safak English",
+      "options": [
+        "Bangladesh asks India to suspend freight trains before Hasina's expected return - Yeni Safak English",
+        "Humaiun briefs diplomats on current situation - Bangladesh Sangbad Sangstha (BSS)",
+        "Two dead, dozens injured in Bangladesh clashes as election nears - Yeni Safak English",
+        "Crude bombs explode beside Bangladesh Bank HQ, 3 detained - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRFBfV0Q0STlJVXBKNTFCVFZoUVptX05wSU5na2tDUmcxNllBWjd5LVhkajNoVG1RcDBGOW14ei01dzQ4OHZYckpkek5kWTlkaUZLM0l1cmxEbFhUZjdRWDBWRlZaOUJYNk5qRGtaX2dXZ1hLdWFOcnA3REJkbXlsVWdpNXhnWkZFYzkxdDF6d0pXa1BYVzZnWkkya21SQ2dTNkdMOQ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-24T14:04:04.334Z",
+      "verifiedAt": "2026-12-24T14:04:04.334Z",
+      "expiresAt": "2026-12-27T14:04:04.334Z"
+    },
+    {
+      "id": "ca-9ac3b052527ab324c6a8",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh asks India to suspend freight trains before Hasina's expected return Yeni Safak English",
+      "options": [
+        "Bangladesh asks India to suspend freight trains before Hasina's expected return - Yeni Safak English",
+        "Humaiun briefs diplomats on current situation - Bangladesh Sangbad Sangstha (BSS)",
+        "Bangladesh Signs $2.3 Billion Deal for 20 Chinese Fighter Aircraft - GK Today",
+        "Bangladesh Asks India to Halt Darshana–Gede Rail Freight Until December 31 - GK Today"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHotem4tUDZnWUMxREU3MkhZX01oX3lHLU95VlRqSnNNRkdHbDg0cWxfNzEwVHc1azNwZGdOSGI2VGY3S2RteW9XcF9rZS1oU28zMWtvSkg2R1RkTTc1Sm9mMGdZUVgxejJXY2kta0xKbENaV3VVcHlLdzV0cVBCYUtvQUtuVmZKaV9OUHZPSE5IVXNOelQ2ZjN1VUlDY0NUSkhaN3Z6bWEyTzRsWFZUYVNDRk9XelFr?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-24T14:04:04.334Z",
+      "verifiedAt": "2026-12-24T14:04:04.334Z",
+      "expiresAt": "2026-12-27T14:04:04.334Z"
+    },
+    {
+      "id": "ca-eb7589cbf1d24f8f93af",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh Signs $2.3 Billion Deal for 20 Chinese Fighter Aircraft GK Today",
+      "options": [
+        "Two dead, dozens injured in Bangladesh clashes as election nears - Yeni Safak English",
+        "Bangladesh to import 100,000 tonnes of diesel from India in six months - Jagonews24",
+        "Bangladesh Signs $2.3 Billion Deal for 20 Chinese Fighter Aircraft - GK Today",
+        "AIDCQ eyes January start for $2bn AI data centre in Bangladesh - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaFlfc3NyVEJldUpkUl85cVdOVkJxSGNOdmIwMzZyX1dEN1F6U0I3ZDRKNWZZd2g0MHJvbC1LOXNxcU5DSTBhemJ5Y2N0MEJzcEhla0txYTBEQVlPM29iMGNHOEtFMlJLWS04NXkwQXFLQnFfZ1RKX1g0TnlLR0tzcU9UN2VrQVZSTnpTcHVjWmlrVjg?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-24T14:04:04.334Z",
+      "verifiedAt": "2026-12-24T14:04:04.334Z",
+      "expiresAt": "2026-12-27T14:04:04.334Z"
+    },
+    {
+      "id": "ca-0c8527d85bfc4bd55059",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh Asks India to Halt Darshana–Gede Rail Freight Until December 31 GK Today",
+      "options": [
+        "Bangladesh asks India to suspend freight trains before Hasina's expected return - Yeni Safak English",
+        "New heads appointed to Bangla Academy, Nazrul Institute, 2 other instts - Jagonews24",
+        "Switzerland, UNFPA sign CHF 2m deal to support Rohingyas, host communities - Jagonews24",
+        "Bangladesh Asks India to Halt Darshana–Gede Rail Freight Until December 31 - GK Today"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbjhJVm8wdzlBeW9nc3g1REN3aUF6bXdxX0VobE41Zm1ULTJkQ0FLejZKZ1J5ZURKUEYxQnJZOWkwWDViaUNDNkFlRGxBODVvN2ExdWJIQnhhZVAtcE9qWDVNNl9ISWpRdGNqclNIY29GMVd0dE5aVmhuN3htZFJNcjdiM1F3Wjh6SWJrSmxvRlo2eW1kcThwUnJZZmdhZjg?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-24T14:04:04.334Z",
+      "verifiedAt": "2026-12-24T14:04:04.334Z",
+      "expiresAt": "2026-12-27T14:04:04.334Z"
+    },
+    {
+      "id": "ca-9d322d89900067541b0e",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Crude bombs explode beside Bangladesh Bank HQ, 3 detained Jagonews24",
+      "options": [
+        "Crude bombs explode beside Bangladesh Bank HQ, 3 detained - Jagonews24",
+        "AIDCQ eyes January start for $2bn AI data centre in Bangladesh - Jagonews24",
+        "MPOs of 364 teachers, employees suspended over fake certificates - Jagonews24",
+        "Humaiun briefs diplomats on current situation - Bangladesh Sangbad Sangstha (BSS)"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Wa2N5akp1aU9xVDlQeVpQaWFaQkEzV1dBQWNkbXdBdy1GMEdJWDRtNmpKTFZtRER1bUNBbDRyZkk4ZENHM1VTQU1oSEE0R3J5cGNLMmEwUlBCSFludUE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-24T14:04:04.334Z",
+      "verifiedAt": "2026-12-24T14:04:04.334Z",
+      "expiresAt": "2026-12-27T14:04:04.334Z"
+    },
+    {
+      "id": "ca-9c11807b59723120af54",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: MPOs of 364 teachers, employees suspended over fake certificates Jagonews24",
+      "options": [
+        "BB cuts interest rate in effort to rejuvenate economy - Jagonews24",
+        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today",
+        "MPOs of 364 teachers, employees suspended over fake certificates - Jagonews24",
+        "Bangladesh asks India to suspend freight trains before Hasina's expected return - Yeni Safak English"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wWEVDZGNOREM4QXlTcFNiQi1ocUQ1NWdxUFlIY1I1SnNnZ2Z3T05yal9KNDVOaE51UndjSDBCWHVwd2IxR0M4Q1A1aFY2ZWd5dUJ2Y2NONkhicTNRaWNV?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-24T14:04:04.334Z",
+      "verifiedAt": "2026-12-24T14:04:04.334Z",
+      "expiresAt": "2026-12-27T14:04:04.334Z"
+    },
+    {
+      "id": "ca-5adcd584fd4f3ed03f17",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh signs deal with China to buy 20 J-10CE fighter jets Jagonews24",
+      "options": [
+        "Two dead, dozens injured in Bangladesh clashes as election nears - Yeni Safak English",
+        "New heads appointed to Bangla Academy, Nazrul Institute, 2 other instts - Jagonews24",
+        "Bangladesh Asks India to Halt Darshana–Gede Rail Freight Until December 31 - GK Today",
+        "Bangladesh signs deal with China to buy 20 J-10CE fighter jets - Jagonews24"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95M1ZBVXNQczloSWczaXJwRXpiLU53N0phYmZyQmZCak1zNVA4RlZ3Sk9yUndXUU4zMC1EbkdsU0p5bEliOVFpQkpSS1JqdmozdlNyR3VISU16TUF0Ymc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-24T14:04:04.334Z",
+      "verifiedAt": "2026-12-24T14:04:04.334Z",
+      "expiresAt": "2026-12-27T14:04:04.334Z"
+    },
     {
       "id": "ca-262a324cd1bd5c72b4fb",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Gold jewellery prices raised by Tk 1,575 per bhori Jagonews24",
