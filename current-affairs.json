@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-23T23:04:23.926Z",
-  "total": 32,
+  "updatedAt": "2026-12-24T06:14:40.652Z",
+  "total": 31,
   "questions": [
+    {
+      "id": "ca-262a324cd1bd5c72b4fb",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Gold jewellery prices raised by Tk 1,575 per bhori Jagonews24",
+      "options": [
+        "Gold jewellery prices raised by Tk 1,575 per bhori - Jagonews24",
+        "Humaiun briefs diplomats on current situation - Bangladesh Sangbad Sangstha (BSS)",
+        "AIDCQ eyes January start for $2bn AI data centre in Bangladesh - Jagonews24",
+        "International Summits 2026: Hosts, Dates, Themes and Key Outcomes - Adda247"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HMWY5bnliMWI3VnpUUkRXbEQzU0w4bWZESUVGTF9EUmo1SEItNl9BNUtyVjhzOTVGZy16YVRBWUxtNWRiamxHdVZOLUk1WFZEWUJvY3F4dlpfNk1yOXc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-24T06:14:40.652Z",
+      "verifiedAt": "2026-12-24T06:14:40.652Z",
+      "expiresAt": "2026-12-27T06:14:40.652Z"
+    },
+    {
+      "id": "ca-e37fe2f32a33a1679a77",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: New heads appointed to Bangla Academy, Nazrul Institute, 2 other instts Jagonews24",
+      "options": [
+        "International Summits 2026: Hosts, Dates, Themes and Key Outcomes - Adda247",
+        "Gold jewellery prices raised by Tk 1,575 per bhori - Jagonews24",
+        "AIDCQ eyes January start for $2bn AI data centre in Bangladesh - Jagonews24",
+        "New heads appointed to Bangla Academy, Nazrul Institute, 2 other instts - Jagonews24"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EWExrNG80aHJIeEZRcTRRQjh0SkQ5Uk9TZjhjWllxS2luVGFISlMzUDRJMm9xdUhwcTFKcHBBU3F2Y2czZ2pWTXUwb1ZTZUJBd0MwaTQ1YnM0T0NGOVE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-24T06:14:40.652Z",
+      "verifiedAt": "2026-12-24T06:14:40.652Z",
+      "expiresAt": "2026-12-27T06:14:40.652Z"
+    },
+    {
+      "id": "ca-fd407d9f6ebffafbe249",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: International Summits 2026: Hosts, Dates, Themes and Key Outcomes Adda247",
+      "options": [
+        "International Summits 2026: Hosts, Dates, Themes and Key Outcomes - Adda247",
+        "Gold jewellery prices raised by Tk 1,575 per bhori - Jagonews24",
+        "Humaiun briefs diplomats on current situation - Bangladesh Sangbad Sangstha (BSS)",
+        "World Bank approves $378m for Bangladesh's health, digital sectors - Jagonews24"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"world international current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcUxCR3ZFY1k5encwclhzc2J0LUJBdGN0a0otVkZ6MG5PWEF6RURTaER0azMycGhfUUJYeUl1VEhFZnlIVy1mTFFnQVdJLWc2Tk9wcWs2UWpYT3BER3JKT3RfVXhsay1fSEp5a09RRXd5OW5Ucm1uZmo0bWM3ZWpCemtac0ZFcGhzSFhsSGxqQ0Y2XzM4TU41QXNYUTJGVms?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-24T06:14:40.652Z",
+      "verifiedAt": "2026-12-24T06:14:40.652Z",
+      "expiresAt": "2026-12-27T06:14:40.652Z"
+    },
     {
       "id": "ca-6e7afda037b1b0a4a008",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: AIDCQ eyes January start for $2bn AI data centre in Bangladesh Jagonews24",
@@ -505,78 +559,6 @@
       "createdAt": "2026-12-21T15:34:57.303Z",
       "verifiedAt": "2026-12-21T15:34:57.303Z",
       "expiresAt": "2026-12-24T15:34:57.303Z"
-    },
-    {
-      "id": "ca-892d0ae929901d6181fd",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: How to stay safe while using internet and mobile banking Jagonews24",
-      "options": [
-        "Army officers on deputation to BGB get special magistracy powers - Jagonews24",
-        "Govt not taking Hasina’s return remarks seriously: Salahuddin - Jagonews24",
-        "How to stay safe while using internet and mobile banking - Jagonews24",
-        "Sports state minister Aminul Haq clarifies government position on Shakib NOC - bdglobaltimes.com"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZMGRFMTRkc3p2Vm9SMEFWbExkWHlna1ZINWZLNUF6U2l3Qk9yMnl4LUlzRHhoYXJBZUdIaUR0cDk5Z0Nma3k2U3hHd3lWaGU2bldmZlZSSWt4MXQt?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-21T05:47:51.044Z",
-      "verifiedAt": "2026-12-21T05:47:51.044Z",
-      "expiresAt": "2026-12-24T05:47:51.044Z"
-    },
-    {
-      "id": "ca-08826442d1c8036081c8",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Army officers on deputation to BGB get special magistracy powers Jagonews24",
-      "options": [
-        "Sports state minister Aminul Haq clarifies government position on Shakib NOC - bdglobaltimes.com",
-        "How to stay safe while using internet and mobile banking - Jagonews24",
-        "Army officers on deputation to BGB get special magistracy powers - Jagonews24",
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mMmEzaGFOOUN4M0NIS1ZsNF9KQ3Vkc1Y5MHRIb0poN1h5MVdnVnFseDhpN0dIdzdtdUIwRXRoYmFKSUw5WUR1S3Y3WnloYURvMmZ6Z3pza3l4Q0lRR1E?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-21T05:47:51.044Z",
-      "verifiedAt": "2026-12-21T05:47:51.044Z",
-      "expiresAt": "2026-12-24T05:47:51.044Z"
-    },
-    {
-      "id": "ca-e76da1180768eb53d497",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Sports state minister Aminul Haq clarifies government position on Shakib NOC bdglobaltimes.com",
-      "options": [
-        "How to stay safe while using internet and mobile banking - Jagonews24",
-        "Govt not taking Hasina’s return remarks seriously: Salahuddin - Jagonews24",
-        "Sports state minister Aminul Haq clarifies government position on Shakib NOC - bdglobaltimes.com",
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdmlGMUpHdnFVV0h6Ml84cDVkR0FDcE9EbjlPZWVHOEt0R21rZkJJcUQ4NTRxZkJpQnFvYTE1cWpCb2VneXdCdVJFQ0h4aTR4ZU5sSElVZmZ0QTFRQV9KdnhjN1hwQlNia2RNOFlyVHltNXRMem5rLWFJUXp6aFpUN19VMlVMSkl2TWZkaFRB?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-21T05:47:51.044Z",
-      "verifiedAt": "2026-12-21T05:47:51.044Z",
-      "expiresAt": "2026-12-24T05:47:51.044Z"
-    },
-    {
-      "id": "ca-23ab70a61b804fa8616c",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India-Bangladesh Water Cooperation: What shapes transboundary river governance? The Indian Express",
-      "options": [
-        "Army officers on deputation to BGB get special magistracy powers - Jagonews24",
-        "Govt not taking Hasina’s return remarks seriously: Salahuddin - Jagonews24",
-        "India-Bangladesh Water Cooperation: What shapes transboundary river governance? - The Indian Express",
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc1VZMzZZajhHU2pzd2xmajlOQ2sxOGVKd1ZtM1hldHZWMDhGNmsyOW5zc3hPeW5XcVlVRmo5bExqaHRWMzRUQ1BUWFBpVk9iTGtvYkhuZlAzQnVwMXJkaFozMndjM0xfZ1ZnaGhVRFk3MlRxNHdtc1ZDMkFabExpSkwwb0Rqel9PSm5tQmNVQ2l3NzlKRWs1ZnpBaGRhMDRiUUJMang1eGZCRlpzS1dFVzBoRWEzMVFLaXRwbnlsQjA4NUtDbV9wZ1JvYkHSAdMBQVVfeXFMTUxMUng3d2xfYlFPWlk3R08yT0MxUmJXbVI3OHhRX0lEbUtIZ2FhLWszRlU5RHlYeE5oSS04QlBBZ2wwYlU3RUZZM0tyemY0RFdlMVJ0dDJENEhiNmRWN2FvZjUtMl9wemlSSFdVbHJHOWxad1gxWG53a3lvNTYwby02Tk1iVU9oVEl1b2tHaEFyVmtQLW94dGFHV3ZVMjBXb1JGRTZWVWNfMUpodGMtbG04azQwSmRBZmVXS3l0cGd4emZUdW9WR0hBOWZlbHVXNF9qbw?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-21T05:47:51.044Z",
-      "verifiedAt": "2026-12-21T05:47:51.044Z",
-      "expiresAt": "2026-12-24T05:47:51.044Z"
     }
   ]
 }
