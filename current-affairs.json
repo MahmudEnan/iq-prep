@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-25T06:13:13.342Z",
-  "total": 36,
+  "updatedAt": "2026-12-25T13:58:26.011Z",
+  "total": 38,
   "questions": [
+    {
+      "id": "ca-4888b7ec29e4e8fb0796",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Pilkhana, Shapla Chattar massacres included in Class IX-X textbook Jagonews24",
+      "options": [
+        "Bangladesh asks India to suspend freight trains before Hasina's expected return - Yeni Safak English",
+        "Two dead, dozens injured in Bangladesh clashes as election nears - Yeni Safak English",
+        "Bangladesh Asks India to Halt Darshana–Gede Rail Freight Until December 31 - GK Today",
+        "Pilkhana, Shapla Chattar massacres included in Class IX-X textbook - Jagonews24"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XRlhfbDBZWTVZbklESDFENWNhVHkya3htUXlTbkpHWWlqRzJwNWF6U1lSQVlTZE1iLXI5QmFHTVNpdVhMeGRoZ1VfMnJqU1M1MmRheVgtc1pIMHJvYXVn?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-25T13:58:26.011Z",
+      "verifiedAt": "2026-12-25T13:58:26.011Z",
+      "expiresAt": "2026-12-28T13:58:26.011Z"
+    },
+    {
+      "id": "ca-cd9a5d25ee0c8b51bdd5",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Current Affairs Today, 22 December 2026: Important national and international news updates Education Times",
+      "options": [
+        "Pilkhana, Shapla Chattar massacres included in Class IX-X textbook - Jagonews24",
+        "Bangladesh Asks India to Halt Darshana–Gede Rail Freight Until December 31 - GK Today",
+        "Current Affairs Today, 22 December 2026: Important national and international news updates - Education Times",
+        "Humaiun briefs diplomats on current situation - Bangladesh Sangbad Sangstha (BSS)"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"world international current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOTdaYTFQenpfbjRrSkNYcUpFRlhuMklielhmNU5kMllDd2FZYzZuWFRUM3FTMTlTMGxIdEpINlQ3SFFIb3NfcDA4VUxUcFN0Zm43d04wUm1hV19CMDRyUnZGdTlaSTFQbkhMOWw1Tzl5akJSRmRlLVdSdksxYWhoTzYtYS1vNXFyckZ6RUFjX0lpRHBRMVdUZHdEcENBdGJzN2k2WlZ2TWtPa2psSUl1eVVJVWM1eEZBNnNYR0pfR2NERkNoLWIySmJXRVQ2N0hUQVpjUEQxU1V4QUJ2QTFlODIzQjZXYWZUUmhQWS1fdkhXLTJLMVHSAfsBQVVfeXFMTVlCMmhhWGx4RFZYSU9TVXJUX1VWZy10cHNfV19CdFpsbnBCU0g2VHI5UlBlTUZ2WFVBQnFZWlJsNVgwNEFOVDdZbVpPN1NPMTZOeW54eml6RkdOODQ3cXpiRzZXRXRrcVJlT21YVnVHYVBMZkwtWXp0cGJTazZnR19jWU1xLXZxVmZueXItZXI3STAzRTFlOS1kNlZYQTJNc2Nlc2R3akEzS2U4d1hTRWFjUHpMel9TajRza0FBRWRDV3ZoYVhPQXpmQUk3b2o3cjFSeTRrMjFxdU1UVXN1TWtVRkpteVJITFBxczVsZ3FjMHdyenpkNHZ4MG8?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-25T13:58:26.011Z",
+      "verifiedAt": "2026-12-25T13:58:26.011Z",
+      "expiresAt": "2026-12-28T13:58:26.011Z"
+    },
     {
       "id": "ca-f7a62cd0721f683e1757",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh Grants Magistrate Powers to Army Officers on Border Duty GK Today",
