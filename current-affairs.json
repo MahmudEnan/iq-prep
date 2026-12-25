@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-25T13:58:26.011Z",
-  "total": 38,
+  "updatedAt": "2026-12-25T22:59:40.599Z",
+  "total": 32,
   "questions": [
+    {
+      "id": "ca-d87018a4815f2b19b84d",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Hasina to return home via land border on Monday: AFP Jagonews24",
+      "options": [
+        "Hasina to return home via land border on Monday: AFP - Jagonews24",
+        "Bangladesh Signs $2.3 Billion Deal for 20 Chinese Fighter Aircraft - GK Today",
+        "Two dead, dozens injured in Bangladesh clashes as election nears - Yeni Safak English",
+        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlTEhfbkhDT2Qzekpyb1ZsbHBfRXU2VWtvZ0VTZVg4WWFPa2MxbEhleHNUNzdNMFgyVktZYzBrSDJaaTlveTI4emV6N1ByVXZpVy1zWTY2X1l0UWg5X3c?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-25T22:59:40.599Z",
+      "verifiedAt": "2026-12-25T22:59:40.599Z",
+      "expiresAt": "2026-12-28T22:59:40.599Z"
+    },
+    {
+      "id": "ca-219045d317eee7047811",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Sheikh Hasina to end over two years of exile, return to Bangladesh via land border on December 28: Awami League Goa Chronicle",
+      "options": [
+        "Sheikh Hasina to end over two years of exile, return to Bangladesh via land border on December 28: Awami League - Goa Chronicle",
+        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today",
+        "Hasina to return home via land border on Monday: AFP - Jagonews24",
+        "Bangladesh asks India to suspend freight trains before Hasina's expected return | Asia News - Yeni Safak English"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaFd1cU8tZDV1Tjh0MTVobU1pT1ZIVmpGckdHZ3NYeUJjNXFEUFhPajNNQWdNcWtFcGZ3X3ZwTzc1MkdCc3c5NVhlV0lwTmZPZnoyTldxZFZyODh6V1daRm9JMXUxbWpzNzZZN0sxNlhScVZfY0VzYjN4dkNweVJoZ2lPSjhmYUM2S2ZMQkk2RGI4VnRXYUo2Wm1DYTVlb1V4WnFIcDdLREtXdHh1NnpZQ0xoTFlycjJTRWtxOEVDWkg3eHBYSEs4R2dqbG04U3JE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-25T22:59:40.599Z",
+      "verifiedAt": "2026-12-25T22:59:40.599Z",
+      "expiresAt": "2026-12-28T22:59:40.599Z"
+    },
     {
       "id": "ca-4888b7ec29e4e8fb0796",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Pilkhana, Shapla Chattar massacres included in Class IX-X textbook Jagonews24",
@@ -541,150 +577,6 @@
       "createdAt": "2026-12-22T23:12:36.513Z",
       "verifiedAt": "2026-12-22T23:12:36.513Z",
       "expiresAt": "2026-12-25T23:12:36.513Z"
-    },
-    {
-      "id": "ca-6e7f61a4680af48d96a9",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Dhaka, Delhi must move beyond irritants, explore new horizons: Humaiun Jagonews24",
-      "options": [
-        "Kamal among 100 AL leaders booked tickets in mass homecoming plan: NDTV - Jagonews24",
-        "Wage board formed for EPZ workers - Jagonews24",
-        "Dhaka, Delhi must move beyond irritants, explore new horizons: Humaiun - Jagonews24",
-        "Interim vs Tarique Rahman government: a one-year economic comparison - bdglobaltimes.com"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yTEFzUVZZRUwwUEJNanZYbEdWcnRHR1VjMVVkbVFRRG5jemJPQm9JMEpYRTRNYlNrdGtsQTJCS3VubGZMVGFfR1IzOVhKcUgxZEoxSkg3cDFSNEotcmtURXktaUVPcHZ4dHhCSGh3?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-22T14:11:13.513Z",
-      "verifiedAt": "2026-12-22T14:11:13.513Z",
-      "expiresAt": "2026-12-25T14:11:13.513Z"
-    },
-    {
-      "id": "ca-0929a7deda4f4eee3595",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Wage board formed for EPZ workers Jagonews24",
-      "options": [
-        "Kamal among 100 AL leaders booked tickets in mass homecoming plan: NDTV - Jagonews24",
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
-        "Wage board formed for EPZ workers - Jagonews24",
-        "Sheikh Hasina announces Dec 25-27 as possible return dates - Jagonews24"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IZjJZZndFNUl3Rll2UXhuZ1VLNjF0UXZrUHU2WkhrVGhGWnczbFJmaDdFdllGcVZ6NFFib09Db2U1QkVYcE9MdExSUUdfVG9ldGt6OEFvRWEwa2IyVmVXblIzUWFaVEdjNjRaaERn?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-22T14:11:13.513Z",
-      "verifiedAt": "2026-12-22T14:11:13.513Z",
-      "expiresAt": "2026-12-25T14:11:13.513Z"
-    },
-    {
-      "id": "ca-6d3fdc3fa3fa37ae0b1e",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Kamal among 100 AL leaders booked tickets in mass homecoming plan: NDTV Jagonews24",
-      "options": [
-        "Sheikh Hasina announces Dec 25-27 as possible return dates - Jagonews24",
-        "Wage board formed for EPZ workers - Jagonews24",
-        "Kamal among 100 AL leaders booked tickets in mass homecoming plan: NDTV - Jagonews24",
-        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jb1lmcEJKbGpzY1dHemhOdjE1X24wM3NMNW5UMkFSNXJoTElicEpkNldXQzd2a0kwem0wb1prR2VCUlRBajNHMlJ2QUdid1RuQU1jb1FQZnRFeVprMUE?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-22T14:11:13.513Z",
-      "verifiedAt": "2026-12-22T14:11:13.513Z",
-      "expiresAt": "2026-12-25T14:11:13.513Z"
-    },
-    {
-      "id": "ca-0624924f1b7d0d438cf2",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: BGB fires at Indian drone again after it enters Bangladesh airspace Jagonews24",
-      "options": [
-        "BGB fires at Indian drone again after it enters Bangladesh airspace - Jagonews24",
-        "Sheikh Hasina announces Dec 25-27 as possible return dates - Jagonews24",
-        "Dhaka, Delhi must move beyond irritants, explore new horizons: Humaiun - Jagonews24",
-        "Pakistan's export growth tops India, Bangladesh: Leader - Yeni Safak English"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jeFNkTk1EM3Y2VW5nWGRNN2VSTFBiRWhTOWFic3JlOVhFNkVndzRyN3lSeldzTXZlOUJ3MGxsVXpELVI0elBvc1hrUkFoZ2pRalliWFY2V1lMNmtjQ0E?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-22T14:11:13.513Z",
-      "verifiedAt": "2026-12-22T14:11:13.513Z",
-      "expiresAt": "2026-12-25T14:11:13.513Z"
-    },
-    {
-      "id": "ca-9fcac257a2753787ae29",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: No reason to panic over bank cyber-attacks: Finance Minister Jagonews24",
-      "options": [
-        "Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates - Careers360",
-        "BGB fires at Indian drone again after it enters Bangladesh airspace - Jagonews24",
-        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today",
-        "No reason to panic over bank cyber-attacks: Finance Minister - Jagonews24"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41UkRRQXBseWplbTh1a3hEaUpxVDF3Q0k0MzNQU1psbkpRZ0UxS2pCRHJJWGxOLUNkR3I0Z3Y1VUp6OXhLWml0a20yLThiOU5Tc3BXSFZSbHh0WlFtWEE?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-22T14:11:13.513Z",
-      "verifiedAt": "2026-12-22T14:11:13.513Z",
-      "expiresAt": "2026-12-25T14:11:13.513Z"
-    },
-    {
-      "id": "ca-46e0c3648023a2e38b53",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Sheikh Hasina announces Dec 25-27 as possible return dates Jagonews24",
-      "options": [
-        "BGB fires at Indian drone again after it enters Bangladesh airspace - Jagonews24",
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
-        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today",
-        "Sheikh Hasina announces Dec 25-27 as possible return dates - Jagonews24"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PYVBJMFdMVWYxcUh1TF9EUWdGVWNlalgtYXNUYXBLcVRwRk5aTmxabS02dlJQYVZwNlJtcXRXdDFPRUF0dXlNYkluTG5CczZPN0ZZUVZWOUU3RXRvREE?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-22T14:11:13.513Z",
-      "verifiedAt": "2026-12-22T14:11:13.513Z",
-      "expiresAt": "2026-12-25T14:11:13.513Z"
-    },
-    {
-      "id": "ca-90fd1ec1290c5981fd02",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Interim vs Tarique Rahman government: a one-year economic comparison bdglobaltimes.com",
-      "options": [
-        "BGB fires at Indian drone again after it enters Bangladesh airspace - Jagonews24",
-        "Interim vs Tarique Rahman government: a one-year economic comparison - bdglobaltimes.com",
-        "Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates - Careers360",
-        "Sheikh Hasina announces Dec 25-27 as possible return dates - Jagonews24"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSkF6UTJjb0Jzb0ZrUzJfbmRHUTg5VVZQaG16UFBmVXVtRWtBeWFXa1owczAwSGFHU1RjZTMwU25Gd3dTbjhRMGswakEteDYtdDFzb1dfb2hXejZqRnloektFenh6YVFyNURJU1JLREpuUXhFNnNkV0tQdHVoOVN6czNwMXRGbnBVcjhOLURzTExjU0d3TURWYjFKQm9sQQ?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-22T14:11:13.513Z",
-      "verifiedAt": "2026-12-22T14:11:13.513Z",
-      "expiresAt": "2026-12-25T14:11:13.513Z"
-    },
-    {
-      "id": "ca-3565594ed71517a14049",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Pakistan's export growth tops India, Bangladesh: Leader Yeni Safak English",
-      "options": [
-        "Kamal among 100 AL leaders booked tickets in mass homecoming plan: NDTV - Jagonews24",
-        "Dhaka, Delhi must move beyond irritants, explore new horizons: Humaiun - Jagonews24",
-        "Pakistan's export growth tops India, Bangladesh: Leader - Yeni Safak English",
-        "Interim vs Tarique Rahman government: a one-year economic comparison - bdglobaltimes.com"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd3dUOVByeUJuZHlwSVJuN215Rk5FRzRmcmltek5fbGZYN0pNb1ZjY0RVUVdqS2lWcXh2d1RhM2Y1MVJMcnV1WWlIWFRFYkxSTDJvRVlPVGw3RmFLUnI3X205ZmV4M19HTW5aNWs2UmxJNThKX3FsMWlDRFBvT0poU0RZSkN2dmdzcnptV2JHX2tUdkRLd0E?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-22T14:11:13.513Z",
-      "verifiedAt": "2026-12-22T14:11:13.513Z",
-      "expiresAt": "2026-12-25T14:11:13.513Z"
     }
   ]
 }
