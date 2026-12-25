@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T23:00:11.606Z",
-  "total": 37,
+  "updatedAt": "2026-12-25T06:13:13.342Z",
+  "total": 36,
   "questions": [
     {
       "id": "ca-f7a62cd0721f683e1757",
@@ -649,24 +649,6 @@
       "createdAt": "2026-12-22T14:11:13.513Z",
       "verifiedAt": "2026-12-22T14:11:13.513Z",
       "expiresAt": "2026-12-25T14:11:13.513Z"
-    },
-    {
-      "id": "ca-1c67cab8f626b2f67216",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates Careers360",
-      "options": [
-        "Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates - Careers360",
-        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today",
-        "Army officers on deputation to BGB get special magistracy powers - Jagonews24",
-        "Govt not taking Hasina’s return remarks seriously: Salahuddin - Jagonews24"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"world international current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE92U2JWUGdMd1ZxLUZmMGluXzJqX3FKb2Q1OEVEVlllWXpraW91enkwaVFwcU5ob0pCU2lGZnpnaE5xRy1EeVkxWWVkNGJxeXJZbnJMcHdjQU1qR0xTZ3pBcXhpWWVQMUNoSThzRFhrMTU3UQ?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-22T00:42:08.782Z",
-      "verifiedAt": "2026-12-22T00:42:08.782Z",
-      "expiresAt": "2026-12-25T00:42:08.782Z"
     }
   ]
 }
