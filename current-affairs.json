@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-25T22:59:40.599Z",
-  "total": 32,
+  "updatedAt": "2026-12-26T06:01:22.017Z",
+  "total": 30,
   "questions": [
+    {
+      "id": "ca-88843989c6e33bb67153",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Trinidad and Tobago downgrades ties with Cuba amid US tensions Jagonews24",
+      "options": [
+        "Hasina to return home via land border on Monday: AFP - Jagonews24",
+        "Trinidad and Tobago downgrades ties with Cuba amid US tensions - Jagonews24",
+        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
+        "Bangladesh Asks India to Halt Darshana–Gede Rail Freight Until December 31 - GK Today"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EMGZrSmZBRy1lN2pWVEhaUW96MFpZOU1lVFQxTWlmOFlZNHNNWllSME4zUGg0eHJXN3FPZnFLVGZfRkxCNGRtZTNvdXllWW8xbzNTLVYyX213S2ZwNGJhUW5iZl9TZw?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-26T06:01:22.017Z",
+      "verifiedAt": "2026-12-26T06:01:22.017Z",
+      "expiresAt": "2026-12-29T06:01:22.017Z"
+    },
     {
       "id": "ca-d87018a4815f2b19b84d",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Hasina to return home via land border on Monday: AFP Jagonews24",
@@ -523,60 +541,6 @@
       "createdAt": "2026-12-23T06:08:10.173Z",
       "verifiedAt": "2026-12-23T06:08:10.173Z",
       "expiresAt": "2026-12-26T06:08:10.173Z"
-    },
-    {
-      "id": "ca-eb919dfc88e03ab1f5ee",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: BB names 14 banks, financial entities hit by cyberattacks Jagonews24",
-      "options": [
-        "Bangladesh opposition alliance to contest polls 'to rescue democracy' - Yeni Safak English",
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
-        "BB names 14 banks, financial entities hit by cyberattacks - Jagonews24",
-        "Hasina “dead episode”, Dhaka, Delhi need to explore new horizons: Humaiun - Jagonews24"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HM2p1blJReDN3ZHNpY3ViTmYzSWVOdkRJdkJJLWpITXcwYVhlY1FNWUxUZGxUMFRFTEE1Tjgwb0Jxb2RObXJhd3poWWxVZkpSRWRuV3BYVW10S2NjLWc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-22T23:12:36.513Z",
-      "verifiedAt": "2026-12-22T23:12:36.513Z",
-      "expiresAt": "2026-12-25T23:12:36.513Z"
-    },
-    {
-      "id": "ca-c0d247de13b857ac5c60",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Hasina “dead episode”, Dhaka, Delhi need to explore new horizons: Humaiun Jagonews24",
-      "options": [
-        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today",
-        "Sheikh Hasina announces Dec 25-27 as possible return dates - Jagonews24",
-        "Hasina “dead episode”, Dhaka, Delhi need to explore new horizons: Humaiun - Jagonews24",
-        "Current Affairs 2026 (December Month): Latest Daily, Weekly & Monthly Updates - Careers360"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ibUxmenI1eUI5TjEyNTZwSkYyYm92N0llbjBybTNJRHdXamxmUVAwSkczZWdiRDdyTXl0cTRyTHRpYjNTaUU5OGlQMFR0dDg0YzZ1aDhMUW93bmwwbFE?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-22T23:12:36.513Z",
-      "verifiedAt": "2026-12-22T23:12:36.513Z",
-      "expiresAt": "2026-12-25T23:12:36.513Z"
-    },
-    {
-      "id": "ca-8b48afbe866c114bed6b",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh opposition alliance to contest polls 'to rescue democracy' Yeni Safak English",
-      "options": [
-        "Wage board formed for EPZ workers - Jagonews24",
-        "Hasina “dead episode”, Dhaka, Delhi need to explore new horizons: Humaiun - Jagonews24",
-        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today",
-        "Bangladesh opposition alliance to contest polls 'to rescue democracy' - Yeni Safak English"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOHZ1eTl0RG44bFhiY3M3bDhZTVVkY1BIalFkcHRxZmtxMWF6dWNDWXlOTHlhcDZLTVczQWxHQVVjVDBHbXFldlVVVFd6MHZTMlE2cmZrYnMxY1JXS2I3THpNeWVRWjBCSDBnakVCQnctdWQ2Sll6SzY2V0d3TmszaTN2Ti1qeVkzUW43OGVuR2pfVTdKOG5iaTM2VG5TN09DbXVVaFhqYy1WZw?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-22T23:12:36.513Z",
-      "verifiedAt": "2026-12-22T23:12:36.513Z",
-      "expiresAt": "2026-12-25T23:12:36.513Z"
     }
   ]
 }
