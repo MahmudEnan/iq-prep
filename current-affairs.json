@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-26T06:01:22.017Z",
-  "total": 30,
+  "updatedAt": "2026-12-26T13:16:04.718Z",
+  "total": 33,
   "questions": [
+    {
+      "id": "ca-fcf8afec30f43bfac731",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Hasina says death sentence will not deter her return as thousands of supporters rally across Bangladesh Goa Chronicle",
+      "options": [
+        "China–Bangladesh J-10CE Fighter Jet Deal: Strategic Implications for India - Sanskriti IAS",
+        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today",
+        "Bangladesh Asks India to Halt Darshana–Gede Rail Freight Until December 31 - GK Today",
+        "Hasina says death sentence will not deter her return as thousands of supporters rally across Bangladesh - Goa Chronicle"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOckd5TmxXbk93VFJoV0ZNZlR1Njd5eFE1TlBzb1djWWJYYmFRWVR4UUY5YUN5VFJaaWJ0dEpFQ2o2VGdScTVVR0hDVVgwRUYyT1A4dzdnaXhJdmMxWEFfX1hnSWdlWkUyX2R6WGg1OXotQ1BqQThtVjdKdXI2RFE3elpCOW05WkVETGRVMWNOUmlrWHdObmlEX2gxVVVhdEprbkZ6UjlVQ1o1WnhBeUpYX2ZzejNzRXhKYXJWX3VubTJNeUVXRmxCWg?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-26T13:16:04.718Z",
+      "verifiedAt": "2026-12-26T13:16:04.718Z",
+      "expiresAt": "2026-12-29T13:16:04.718Z"
+    },
+    {
+      "id": "ca-73ce3b8272877687a42d",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Emerging athletes will champion Bangladesh flag on global arena, says Tarique bdnews24.com",
+      "options": [
+        "Bangladesh Asks India to Halt Darshana–Gede Rail Freight Until December 31 - GK Today",
+        "Two dead, dozens injured in Bangladesh clashes as election nears - Yeni Safak English",
+        "Emerging athletes will champion Bangladesh flag on global arena, says Tarique - bdnews24.com",
+        "China–Bangladesh J-10CE Fighter Jet Deal: Strategic Implications for India - Sanskriti IAS"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOS2pqYUNqS3NMS3VOMl9RcmhsWm1TUFZGeXNNMENXZUZOX1Q4R3IzMkNmdHFoSF80bGs2ZVg0cG9pZnE0T2NFZ2w5TEpENnY3djluUQ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-26T13:16:04.718Z",
+      "verifiedAt": "2026-12-26T13:16:04.718Z",
+      "expiresAt": "2026-12-29T13:16:04.718Z"
+    },
+    {
+      "id": "ca-c63d8a3dc80d5a520d01",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India, Bangladesh sign 22 pacts during PM Hasina visit Yeni Safak English",
+      "options": [
+        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
+        "India, Bangladesh sign 22 pacts during PM Hasina visit - Yeni Safak English",
+        "Bangladesh Asks India to Halt Darshana–Gede Rail Freight Until December 31 - GK Today",
+        "China–Bangladesh J-10CE Fighter Jet Deal: Strategic Implications for India - Sanskriti IAS"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS3d6Si1GYXVReXprN0M5OFBwX1NmZjJBTGR4QUM1azVSeWlnZkNqTnotaXYzbG04bnRxVWRBYV9IcjNmNVBNcnVWT3Q2WXFRR21pMF9yZ3l2dk9XVGdQeFRWalZkRXhGZGNWV1ZoM2tsTF9zTzBEZG15aThwRVFTbTdwSUdtdTVKQWdKU2NSSjhyNjktaFlJ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-26T13:16:04.718Z",
+      "verifiedAt": "2026-12-26T13:16:04.718Z",
+      "expiresAt": "2026-12-29T13:16:04.718Z"
+    },
+    {
+      "id": "ca-093f7cacb2b4b3c51d1b",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: China–Bangladesh J-10CE Fighter Jet Deal: Strategic Implications for India Sanskriti IAS",
+      "options": [
+        "Hasina says death sentence will not deter her return as thousands of supporters rally across Bangladesh - Goa Chronicle",
+        "Humaiun briefs diplomats on current situation - Bangladesh Sangbad Sangstha (BSS)",
+        "India, Bangladesh sign 22 pacts during PM Hasina visit - Yeni Safak English",
+        "China–Bangladesh J-10CE Fighter Jet Deal: Strategic Implications for India - Sanskriti IAS"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVlpaRG80c1BTdXZNMGoxVDNDbDNFM2VaaW5NeF9BQUh6Z3JVZXNUTDVmdUNJd0ZGdVlNUloyQkJDNU0wOGR2NlNNXzlRczBTZDUyUjZNV2hBcHZvQ19VeENyeTNqZllSYkRVR3Q1eWtIYjJ4alRpU2JZV3B0UUc1aUF4RHg0MDh5RDJNNFBTNUs1ei1UX2ZWQmk2cktHUmN0YWU5X1ZxdU1Gd1B5MTVHdnRQWkIxd3hK?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-26T13:16:04.718Z",
+      "verifiedAt": "2026-12-26T13:16:04.718Z",
+      "expiresAt": "2026-12-29T13:16:04.718Z"
+    },
     {
       "id": "ca-88843989c6e33bb67153",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Trinidad and Tobago downgrades ties with Cuba amid US tensions Jagonews24",
@@ -523,24 +595,6 @@
       "createdAt": "2026-12-23T13:55:55.849Z",
       "verifiedAt": "2026-12-23T13:55:55.849Z",
       "expiresAt": "2026-12-26T13:55:55.849Z"
-    },
-    {
-      "id": "ca-9690dd147c48e2045984",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Turkey's Erdogan may visit Bangladesh next year Yeni Safak English",
-      "options": [
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
-        "Hasina “dead episode”, Dhaka, Delhi need to explore new horizons: Humaiun - Jagonews24",
-        "Dhaka, Delhi must move beyond irritants, explore new horizons: Humaiun - Jagonews24",
-        "Turkey's Erdogan may visit Bangladesh next year - Yeni Safak English"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOTZXM204a0JhdUhUXzJYMGdZcHZwNXlGTmdKUEdkcGYwTWtXanJqbzNEalMyU3NqQ1VtZWVweFgyR1pob25fbTM0RlVjdEpBSGE5ZXhQUlNINEM1WS1ZdHlkV1laU1Q3clVkVjZHZllMd0hUV1hWc0YtdG9IU2RZRTgyb0hkbWVpQ3V6REdR?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-23T06:08:10.173Z",
-      "verifiedAt": "2026-12-23T06:08:10.173Z",
-      "expiresAt": "2026-12-26T06:08:10.173Z"
     }
   ]
 }
