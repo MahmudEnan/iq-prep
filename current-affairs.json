@@ -1,7 +1,133 @@
 {
-  "updatedAt": "2026-12-27T05:52:49.349Z",
-  "total": 26,
+  "updatedAt": "2026-12-27T13:27:25.601Z",
+  "total": 30,
   "questions": [
+    {
+      "id": "ca-a54cdab79c43aeac1e09",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Petrapole shops ordered shut amid talk of Hasina’s return Jagonews24",
+      "options": [
+        "Defiant Sheikh Hasina vows return to Dhaka on Monday, says death sentence verdict 'doesn't frighten' her - ANI News",
+        "Hasina will be 'arrested immediately' on return, Bangladesh prosecutor says - Yeni Safak English",
+        "West Bengal to ensure Hasina’s security if she arrives in Kolkata: Suvendu - Jagonews24",
+        "Petrapole shops ordered shut amid talk of Hasina’s return - Jagonews24"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16QUtiUGF0X1N6blZEb0xVNDF3Yk8yRWhpZUd5M2ZJSE5HTjNiUEhBNTM1MlJyV2dZa0NpRHJCc1ItRXBCMkt0VlFxaXVWVWZfOV9pYk9QR2hxWnEwZEM4X04yVkduUQ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-27T13:27:25.601Z",
+      "verifiedAt": "2026-12-27T13:27:25.601Z",
+      "expiresAt": "2026-12-30T13:27:25.601Z"
+    },
+    {
+      "id": "ca-ea10e9cfa57a4d265e1f",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Hasina will be 'arrested immediately' on return, Bangladesh prosecutor says Yeni Safak English",
+      "options": [
+        "Bangladesh Asks India to Halt Darshana–Gede Rail Freight Until December 31 - GK Today",
+        "Two dead, dozens injured in Bangladesh clashes as election nears - Yeni Safak English",
+        "Hasina will be 'arrested immediately' on return, Bangladesh prosecutor says - Yeni Safak English",
+        "China–Bangladesh J-10CE Fighter Jet Deal: Strategic Implications for India - Sanskriti IAS"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYzBobENlWVo1aGRqZ0tvUmhDZzRaYnYteE5iTTl2T2ZKTU1CRVNRQWNfazZya1RBdW9EdzgzcGhvSTF3eHpYZUt0YmxSdWpCdEVFX0VPYUZDeXNmWFI4SXZnSjBxZHlVS0lCQUZnV0VNeFhnUmhXUElWdVh5a1c5eGE3N1R2SEJSQWtYYkN2ZG9relMzc3B4aHRhNDRnazMyY0VKeFFCcXNGdXdndFozTQ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-27T13:27:25.601Z",
+      "verifiedAt": "2026-12-27T13:27:25.601Z",
+      "expiresAt": "2026-12-30T13:27:25.601Z"
+    },
+    {
+      "id": "ca-f97fe505b81867ae195e",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Nahid says India has declared shadow war against Bangladesh Jagonews24",
+      "options": [
+        "West Bengal to ensure Hasina’s security if she arrives in Kolkata: Suvendu - Jagonews24",
+        "China–Bangladesh J-10CE Fighter Jet Deal: Strategic Implications for India - Sanskriti IAS",
+        "Nahid says India has declared shadow war against Bangladesh - Jagonews24",
+        "Sheikh Hasina’s planned return strains India-Bangladesh relations - Vision IAS"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nN3VUYmUzejdVLV8tMUtPMExJalprcnB5eXNlNnVfSTk4YkhUYUhMMXpDQ2xpMDd1QTkzYkJ4alFqVG82MVZPM2p5UHlTcFVCVlgwVnVxUGlzU1NvcEt3?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-27T13:27:25.601Z",
+      "verifiedAt": "2026-12-27T13:27:25.601Z",
+      "expiresAt": "2026-12-30T13:27:25.601Z"
+    },
+    {
+      "id": "ca-d7b737c7d81d50e60da2",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: West Bengal to ensure Hasina’s security if she arrives in Kolkata: Suvendu Jagonews24",
+      "options": [
+        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
+        "West Bengal to ensure Hasina’s security if she arrives in Kolkata: Suvendu - Jagonews24",
+        "Sheikh Hasina’s planned return strains India-Bangladesh relations - Vision IAS",
+        "Sheikh Hasina to reach Kolkata on Sunday before heading to Bangladesh border, Awami League says - Goa Chronicle"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vTlhNUXVUWDVEN2doVGZ4OTFNNUZ5b3ZFdGdFNkZEYjdXTmRUdk9Vc29pVVZWdnRTZEJjdVI4eUM3c0Q0ZVJoQjVIbGNiQURUX0tqYnl1SUY4MDFQY1NqOFl3bEdsUQ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-27T13:27:25.601Z",
+      "verifiedAt": "2026-12-27T13:27:25.601Z",
+      "expiresAt": "2026-12-30T13:27:25.601Z"
+    },
+    {
+      "id": "ca-6fce610a5c614e10eba9",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Sheikh Hasina to reach Kolkata on Sunday before heading to Bangladesh border, Awami League says Goa Chronicle",
+      "options": [
+        "Sheikh Hasina to reach Kolkata on Sunday before heading to Bangladesh border, Awami League says - Goa Chronicle",
+        "Sheikh Hasina’s planned return strains India-Bangladesh relations - Vision IAS",
+        "Bangladesh Signs $2.3 Billion Deal for 20 Chinese Fighter Aircraft - GK Today",
+        "Bangladesh Asks India to Halt Darshana–Gede Rail Freight Until December 31 - GK Today"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQanAxWnRnc2Jha2hRRUp5VlkxLVh0SzJSUWhzS3kwTlJQU0N5WnlFMDVNOVA3UHFOMlJWelp0SFdjV0tVM1R5aWRmOHQyTWNYdm1tZ0dCVHZVUm5nd2RVV25TTmFqbWpzaHRKUUF3ME56dXVRWXhjUlcta3QxWUZvN1RGR3c4cEhKZlZ6REJ2aFZSaFl6b25URVAwYVlsS2JxeGlTYzJwWndnODA5UWRqSmRLYVNCMVN6d3UzTA?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-27T13:27:25.601Z",
+      "verifiedAt": "2026-12-27T13:27:25.601Z",
+      "expiresAt": "2026-12-30T13:27:25.601Z"
+    },
+    {
+      "id": "ca-8aa456c118e06badb3fe",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Hasina faces arrest if she enters Bangladesh illegally: Chief Prosecutor Jagonews24",
+      "options": [
+        "Bangladesh Signs $2.3 Billion Deal for 20 Chinese Fighter Aircraft - GK Today",
+        "Hasina faces arrest if she enters Bangladesh illegally: Chief Prosecutor - Jagonews24",
+        "Sheikh Hasina to reach Kolkata on Sunday before heading to Bangladesh border, Awami League says - Goa Chronicle",
+        "Bangladesh halts trade at Benapole land port ahead of Sheikh Hasina’s planned return - Goa Chronicle"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FU0J6YU9VNy05UFByVXNkOE5NTXA0dmdoakRsemU5N25vVmJ4bTluSlVVRjZaSDYxX0RZdlR5bGszUHBaV0MzWmlqU3lzZ0J1RXNWZFhscmtpaEZBcDdr?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-27T13:27:25.601Z",
+      "verifiedAt": "2026-12-27T13:27:25.601Z",
+      "expiresAt": "2026-12-30T13:27:25.601Z"
+    },
+    {
+      "id": "ca-e9484ef70efe5d88befa",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh halts trade at Benapole land port ahead of Sheikh Hasina’s planned return Goa Chronicle",
+      "options": [
+        "China–Bangladesh J-10CE Fighter Jet Deal: Strategic Implications for India - Sanskriti IAS",
+        "Bangladesh halts trade at Benapole land port ahead of Sheikh Hasina’s planned return - Goa Chronicle",
+        "Nahid says India has declared shadow war against Bangladesh - Jagonews24",
+        "Bangladesh Signs $2.3 Billion Deal for 20 Chinese Fighter Aircraft - GK Today"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0MzQ3JkZ2ZqRGlhWDRkMXEybUpDN0dHdTFNMy1DUk9GOENFYlNsaUhjWkQzbWJJUmdpczA3bVRBYTlWbEp3QzNSd3RJdXhPeHFSU092Zk1vZDR3Nkd0ckI1aC1GWGMxU2YwUXA0bDZUSHpUN3VGVjVtaTdIa3QwZnpMV3hudnJxSE8tdFRwNXd6SzJ1czByY1VzYnFIbng4Ti1xbHM1S1FIMWk5REE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-27T13:27:25.601Z",
+      "verifiedAt": "2026-12-27T13:27:25.601Z",
+      "expiresAt": "2026-12-30T13:27:25.601Z"
+    },
     {
       "id": "ca-cd356814b1d43332e9cf",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Sheikh Hasina expected to arrive in Kolkata today, Hasan tells NDTV Jagonews24",
@@ -415,60 +541,6 @@
       "createdAt": "2026-12-24T14:04:04.334Z",
       "verifiedAt": "2026-12-24T14:04:04.334Z",
       "expiresAt": "2026-12-27T14:04:04.334Z"
-    },
-    {
-      "id": "ca-262a324cd1bd5c72b4fb",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Gold jewellery prices raised by Tk 1,575 per bhori Jagonews24",
-      "options": [
-        "Gold jewellery prices raised by Tk 1,575 per bhori - Jagonews24",
-        "Humaiun briefs diplomats on current situation - Bangladesh Sangbad Sangstha (BSS)",
-        "AIDCQ eyes January start for $2bn AI data centre in Bangladesh - Jagonews24",
-        "International Summits 2026: Hosts, Dates, Themes and Key Outcomes - Adda247"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HMWY5bnliMWI3VnpUUkRXbEQzU0w4bWZESUVGTF9EUmo1SEItNl9BNUtyVjhzOTVGZy16YVRBWUxtNWRiamxHdVZOLUk1WFZEWUJvY3F4dlpfNk1yOXc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-24T06:14:40.652Z",
-      "verifiedAt": "2026-12-24T06:14:40.652Z",
-      "expiresAt": "2026-12-27T06:14:40.652Z"
-    },
-    {
-      "id": "ca-e37fe2f32a33a1679a77",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: New heads appointed to Bangla Academy, Nazrul Institute, 2 other instts Jagonews24",
-      "options": [
-        "International Summits 2026: Hosts, Dates, Themes and Key Outcomes - Adda247",
-        "Gold jewellery prices raised by Tk 1,575 per bhori - Jagonews24",
-        "AIDCQ eyes January start for $2bn AI data centre in Bangladesh - Jagonews24",
-        "New heads appointed to Bangla Academy, Nazrul Institute, 2 other instts - Jagonews24"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EWExrNG80aHJIeEZRcTRRQjh0SkQ5Uk9TZjhjWllxS2luVGFISlMzUDRJMm9xdUhwcTFKcHBBU3F2Y2czZ2pWTXUwb1ZTZUJBd0MwaTQ1YnM0T0NGOVE?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-24T06:14:40.652Z",
-      "verifiedAt": "2026-12-24T06:14:40.652Z",
-      "expiresAt": "2026-12-27T06:14:40.652Z"
-    },
-    {
-      "id": "ca-fd407d9f6ebffafbe249",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: International Summits 2026: Hosts, Dates, Themes and Key Outcomes Adda247",
-      "options": [
-        "International Summits 2026: Hosts, Dates, Themes and Key Outcomes - Adda247",
-        "Gold jewellery prices raised by Tk 1,575 per bhori - Jagonews24",
-        "Humaiun briefs diplomats on current situation - Bangladesh Sangbad Sangstha (BSS)",
-        "World Bank approves $378m for Bangladesh's health, digital sectors - Jagonews24"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"world international current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcUxCR3ZFY1k5encwclhzc2J0LUJBdGN0a0otVkZ6MG5PWEF6RURTaER0azMycGhfUUJYeUl1VEhFZnlIVy1mTFFnQVdJLWc2Tk9wcWs2UWpYT3BER3JKT3RfVXhsay1fSEp5a09RRXd5OW5Ucm1uZmo0bWM3ZWpCemtac0ZFcGhzSFhsSGxqQ0Y2XzM4TU41QXNYUTJGVms?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-24T06:14:40.652Z",
-      "verifiedAt": "2026-12-24T06:14:40.652Z",
-      "expiresAt": "2026-12-27T06:14:40.652Z"
     }
   ]
 }
