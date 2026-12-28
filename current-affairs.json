@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-27T22:22:11.048Z",
-  "total": 29,
+  "updatedAt": "2026-12-28T06:47:13.723Z",
+  "total": 33,
   "questions": [
+    {
+      "id": "ca-c86e14bce9e5171cd47f",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India Imposes Five-Year Duties on Jute Imports from Nepal and Bangladesh GK Today",
+      "options": [
+        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
+        "India Imposes Five-Year Duties on Jute Imports from Nepal and Bangladesh - GK Today",
+        "Bangladesh agents halt trade through Petrapole land port for two days - Decode Civils",
+        "India imposes five-year countervailing duty on jute products from Bangladesh and Nepal - Goa Chronicle"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObGZVeFFqMEMzUGNkWUFWM2JBWTNkRW50SE5PQThmVVRQQWttWWo3RzkxZ0dkNXZiU081VUczNGt4SlVmODhkcnRvNnptSGlla0I4VHkxYUd1RS1rLUtVcFJkUEhFZU5NYWlyUXpqVkVZclpic2JTV29UVTdmQWlrNnNYcWdTZ2R4MWZoZ0tLUXgxWURfMmY3ckFWU2M?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-28T06:47:13.723Z",
+      "verifiedAt": "2026-12-28T06:47:13.723Z",
+      "expiresAt": "2026-12-31T06:47:13.723Z"
+    },
+    {
+      "id": "ca-d258dca54b289b85f283",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladeshi police officer killed in Awami League attacks | Asia News Yeni Safak English",
+      "options": [
+        "Sheikh Hasina’s planned return strains India-Bangladesh relations - Vision IAS",
+        "PM urges students to prepare for building a better Bangladesh - Jagonews24",
+        "Bangladeshi police officer killed in Awami League attacks | Asia News - Yeni Safak English",
+        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2VIMGVEcTdabWxNMzR0WXdMTTI5X1UwMjRsRWV4akhaUFpGWGdNcGluQkdRb3dIVXlyR1FmRHBFSU1lWW0ySGZ0RjhMMnFZaXg2WGQ5eXZLekxocjF0eWtnNWZuQ0VDcnpXLW9CRzJTeUNyRVdBaHZEQ21uQXJUUG9Zc2ZUQUdiMUtnaUNFSTRJQ0tzNmFiOWdyTVc?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-28T06:47:13.723Z",
+      "verifiedAt": "2026-12-28T06:47:13.723Z",
+      "expiresAt": "2026-12-31T06:47:13.723Z"
+    },
+    {
+      "id": "ca-b51a662e30e8be3eb642",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Police officer shot dead in Bangladesh’s Jashore on eve of Sheikh Hasina’s planned return Goa Chronicle",
+      "options": [
+        "Defiant Sheikh Hasina vows return to Dhaka on Monday, says death sentence verdict 'doesn't frighten' her - ANI News",
+        "PM urges students to prepare for building a better Bangladesh - Jagonews24",
+        "India Imposes Five-Year Duties on Jute Imports from Nepal and Bangladesh - GK Today",
+        "Police officer shot dead in Bangladesh’s Jashore on eve of Sheikh Hasina’s planned return - Goa Chronicle"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkg1TFplWkNkSGk4Y1FBN21TdEJrazFBcmxVX1hfZTBPZzNGalhCb2NWTHEzWFhQc2hnalZHZDQ0MGxBMkhFZkpxYzlVTVV3bnRhdDZLb2pyWWh4eUNmLXJ6MjVkVy1ydG5rS2dUVUdrMzMxejdyblpDVkF1ZmZfYmFHNVdUUmJjbzF4cjNhUWNubE1iOXlZT3RSb1BlTEpvUVVmQWdBNzN0ZlBEbVJwdWxGdw?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-28T06:47:13.723Z",
+      "verifiedAt": "2026-12-28T06:47:13.723Z",
+      "expiresAt": "2026-12-31T06:47:13.723Z"
+    },
+    {
+      "id": "ca-a13abcba8bd94ba71119",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India imposes five-year countervailing duty on jute products from Bangladesh and Nepal Goa Chronicle",
+      "options": [
+        "India Imposes Five-Year Duties on Jute Imports from Nepal and Bangladesh - GK Today",
+        "India imposes five-year countervailing duty on jute products from Bangladesh and Nepal - Goa Chronicle",
+        "China–Bangladesh J-10CE Fighter Jet Deal: Strategic Implications for India - Sanskriti IAS",
+        "Police officer shot dead in Bangladesh’s Jashore on eve of Sheikh Hasina’s planned return - Goa Chronicle"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTmdzbk9nSzJiNHVJWWp4NEd5WDhtcTFXbVBmWWRhNjlNV1VJLVRMWnlEeVMtdWhLSE1GZk1xYWw5eC0zT2hFZV9IUTNkLVBBaDFIMllnczBnNGVfUDMzTlZqLS1ncTBHRVpvOFVmdlUxcmozdXBiU0t3SWlUNDVWOVdaQkpWZUJrNEM1bFpqbmc2cFNqU2wwcDFIRmJHMVV0dFc0TzBQYlNDWThkV3dGM3ZB?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-28T06:47:13.723Z",
+      "verifiedAt": "2026-12-28T06:47:13.723Z",
+      "expiresAt": "2026-12-31T06:47:13.723Z"
+    },
+    {
+      "id": "ca-6b1ed025522753df194e",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh agents halt trade through Petrapole land port for two days Decode Civils",
+      "options": [
+        "India imposes five-year countervailing duty on jute products from Bangladesh and Nepal - Goa Chronicle",
+        "Bangladesh agents halt trade through Petrapole land port for two days - Decode Civils",
+        "Hasina will be 'arrested immediately' on return, Bangladesh prosecutor says | Asia News - Yeni Safak English",
+        "Emerging athletes will champion Bangladesh flag on global arena, says Tarique - bdnews24.com"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZjJiZ2tHQ0VreVkzWnJvdm1iZWZnem0yWUplSWFzSGFzVHYxbnR2dWJHQkQ0VTFRc3h5ZXhObldnXy1iekNKZy1HV1B5RmxMWTBZdldCY0p5TjRMTk1uUENsM20xZ1BVdDdOYjVKdEhpZ0pqdV9QaWRyZ0FxSnhVNmZWZnhFLXVMZWM0YW16eE9idGg4WFFRUGdaM05vN0hUc2ZwX3N0ckw4NlRXUXUzaUpoN00wNkItM0hEd2E5SGZuTFZIMU9jdFlwNnBFWklybEFCWHpUZDh2OVhPaFVRSVVwc1h0ZkhyeUdZWEJfTVRiTmNs?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-28T06:47:13.723Z",
+      "verifiedAt": "2026-12-28T06:47:13.723Z",
+      "expiresAt": "2026-12-31T06:47:13.723Z"
+    },
     {
       "id": "ca-506be3934eb308db22ef",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Govt sets Ramadan office hours from 9am to 3:30pm Jagonews24",
@@ -505,24 +595,6 @@
       "createdAt": "2026-12-25T13:58:26.011Z",
       "verifiedAt": "2026-12-25T13:58:26.011Z",
       "expiresAt": "2026-12-28T13:58:26.011Z"
-    },
-    {
-      "id": "ca-f7a62cd0721f683e1757",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh Grants Magistrate Powers to Army Officers on Border Duty GK Today",
-      "options": [
-        "AIDCQ eyes January start for $2bn AI data centre in Bangladesh - Jagonews24",
-        "MPOs of 364 teachers, employees suspended over fake certificates - Jagonews24",
-        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today",
-        "PM urges students to prepare for building a better Bangladesh - Jagonews24"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWTZfdW1hSjMyWkRYWWtma0huaVNWeEM0WENzaHdFS3FETTVYWDI0UjVkSnR1dW96eUQ4OXJid1JYNWZCcU5OMW9GTWJfWlBqMWh2VXBaZ0V2WWhYeWFlWnB1X09wZ0pjMjZHTmZYSWNkMzFwT29fRWdFS0g4YmRfWTJDQVJpVWlmV3ZuVDZwckpKNHlZSUE?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-24T23:00:11.606Z",
-      "verifiedAt": "2026-12-24T23:00:11.606Z",
-      "expiresAt": "2026-12-27T23:00:11.606Z"
     }
   ]
 }
