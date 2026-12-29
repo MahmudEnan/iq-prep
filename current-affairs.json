@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-28T22:33:56.843Z",
-  "total": 38,
+  "updatedAt": "2026-12-29T07:15:57.304Z",
+  "total": 36,
   "questions": [
+    {
+      "id": "ca-1678129077436cc12719",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh signs deal with Turkey to buy T129 ATAK helicopter Jagonews24",
+      "options": [
+        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
+        "Current Affairs Today, 29 December 2026: Important National and International News Updates - Education Times",
+        "Bangladesh signs deal with Turkey to buy T129 ATAK helicopter - Jagonews24",
+        "Bangladeshi police officer killed in Awami League attacks | Asia News - Yeni Safak English"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WUWJVU005NVVSaF92QXNGVjZIclhudFBldDZ5NHRJZXdfbHE0emJWTmUyRElSV0pfZ3ViTmIzSUZfMzBGeWQtMzFxMzN3WjUteXhMOVlOOEN3cUhIc0Nr?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-29T07:15:57.304Z",
+      "verifiedAt": "2026-12-29T07:15:57.304Z",
+      "expiresAt": "2027-01-01T07:15:57.304Z"
+    },
     {
       "id": "ca-99e1041f637672437753",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Current Affairs Today, 29 December 2026: Important National and International News Updates Education Times",
@@ -631,60 +649,6 @@
       "createdAt": "2026-12-26T13:16:04.718Z",
       "verifiedAt": "2026-12-26T13:16:04.718Z",
       "expiresAt": "2026-12-29T13:16:04.718Z"
-    },
-    {
-      "id": "ca-88843989c6e33bb67153",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Trinidad and Tobago downgrades ties with Cuba amid US tensions Jagonews24",
-      "options": [
-        "Hasina to return home via land border on Monday: AFP - Jagonews24",
-        "Trinidad and Tobago downgrades ties with Cuba amid US tensions - Jagonews24",
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
-        "Bangladesh Asks India to Halt Darshana–Gede Rail Freight Until December 31 - GK Today"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EMGZrSmZBRy1lN2pWVEhaUW96MFpZOU1lVFQxTWlmOFlZNHNNWllSME4zUGg0eHJXN3FPZnFLVGZfRkxCNGRtZTNvdXllWW8xbzNTLVYyX213S2ZwNGJhUW5iZl9TZw?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-26T06:01:22.017Z",
-      "verifiedAt": "2026-12-26T06:01:22.017Z",
-      "expiresAt": "2026-12-29T06:01:22.017Z"
-    },
-    {
-      "id": "ca-d87018a4815f2b19b84d",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Hasina to return home via land border on Monday: AFP Jagonews24",
-      "options": [
-        "Hasina to return home via land border on Monday: AFP - Jagonews24",
-        "Bangladesh Signs $2.3 Billion Deal for 20 Chinese Fighter Aircraft - GK Today",
-        "Two dead, dozens injured in Bangladesh clashes as election nears - Yeni Safak English",
-        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlTEhfbkhDT2Qzekpyb1ZsbHBfRXU2VWtvZ0VTZVg4WWFPa2MxbEhleHNUNzdNMFgyVktZYzBrSDJaaTlveTI4emV6N1ByVXZpVy1zWTY2X1l0UWg5X3c?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-25T22:59:40.599Z",
-      "verifiedAt": "2026-12-25T22:59:40.599Z",
-      "expiresAt": "2026-12-28T22:59:40.599Z"
-    },
-    {
-      "id": "ca-219045d317eee7047811",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Sheikh Hasina to end over two years of exile, return to Bangladesh via land border on December 28: Awami League Goa Chronicle",
-      "options": [
-        "Sheikh Hasina to end over two years of exile, return to Bangladesh via land border on December 28: Awami League - Goa Chronicle",
-        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today",
-        "Hasina to return home via land border on Monday: AFP - Jagonews24",
-        "Bangladesh asks India to suspend freight trains before Hasina's expected return | Asia News - Yeni Safak English"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaFd1cU8tZDV1Tjh0MTVobU1pT1ZIVmpGckdHZ3NYeUJjNXFEUFhPajNNQWdNcWtFcGZ3X3ZwTzc1MkdCc3c5NVhlV0lwTmZPZnoyTldxZFZyODh6V1daRm9JMXUxbWpzNzZZN0sxNlhScVZfY0VzYjN4dkNweVJoZ2lPSjhmYUM2S2ZMQkk2RGI4VnRXYUo2Wm1DYTVlb1V4WnFIcDdLREtXdHh1NnpZQ0xoTFlycjJTRWtxOEVDWkg3eHBYSEs4R2dqbG04U3JE?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-25T22:59:40.599Z",
-      "verifiedAt": "2026-12-25T22:59:40.599Z",
-      "expiresAt": "2026-12-28T22:59:40.599Z"
     }
   ]
 }
