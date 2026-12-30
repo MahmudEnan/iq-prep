@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-30T06:38:51.976Z",
-  "total": 40,
+  "updatedAt": "2026-12-30T19:38:21.078Z",
+  "total": 39,
   "questions": [
+    {
+      "id": "ca-3a79b07584b958fabb83",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Current Affairs Today, 31 December 2026: Important National and International News Updates Education Times",
+      "options": [
+        "Bangladesh Signs Contract for Six Turkish T129 Attack Helicopters - GK Today",
+        "India–Bangladesh extradition framework and Hasina’s right to return - Vision IAS",
+        "Current Affairs Today, 31 December 2026: Important National and International News Updates - Education Times",
+        "Current Affairs Today, 28 December 2026: Important National and International News Updates - Education Times"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"world international current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUnpNQ25MSXl4cEEyemVJZG1uenBkbXdpd2VCZDFTYTB4Q0lyRllLbmZJNTdQQ01DeDR2WEc2eUpZcEJpQ2ZrTm0wanR5cGR5X3pNaGpBdWNfTWhkV25SRVhhUEVBLXpLS0tCajY4V1hXQWhFRUo1bWVXNzJ5U3ZSczJjc3NlZERUeFF3TFBLZ04wODlyLWk1TUt2dDF0eFZoTE1Hb1Q3REVzcHN5Z1RzenNEQkpmN09jZDl5Yl9fZ1JGaGFqSGMwUzgtQjMyWjltX0Z3N0hfUFNMR0ZueUdzN240R1AtNnFzZ3N1VklUZjJFTU4tZVHSAfsBQVVfeXFMUDMzeVdVOW4zNFh1alhmb3doZjcxNTBsY08zN0lRUVZpSHNrTEdjcTNxZjBOZTVPQXhOSWNOWHEwU1hIWFR6SWtYSTFUdHZYOGNlY0U3RGN0Y0x1ZDR2ZkkwWjFhV2stTHpFS05IRXJCT19lakd4RjZxX2g1SFowOHNPb0hxZDhWT0JGb210dU9sMDZ4VHc3eWRnMGducm5Tb1c5Yzdoa1l6N1JfSEo5NmZ6eERGYWVYTVJEZjd1R2Y4aXpyWFQ4b0pkeGllTUFWbEpQVkJvQ1AxOFJNRHN2aVdZVmZheUYyYUJPWVQwMGhBSXhBTTYzRTZWYkE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-30T19:38:21.078Z",
+      "verifiedAt": "2026-12-30T19:38:21.078Z",
+      "expiresAt": "2027-01-02T19:38:21.078Z"
+    },
+    {
+      "id": "ca-04e7e79eead676e70b54",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Great leaders never die: Khaleda Zia lives on in millions of hearts Somoy News",
+      "options": [
+        "India–Bangladesh extradition framework and Hasina’s right to return - Vision IAS",
+        "Current Affairs Today, 29 December 2026: Important National and International News Updates - Education Times",
+        "Bangladesh Signs Contract for Six Turkish T129 Attack Helicopters - GK Today",
+        "Great leaders never die: Khaleda Zia lives on in millions of hearts - Somoy News"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ITDBxZGlGX1lCcU9RU2UyVzFTOWh5Q3RvVXlkU2loX1ZiWTduUUZaYm4tbDJZMGtESmktUDE5UUIyVmg4MldBYmNMUUZhNWF3SlRRMzk1b0Z0SW1yWkRKcV9WbFpQUWFzbmg0?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-30T19:38:21.078Z",
+      "verifiedAt": "2026-12-30T19:38:21.078Z",
+      "expiresAt": "2027-01-02T19:38:21.078Z"
+    },
+    {
+      "id": "ca-42415703931393d3b914",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Khaleda Zia was the voice of democracy and the oppressed Somoy News",
+      "options": [
+        "Current Affairs Today, 28 December 2026: Important National and International News Updates - Education Times",
+        "UPSC Key: India-Bangladesh Extradition Treaty, Cuba and Road Safety - The Indian Express",
+        "Current Affairs Today, 29 December 2026: Important National and International News Updates - Education Times",
+        "Khaleda Zia was the voice of democracy and the oppressed - Somoy News"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ySTQ3RDdXY1BPMEpZTXJrdEktQ1RsZDcwN1NHQjR4VjVuXzY5QXRVTlVwU3NLZnFpbUozZFVjdC1oM01iajJFU0xGbEo2cTVHMjdCZGV6VzZPcFJiZTdSNm9jU1BxeDQ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-30T19:38:21.078Z",
+      "verifiedAt": "2026-12-30T19:38:21.078Z",
+      "expiresAt": "2027-01-02T19:38:21.078Z"
+    },
+    {
+      "id": "ca-4e9781f2c702ba58f537",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India–Bangladesh extradition framework and Hasina’s right to return Vision IAS",
+      "options": [
+        "Bangladesh Signs Contract for Six Turkish T129 Attack Helicopters - GK Today",
+        "Khaleda Zia was the voice of democracy and the oppressed - Somoy News",
+        "Bangladesh agents halt trade through Petrapole land port for two days - Decode Civils",
+        "India–Bangladesh extradition framework and Hasina’s right to return - Vision IAS"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcVdfcXhrQkdGMlV4X0l2b0RPcFo0OHV0WV9WRVM2Mldyczc2c0MtdFNreVBaeG03X2JsRUg5MkZQWXRYYUlqOHE3WWl3WFRRT2NJQkpMbVprTWpCTkxVVm1DcnBuY2xrRXpCb3cxbTFBZHF2U3VpQzI2S0taMEJYYTVjOEVrLWg3Q2xwT08yNmxXVUFlb1RrTTdpUTNTTzFSaWVwcFRtb0ZLeWhlQmRXWDEzRnpTdURnWjZEYVVqNlJPYUNtT1Y1dFlWZldZZUZQUzUzQzB5U1dfT1lk?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-30T19:38:21.078Z",
+      "verifiedAt": "2026-12-30T19:38:21.078Z",
+      "expiresAt": "2027-01-02T19:38:21.078Z"
+    },
+    {
+      "id": "ca-ea10e9cfa57a4d265e1f",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Hasina will be 'arrested immediately' on return, Bangladesh prosecutor says | Asia News Yeni Safak English",
+      "options": [
+        "Bangladesh Signs Contract for Six Turkish T129 Attack Helicopters - GK Today",
+        "Hasina will be 'arrested immediately' on return, Bangladesh prosecutor says | Asia News - Yeni Safak English",
+        "Bangladesh vows to arrest Sheikh Hasina if she returns from India - وكالة فيديو الإخبارية",
+        "China–Bangladesh J-10CE Fighter Jet Deal: Strategic Implications for India - Sanskriti IAS"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYzBobENlWVo1aGRqZ0tvUmhDZzRaYnYteE5iTTl2T2ZKTU1CRVNRQWNfazZya1RBdW9EdzgzcGhvSTF3eHpYZUt0YmxSdWpCdEVFX0VPYUZDeXNmWFI4SXZnSjBxZHlVS0lCQUZnV0VNeFhnUmhXUElWdVh5a1c5eGE3N1R2SEJSQWtYYkN2ZG9relMzc3B4aHRhNDRnazMyY0VKeFFCcXNGdXdndFozTQ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-30T19:38:21.078Z",
+      "verifiedAt": "2026-12-30T19:38:21.078Z",
+      "expiresAt": "2027-01-02T19:38:21.078Z"
+    },
     {
       "id": "ca-001a5cad60e79bca66a3",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: UPSC Key: India-Bangladesh Extradition Treaty, Cuba and Road Safety The Indian Express",
@@ -613,114 +703,6 @@
       "createdAt": "2026-12-27T22:22:11.048Z",
       "verifiedAt": "2026-12-27T22:22:11.048Z",
       "expiresAt": "2026-12-30T22:22:11.048Z"
-    },
-    {
-      "id": "ca-a54cdab79c43aeac1e09",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Petrapole shops ordered shut amid talk of Hasina’s return Jagonews24",
-      "options": [
-        "Defiant Sheikh Hasina vows return to Dhaka on Monday, says death sentence verdict 'doesn't frighten' her - ANI News",
-        "Hasina will be 'arrested immediately' on return, Bangladesh prosecutor says - Yeni Safak English",
-        "West Bengal to ensure Hasina’s security if she arrives in Kolkata: Suvendu - Jagonews24",
-        "Petrapole shops ordered shut amid talk of Hasina’s return - Jagonews24"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16QUtiUGF0X1N6blZEb0xVNDF3Yk8yRWhpZUd5M2ZJSE5HTjNiUEhBNTM1MlJyV2dZa0NpRHJCc1ItRXBCMkt0VlFxaXVWVWZfOV9pYk9QR2hxWnEwZEM4X04yVkduUQ?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-27T13:27:25.601Z",
-      "verifiedAt": "2026-12-27T13:27:25.601Z",
-      "expiresAt": "2026-12-30T13:27:25.601Z"
-    },
-    {
-      "id": "ca-ea10e9cfa57a4d265e1f",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Hasina will be 'arrested immediately' on return, Bangladesh prosecutor says Yeni Safak English",
-      "options": [
-        "Bangladesh Asks India to Halt Darshana–Gede Rail Freight Until December 31 - GK Today",
-        "Two dead, dozens injured in Bangladesh clashes as election nears - Yeni Safak English",
-        "Hasina will be 'arrested immediately' on return, Bangladesh prosecutor says - Yeni Safak English",
-        "China–Bangladesh J-10CE Fighter Jet Deal: Strategic Implications for India - Sanskriti IAS"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYzBobENlWVo1aGRqZ0tvUmhDZzRaYnYteE5iTTl2T2ZKTU1CRVNRQWNfazZya1RBdW9EdzgzcGhvSTF3eHpYZUt0YmxSdWpCdEVFX0VPYUZDeXNmWFI4SXZnSjBxZHlVS0lCQUZnV0VNeFhnUmhXUElWdVh5a1c5eGE3N1R2SEJSQWtYYkN2ZG9relMzc3B4aHRhNDRnazMyY0VKeFFCcXNGdXdndFozTQ?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-27T13:27:25.601Z",
-      "verifiedAt": "2026-12-27T13:27:25.601Z",
-      "expiresAt": "2026-12-30T13:27:25.601Z"
-    },
-    {
-      "id": "ca-f97fe505b81867ae195e",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Nahid says India has declared shadow war against Bangladesh Jagonews24",
-      "options": [
-        "West Bengal to ensure Hasina’s security if she arrives in Kolkata: Suvendu - Jagonews24",
-        "China–Bangladesh J-10CE Fighter Jet Deal: Strategic Implications for India - Sanskriti IAS",
-        "Nahid says India has declared shadow war against Bangladesh - Jagonews24",
-        "Sheikh Hasina’s planned return strains India-Bangladesh relations - Vision IAS"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nN3VUYmUzejdVLV8tMUtPMExJalprcnB5eXNlNnVfSTk4YkhUYUhMMXpDQ2xpMDd1QTkzYkJ4alFqVG82MVZPM2p5UHlTcFVCVlgwVnVxUGlzU1NvcEt3?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-27T13:27:25.601Z",
-      "verifiedAt": "2026-12-27T13:27:25.601Z",
-      "expiresAt": "2026-12-30T13:27:25.601Z"
-    },
-    {
-      "id": "ca-d7b737c7d81d50e60da2",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: West Bengal to ensure Hasina’s security if she arrives in Kolkata: Suvendu Jagonews24",
-      "options": [
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
-        "West Bengal to ensure Hasina’s security if she arrives in Kolkata: Suvendu - Jagonews24",
-        "Sheikh Hasina’s planned return strains India-Bangladesh relations - Vision IAS",
-        "Sheikh Hasina to reach Kolkata on Sunday before heading to Bangladesh border, Awami League says - Goa Chronicle"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vTlhNUXVUWDVEN2doVGZ4OTFNNUZ5b3ZFdGdFNkZEYjdXTmRUdk9Vc29pVVZWdnRTZEJjdVI4eUM3c0Q0ZVJoQjVIbGNiQURUX0tqYnl1SUY4MDFQY1NqOFl3bEdsUQ?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-27T13:27:25.601Z",
-      "verifiedAt": "2026-12-27T13:27:25.601Z",
-      "expiresAt": "2026-12-30T13:27:25.601Z"
-    },
-    {
-      "id": "ca-6fce610a5c614e10eba9",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Sheikh Hasina to reach Kolkata on Sunday before heading to Bangladesh border, Awami League says Goa Chronicle",
-      "options": [
-        "Sheikh Hasina to reach Kolkata on Sunday before heading to Bangladesh border, Awami League says - Goa Chronicle",
-        "Sheikh Hasina’s planned return strains India-Bangladesh relations - Vision IAS",
-        "Bangladesh Signs $2.3 Billion Deal for 20 Chinese Fighter Aircraft - GK Today",
-        "Bangladesh Asks India to Halt Darshana–Gede Rail Freight Until December 31 - GK Today"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQanAxWnRnc2Jha2hRRUp5VlkxLVh0SzJSUWhzS3kwTlJQU0N5WnlFMDVNOVA3UHFOMlJWelp0SFdjV0tVM1R5aWRmOHQyTWNYdm1tZ0dCVHZVUm5nd2RVV25TTmFqbWpzaHRKUUF3ME56dXVRWXhjUlcta3QxWUZvN1RGR3c4cEhKZlZ6REJ2aFZSaFl6b25URVAwYVlsS2JxeGlTYzJwWndnODA5UWRqSmRLYVNCMVN6d3UzTA?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-27T13:27:25.601Z",
-      "verifiedAt": "2026-12-27T13:27:25.601Z",
-      "expiresAt": "2026-12-30T13:27:25.601Z"
-    },
-    {
-      "id": "ca-8aa456c118e06badb3fe",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Hasina faces arrest if she enters Bangladesh illegally: Chief Prosecutor Jagonews24",
-      "options": [
-        "Bangladesh Signs $2.3 Billion Deal for 20 Chinese Fighter Aircraft - GK Today",
-        "Hasina faces arrest if she enters Bangladesh illegally: Chief Prosecutor - Jagonews24",
-        "Sheikh Hasina to reach Kolkata on Sunday before heading to Bangladesh border, Awami League says - Goa Chronicle",
-        "Bangladesh halts trade at Benapole land port ahead of Sheikh Hasina’s planned return - Goa Chronicle"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FU0J6YU9VNy05UFByVXNkOE5NTXA0dmdoakRsemU5N25vVmJ4bTluSlVVRjZaSDYxX0RZdlR5bGszUHBaV0MzWmlqU3lzZ0J1RXNWZFhscmtpaEZBcDdr?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-27T13:27:25.601Z",
-      "verifiedAt": "2026-12-27T13:27:25.601Z",
-      "expiresAt": "2026-12-30T13:27:25.601Z"
     }
   ]
 }
