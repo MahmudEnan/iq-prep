@@ -1,7 +1,151 @@
 {
-  "updatedAt": "2026-12-29T20:02:00.698Z",
-  "total": 38,
+  "updatedAt": "2026-12-30T06:38:51.976Z",
+  "total": 40,
   "questions": [
+    {
+      "id": "ca-001a5cad60e79bca66a3",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: UPSC Key: India-Bangladesh Extradition Treaty, Cuba and Road Safety The Indian Express",
+      "options": [
+        "India Imposes Five-Year Duties on Jute Imports from Nepal and Bangladesh - GK Today",
+        "UPSC Key: India-Bangladesh Extradition Treaty, Cuba and Road Safety - The Indian Express",
+        "Current Affairs Today, 29 December 2026: Important National and International News Updates - Education Times",
+        "India advises nationals in Bangladesh to restrict movement, avoid protest sites - Goa Chronicle"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRk5yZXRTb09ua192a19JMms4UDBXdWJSOUVBU3ZyRjFHMEdUTGdpckJlTUVENkJRSko5MUhOMGVsN0JnaUtya0l6c1hfLTNMMkwzeVoxUGhVS21uVnh6Wlp0X19LUk9ubHhWSldSdHBzekx4MC1WM0pFUkhJMXF2bVNMV21BeDlyM1lwY1lCU2U4VUprd2Q5dm5od2QxanNtY3E5WDFXTVp0Mm9qNHdxNURObWhIcW02amFWX1dJcHI0QUhiNDlOSTV30gHQAUFVX3lxTE0xSnUxeDBLUVdzM2I4VEM1UHJTc0xPTG5lUjhUb2tZQ1F4a2V1WGdubFpBaDU2M2ljekNQWWpOZmFrdWM5WlYwR0h3Rlptb0R1SGRkRjBUOHZHWGxXeGtHV3VBaU1mUW0xeDVELUZtUExUbjFfek5qYWlfb1RuNnFKR1hLb1ZieGpvTVFtLW1xVUJzbzkxa3JISFlibzk3dy1VOWY1WHFhZGVWVjlBVGJHMUdYM1lOTUtqYjhwVEJHQlQ2d3gyNWFFQWI0R3FRLS0?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-30T06:38:51.976Z",
+      "verifiedAt": "2026-12-30T06:38:51.976Z",
+      "expiresAt": "2027-01-02T06:38:51.976Z"
+    },
+    {
+      "id": "ca-1b2da6dc15443c43c6c2",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh Signs Contract for Six Turkish T129 Attack Helicopters GK Today",
+      "options": [
+        "India, Bangladesh sign 22 pacts during PM Hasina visit - Yeni Safak English",
+        "Bangladesh vows to arrest Sheikh Hasina if she returns from India - وكالة فيديو الإخبارية",
+        "Bangladesh halts trade at Benapole land port ahead of Sheikh Hasina’s planned return - Goa Chronicle",
+        "Bangladesh Signs Contract for Six Turkish T129 Attack Helicopters - GK Today"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRHJvWDFweERoTUZhNXk5ejlpWlEyaDYxN2NKVGczTTEzTF9mRHlOQ2syUTRZOExDU2padXNlVDdKQ2tMcXAwS2lTT0N6V3FkeFJYLXhYWlRMMjl4NHROQmozMHd4dm94TlNsNTctUlFBS0lUSEJTYjhvVmlXcFVTbTNyNTFhNlJLZUZHZUtjdzJDNms?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-30T06:38:51.976Z",
+      "verifiedAt": "2026-12-30T06:38:51.976Z",
+      "expiresAt": "2027-01-02T06:38:51.976Z"
+    },
+    {
+      "id": "ca-9af900bde54d4e140238",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India Imposes Countervailing Duty on Jute Imports from Bangladesh and Nepal Sanskriti IAS",
+      "options": [
+        "China–Bangladesh J-10CE Fighter Jet Deal: Strategic Implications for India - Sanskriti IAS",
+        "India Imposes Countervailing Duty on Jute Imports from Bangladesh and Nepal - Sanskriti IAS",
+        "UPSC Key: India-Bangladesh Extradition Treaty, Cuba and Road Safety - The Indian Express",
+        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd0VfdXFkajR1R3p1SkZPQUs5QjEtVDU1d0JpRVpLajk1Z1p4bXNDM3FTQ09WMnV5VnF0a0Jnand0TEUtQVI5d1kxT3F4WDZDb0hxU0xvSVNsRE9meXNTVTlwSGxqTFZwckJEVG8yRzBUT0taejZ3N3hZZWg2WVE3LVFUMTNuV1FfVnh6R1hjQ1RJSDNNbWxkbWxXNjIxMXY1MWhRU2FCLVliQWZaYW8zTzIzYmlGUnMzdjlLYQ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-30T06:38:51.976Z",
+      "verifiedAt": "2026-12-30T06:38:51.976Z",
+      "expiresAt": "2027-01-02T06:38:51.976Z"
+    },
+    {
+      "id": "ca-1266dd46c7ba6aa84849",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh summons Indian envoy over Sheikh Hasina’s failed attempt to return Goa Chronicle",
+      "options": [
+        "India advises nationals in Bangladesh to restrict movement, avoid protest sites - Goa Chronicle",
+        "Bangladesh vows to arrest Sheikh Hasina if she returns from India - وكالة فيديو الإخبارية",
+        "Police officer shot dead in Bangladesh’s Jashore on eve of Sheikh Hasina’s planned return - Goa Chronicle",
+        "Bangladesh summons Indian envoy over Sheikh Hasina’s failed attempt to return - Goa Chronicle"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUmEwZExiR1lfRFZQTjFiNkpmR1htck5MZDJ1b3RmLXpQcHZiOVotQ1hEczVobFh0dUVwMXlnajhaZEQtMGZtS1Z2TDd0QzNpak05ZmVzTW9hd1JJc2xNTHBMNjAya21xQkNHdHhmeW5LQXppTnh3M2F2cEIwT1U2QzhpZHREWmk2NXRrV0pGaG5XcXdTNXdndjBqd0NLeVVlbnRkYg?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-30T06:38:51.976Z",
+      "verifiedAt": "2026-12-30T06:38:51.976Z",
+      "expiresAt": "2027-01-02T06:38:51.976Z"
+    },
+    {
+      "id": "ca-aac585319d5c8c55b932",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Current Affairs Today, 28 December 2026: Important National and International News Updates Education Times",
+      "options": [
+        "Current Affairs Today, 28 December 2026: Important National and International News Updates - Education Times",
+        "Iranians caught between war and repression, one year on from mass protests - RFI",
+        "Hasina's failed return fuels anti-India sentiment in Bangladesh - Jagonews24",
+        "Bangladesh summons Indian envoy over Sheikh Hasina’s failed attempt to return - Goa Chronicle"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSVRiand5SmJLbnhYWmEwRW9RMllsN0FNUGY5MHYxZEdjQkY1UngydEl2SEc1b1J0UEY0VE5Sd1AxcEtpb184SWFzVnRvOF94ZldHaTNnRGtGd3JSeHcybHRSX3BoeEIwcVpfMDhEM2Z5ci1XS2kxMFlwUVo1dlNtSmNGMWRiWmdGTFVweURFNnpPVTlNMi1tR3p4dVJVWTg0SE1FTHdUdHg3ZTBldjhqMlgxYWw5U21IbnlNczlnLXRxM0s5bVVrSGoyYkRDeGk2THlYWVdaeFV4UkN0c1NxTFNNZmpBV1ZVSXfSAe8BQVVfeXFMTnNEQlVJVzhrTTU3UHBNM091YWtadlVQU2V3d1I3MTRnSmRodF9RZzE5SldhdXhKUlVEc0VENWt2X0lDY25GLTk0U3hLd2M0QkRBcHpjSnYxU1hFZUVMaExuSDBqbzl0dFp6d2hhanlDVEliUy0zZXYwWTJ0aEJieWRxeWRqRU0wbE42eGJsT0E2V29kNzY5QmwtS3JySWlNWHMwUmxsRkVwLW1uZFZsQmMwY1hXOWxNSXQ2bUtIQWZLeEdxcXlNTV9YN3QwX3M5M1g4MHFKUlUzVUZsdEJUZElCRURKY2o5cWozQjR1TXM?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-30T06:38:51.976Z",
+      "verifiedAt": "2026-12-30T06:38:51.976Z",
+      "expiresAt": "2027-01-02T06:38:51.976Z"
+    },
+    {
+      "id": "ca-f0ed9a5eef6a12ac990a",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Sheikh Hasina’s planned return strains India-Bangladesh relations Vision IAS",
+      "options": [
+        "India, Bangladesh sign 22 pacts during PM Hasina visit - Yeni Safak English",
+        "Current Affairs Today, 29 December 2026: Important National and International News Updates - Education Times",
+        "Sheikh Hasina’s planned return strains India-Bangladesh relations - Vision IAS",
+        "Bangladesh summons Indian envoy over Sheikh Hasina’s failed attempt to return - Goa Chronicle"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd3RRb1REem1KZjVJVFVLTXVZVXg2UkVIVkxTUUMtWl95Ylo0V0V4M3JtRlExYUhIYnFoRU96MHd2M19kMzZVSnk1MUpGeFdMeldqY3dOX21NUFdRd2FiTHhabzhJSlRBb01Vd01wbHRHVzE3dW1qTnY2b2d2clYxLVY1NFU2OFVLNGcyYmhwQ0hmWjlTNnhEeVlqbDBhOGpXSDQ3TjdMX1E4S0JzQk9EWWpIRXFJT0s1NWtmZ1Zsc3NKdFJTeGtRNFhfV0NLUlJhTk1oZXVkUkhodw?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-30T06:38:51.976Z",
+      "verifiedAt": "2026-12-30T06:38:51.976Z",
+      "expiresAt": "2027-01-02T06:38:51.976Z"
+    },
+    {
+      "id": "ca-093f7cacb2b4b3c51d1b",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: China–Bangladesh J-10CE Fighter Jet Deal: Strategic Implications for India Sanskriti IAS",
+      "options": [
+        "Current Affairs Today, 29 December 2026: Important National and International News Updates - Education Times",
+        "Bangladesh summons Indian envoy over Sheikh Hasina’s failed attempt to return - Goa Chronicle",
+        "India, Bangladesh sign 22 pacts during PM Hasina visit - Yeni Safak English",
+        "China–Bangladesh J-10CE Fighter Jet Deal: Strategic Implications for India - Sanskriti IAS"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVlpaRG80c1BTdXZNMGoxVDNDbDNFM2VaaW5NeF9BQUh6Z3JVZXNUTDVmdUNJd0ZGdVlNUloyQkJDNU0wOGR2NlNNXzlRczBTZDUyUjZNV2hBcHZvQ19VeENyeTNqZllSYkRVR3Q1eWtIYjJ4alRpU2JZV3B0UUc1aUF4RHg0MDh5RDJNNFBTNUs1ei1UX2ZWQmk2cktHUmN0YWU5X1ZxdU1Gd1B5MTVHdnRQWkIxd3hK?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-30T06:38:51.976Z",
+      "verifiedAt": "2026-12-30T06:38:51.976Z",
+      "expiresAt": "2027-01-02T06:38:51.976Z"
+    },
+    {
+      "id": "ca-92d519e03f3dd51267cb",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh set for 7-day lockdown to curb virus Yeni Safak English",
+      "options": [
+        "India Imposes Countervailing Duty on Jute Imports from Bangladesh and Nepal - Sanskriti IAS",
+        "India, Bangladesh sign 22 pacts during PM Hasina visit - Yeni Safak English",
+        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
+        "Bangladesh summons Indian envoy over Sheikh Hasina’s failed attempt to return - Goa Chronicle"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQnRTUXdzS0hmT1lZV1ZGRVdSMHJ5S1JOWHd4a2RaYUdSalVWWnBsc2VuMndtajNwZ1MzUzN2T2dXbjhYMkRNdkgzYmU1cTE3bEFMZFRnbXFnR1oxalN1anBRUl85SEFueFRyZThwOHIzODFoOU5LTFpRUWJvT1F0ZnZrNFhtR2NqNFM4MVkydw?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-30T06:38:51.976Z",
+      "verifiedAt": "2026-12-30T06:38:51.976Z",
+      "expiresAt": "2027-01-02T06:38:51.976Z"
+    },
     {
       "id": "ca-dc122f6bc26e83b3e3ab",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bir Protik Dr Sitara Begum dies aged 80 Jagonews24",
@@ -577,114 +721,6 @@
       "createdAt": "2026-12-27T13:27:25.601Z",
       "verifiedAt": "2026-12-27T13:27:25.601Z",
       "expiresAt": "2026-12-30T13:27:25.601Z"
-    },
-    {
-      "id": "ca-e9484ef70efe5d88befa",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh halts trade at Benapole land port ahead of Sheikh Hasina’s planned return Goa Chronicle",
-      "options": [
-        "China–Bangladesh J-10CE Fighter Jet Deal: Strategic Implications for India - Sanskriti IAS",
-        "Bangladesh halts trade at Benapole land port ahead of Sheikh Hasina’s planned return - Goa Chronicle",
-        "Nahid says India has declared shadow war against Bangladesh - Jagonews24",
-        "Bangladesh Signs $2.3 Billion Deal for 20 Chinese Fighter Aircraft - GK Today"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0MzQ3JkZ2ZqRGlhWDRkMXEybUpDN0dHdTFNMy1DUk9GOENFYlNsaUhjWkQzbWJJUmdpczA3bVRBYTlWbEp3QzNSd3RJdXhPeHFSU092Zk1vZDR3Nkd0ckI1aC1GWGMxU2YwUXA0bDZUSHpUN3VGVjVtaTdIa3QwZnpMV3hudnJxSE8tdFRwNXd6SzJ1czByY1VzYnFIbng4Ti1xbHM1S1FIMWk5REE?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-27T13:27:25.601Z",
-      "verifiedAt": "2026-12-27T13:27:25.601Z",
-      "expiresAt": "2026-12-30T13:27:25.601Z"
-    },
-    {
-      "id": "ca-cd356814b1d43332e9cf",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Sheikh Hasina expected to arrive in Kolkata today, Hasan tells NDTV Jagonews24",
-      "options": [
-        "Sheikh Hasina expected to arrive in Kolkata today, Hasan tells NDTV - Jagonews24",
-        "Sheikh Hasina’s planned return strains India-Bangladesh relations - Vision IAS",
-        "India, Bangladesh sign 22 pacts during PM Hasina visit - Yeni Safak English",
-        "Bangladesh Signs $2.3 Billion Deal for 20 Chinese Fighter Aircraft - GK Today"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uYmkzVDVJSEdjVmNtbHdRdkJTRnVYSk9FNV9UVTNYaGtDMnRnUlFoeGI5TU5RNFlmNlIwYXlWN0JOSk9VYVFlM0xlNmdfcGozWWxCbmlfbXRtR1hESm1B?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-27T05:52:49.349Z",
-      "verifiedAt": "2026-12-27T05:52:49.349Z",
-      "expiresAt": "2026-12-30T05:52:49.349Z"
-    },
-    {
-      "id": "ca-83efe4dd556faf196f38",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Defiant Sheikh Hasina vows return to Dhaka on Monday, says death sentence verdict 'doesn't frighten' her ANI News",
-      "options": [
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
-        "Two dead, dozens injured in Bangladesh clashes as election nears - Yeni Safak English",
-        "Sheikh Hasina expected to arrive in Kolkata today, Hasan tells NDTV - Jagonews24",
-        "Defiant Sheikh Hasina vows return to Dhaka on Monday, says death sentence verdict 'doesn't frighten' her - ANI News"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNY0VhVzRuclN3akhqdjVDcy1DbFVpMkJENzVVaGFpRV9waklhc2JGR0RmRmczS25qSVVFa04wSmlLczlQWVYwajY5Ul9fQTFLY1FGT2hQY2dzcXU2a3B6WkI1aU9lZHM4YkxMUGJWY1FRS2VhcVNKUmV4RmlYOWlub0Fod09jYmY4X0V3UnRRX0xkVHFaeE9XSTZkZ2pWX1QtUzAtLTQzTk04OFA5aDdsbG1rTGIzRkxZTXV1VWJaSUpKdmtHOWZzVGVybkl5SGQ3dFhZV3NhV3RpSS0zNHpfX1ZNOWZKTTdtbXc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-27T05:52:49.349Z",
-      "verifiedAt": "2026-12-27T05:52:49.349Z",
-      "expiresAt": "2026-12-30T05:52:49.349Z"
-    },
-    {
-      "id": "ca-92d519e03f3dd51267cb",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh set for 7-day lockdown to curb virus Yeni Safak English",
-      "options": [
-        "India, Bangladesh sign 22 pacts during PM Hasina visit - Yeni Safak English",
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
-        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today",
-        "Defiant Sheikh Hasina vows return to Dhaka on Monday, says death sentence verdict 'doesn't frighten' her - ANI News"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQnRTUXdzS0hmT1lZV1ZGRVdSMHJ5S1JOWHd4a2RaYUdSalVWWnBsc2VuMndtajNwZ1MzUzN2T2dXbjhYMkRNdkgzYmU1cTE3bEFMZFRnbXFnR1oxalN1anBRUl85SEFueFRyZThwOHIzODFoOU5LTFpRUWJvT1F0ZnZrNFhtR2NqNFM4MVkydw?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-27T05:52:49.349Z",
-      "verifiedAt": "2026-12-27T05:52:49.349Z",
-      "expiresAt": "2026-12-30T05:52:49.349Z"
-    },
-    {
-      "id": "ca-f0ed9a5eef6a12ac990a",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Sheikh Hasina’s planned return strains India-Bangladesh relations Vision IAS",
-      "options": [
-        "India, Bangladesh sign 22 pacts during PM Hasina visit - Yeni Safak English",
-        "Emerging athletes will champion Bangladesh flag on global arena, says Tarique - bdnews24.com",
-        "China–Bangladesh J-10CE Fighter Jet Deal: Strategic Implications for India - Sanskriti IAS",
-        "Sheikh Hasina’s planned return strains India-Bangladesh relations - Vision IAS"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd3RRb1REem1KZjVJVFVLTXVZVXg2UkVIVkxTUUMtWl95Ylo0V0V4M3JtRlExYUhIYnFoRU96MHd2M19kMzZVSnk1MUpGeFdMeldqY3dOX21NUFdRd2FiTHhabzhJSlRBb01Vd01wbHRHVzE3dW1qTnY2b2d2clYxLVY1NFU2OFVLNGcyYmhwQ0hmWjlTNnhEeVlqbDBhOGpXSDQ3TjdMX1E4S0JzQk9EWWpIRXFJT0s1NWtmZ1Zsc3NKdFJTeGtRNFhfV0NLUlJhTk1oZXVkUkhodw?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-26T21:56:33.561Z",
-      "verifiedAt": "2026-12-26T21:56:33.561Z",
-      "expiresAt": "2026-12-29T21:56:33.561Z"
-    },
-    {
-      "id": "ca-e16dfab5820ebbe6598f",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India-Bangladesh Beating Retreat ceremony at Petrapole cancelled at Dhaka's request ahead of Hasina's planned return Goa Chronicle",
-      "options": [
-        "Two dead, dozens injured in Bangladesh clashes as election nears - Yeni Safak English",
-        "Bangladesh Signs $2.3 Billion Deal for 20 Chinese Fighter Aircraft - GK Today",
-        "India-Bangladesh Beating Retreat ceremony at Petrapole cancelled at Dhaka's request ahead of Hasina's planned return - Goa Chronicle",
-        "Bangladesh Grants Magistrate Powers to Army Officers on Border Duty - GK Today"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR0t5MWhUSldfSk1UQm84SFZJSTluZEFwVlp5YXN2WTd4SzNnLVYxZHBqMWp2RjZhYmI2Z2JaN3JCUHBqSFRpa0pBd0gtVGxuNU5GaWl6NzNsTkV0MzlOWF9jRHVScngzbEx0N1dpeEVselJEMFhibXRySU5HZG5rVUNxdDI2UzAyNllsS3dhTWhiRjJ0aVRxbWZSS2EtVWVyaVMyMjZENU04YzkzTVA4N3dTSUQ5Umxlb19ZOFZCeUpzcEo3X1N0dHNjUUNfZnZFekN3Mk1CZw?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-26T21:56:33.561Z",
-      "verifiedAt": "2026-12-26T21:56:33.561Z",
-      "expiresAt": "2026-12-29T21:56:33.561Z"
     }
   ]
 }
