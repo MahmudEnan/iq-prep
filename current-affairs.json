@@ -1,7 +1,151 @@
 {
-  "updatedAt": "2026-12-31T06:34:17.535Z",
-  "total": 36,
+  "updatedAt": "2026-12-31T19:55:04.856Z",
+  "total": 39,
   "questions": [
+    {
+      "id": "ca-1629b703330a292beed6",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh PM Tarique Rahman sends New Year gifts to SAARC leaders, including PM Modi ANI News",
+      "options": [
+        "UPSC Key: India-Bangladesh Extradition Treaty, Cuba and Road Safety - The Indian Express",
+        "India–Bangladesh extradition framework and Hasina’s right to return - Vision IAS",
+        "2026 in review: Struggling banking sector goes through sweeping reforms - Somoy News",
+        "Bangladesh PM Tarique Rahman sends New Year gifts to SAARC leaders, including PM Modi - ANI News"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTVVSazVVU25kWGRPdFN3dGMyTzhvejI5S1duYTY0RzNJQVdrNzliWEhHd1pvbzBJLVJDSVZvUFFfMDVnNF9nRUc4OGViWWtJZ1NGOTlMbVZqQmFRekZabEtTZ2FvTFZEZlNhc20wVmEwYTNHTDhWc2hJMzU0MjlIWndYWTRUWXZCVDlic28xOHB6N0ZFX3lGM1VlZnlUY1lXODg5OW5mVC1CaGIxaWw5eVBUbzJlUXR3Mm1yLXVVWWU0Nzh1S2xORG5LX18xRVRjZzAySQ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-31T19:55:04.856Z",
+      "verifiedAt": "2026-12-31T19:55:04.856Z",
+      "expiresAt": "2027-01-03T19:55:04.856Z"
+    },
+    {
+      "id": "ca-1780c0f46d0a68fae350",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: 2026 in review: Struggling banking sector goes through sweeping reforms Somoy News",
+      "options": [
+        "2026 in review: Struggling banking sector goes through sweeping reforms - Somoy News",
+        "UPSC Key: India-Bangladesh Extradition Treaty, Cuba and Road Safety - The Indian Express",
+        "2026 in Review: A year of democratic transition, state reforms and economic stability - Bangladesh Sangbad Sangstha (BSS)",
+        "India Imposes Countervailing Duty on Jute Imports from Bangladesh and Nepal - Sanskriti IAS"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QMnU3UGRUX0tPTnI1VnMzUkRXRmpQNkZla1FENGFRVXU4TVMwbHlnRTRFSVBkODBSZ09naHB2V0NIUDRUa0Y1bXAwMXJfVEtJMkJZRURxT09xa1h1N1dtOFRxVDAzcG92dDZN?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-31T19:55:04.856Z",
+      "verifiedAt": "2026-12-31T19:55:04.856Z",
+      "expiresAt": "2027-01-03T19:55:04.856Z"
+    },
+    {
+      "id": "ca-497e962001d112823d79",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Padma Bank liquidation: How depositors will get their money back Jagonews24",
+      "options": [
+        "India Imposes Five-Year Duties on Jute Imports from Nepal and Bangladesh - GK Today",
+        "Padma Bank liquidation: How depositors will get their money back - Jagonews24",
+        "2026 in Review: A year of democratic transition, state reforms and economic stability - Bangladesh Sangbad Sangstha (BSS)",
+        "2026 in review: Struggling banking sector goes through sweeping reforms - Somoy News"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mUWZqMGxlZEZlNG1MQlBnWjFVUy12emhsdU9GWmp6bnlBcXU0SGtuNUxfdEVYNWwtelZ5VEF4cXgxNUxzRHNhSXV4UndMRzdnX0hIaE9QZU5qZERaQTdN?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-31T19:55:04.856Z",
+      "verifiedAt": "2026-12-31T19:55:04.856Z",
+      "expiresAt": "2027-01-03T19:55:04.856Z"
+    },
+    {
+      "id": "ca-e9cb15c9c0f70391cf5b",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: 2026 in Review: A year of democratic transition, state reforms and economic stability Bangladesh Sangbad Sangstha (BSS)",
+      "options": [
+        "Current Affairs Today, 29 December 2026: Important National and International News Updates - Education Times",
+        "Bangladesh Signs Contract for Six Turkish T129 Attack Helicopters - GK Today",
+        "Sheikh Hasina to end over two years of exile, return to Bangladesh via land border on December 28: Awami League - Goa Chronicle",
+        "2026 in Review: A year of democratic transition, state reforms and economic stability - Bangladesh Sangbad Sangstha (BSS)"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5NmNFX19mNW5qZDNxOUprRUxmRW5vbklrMlhSaDhycEY4dVZUMnM1WGF3Y21yY2JxckhtbnE4OG14TTVVLXNfUm56MA?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-31T19:55:04.856Z",
+      "verifiedAt": "2026-12-31T19:55:04.856Z",
+      "expiresAt": "2027-01-03T19:55:04.856Z"
+    },
+    {
+      "id": "ca-c86e14bce9e5171cd47f",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India Imposes Five-Year Duties on Jute Imports from Nepal and Bangladesh GK Today",
+      "options": [
+        "Current Affairs Today, 29 December 2026: Important National and International News Updates - Education Times",
+        "Iranians caught between war and repression, one year on from mass protests - RFI",
+        "India Imposes Five-Year Duties on Jute Imports from Nepal and Bangladesh - GK Today",
+        "Padma Bank liquidation: How depositors will get their money back - Jagonews24"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObGZVeFFqMEMzUGNkWUFWM2JBWTNkRW50SE5PQThmVVRQQWttWWo3RzkxZ0dkNXZiU081VUczNGt4SlVmODhkcnRvNnptSGlla0I4VHkxYUd1RS1rLUtVcFJkUEhFZU5NYWlyUXpqVkVZclpic2JTV29UVTdmQWlrNnNYcWdTZ2R4MWZoZ0tLUXgxWURfMmY3ckFWU2M?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-31T19:55:04.856Z",
+      "verifiedAt": "2026-12-31T19:55:04.856Z",
+      "expiresAt": "2027-01-03T19:55:04.856Z"
+    },
+    {
+      "id": "ca-b51a662e30e8be3eb642",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Police officer shot dead in Bangladesh’s Jashore on eve of Sheikh Hasina’s planned return Goa Chronicle",
+      "options": [
+        "Current Affairs Today, 31 December 2026: Important National and International News Updates - Education Times",
+        "UPSC Key: India-Bangladesh Extradition Treaty, Cuba and Road Safety - The Indian Express",
+        "India–Bangladesh Ganges Water Sharing Treaty, 1996 - GK Today",
+        "Police officer shot dead in Bangladesh’s Jashore on eve of Sheikh Hasina’s planned return - Goa Chronicle"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkg1TFplWkNkSGk4Y1FBN21TdEJrazFBcmxVX1hfZTBPZzNGalhCb2NWTHEzWFhQc2hnalZHZDQ0MGxBMkhFZkpxYzlVTVV3bnRhdDZLb2pyWWh4eUNmLXJ6MjVkVy1ydG5rS2dUVUdrMzMxejdyblpDVkF1ZmZfYmFHNVdUUmJjbzF4cjNhUWNubE1iOXlZT3RSb1BlTEpvUVVmQWdBNzN0ZlBEbVJwdWxGdw?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-31T19:55:04.856Z",
+      "verifiedAt": "2026-12-31T19:55:04.856Z",
+      "expiresAt": "2027-01-03T19:55:04.856Z"
+    },
+    {
+      "id": "ca-6b1ed025522753df194e",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh agents halt trade through Petrapole land port for two days Decode Civils",
+      "options": [
+        "Bangladesh agents halt trade through Petrapole land port for two days - Decode Civils",
+        "India advises nationals in Bangladesh to restrict movement, avoid protest sites - Goa Chronicle",
+        "India Imposes Countervailing Duty on Jute Imports from Bangladesh and Nepal - Sanskriti IAS",
+        "India–Bangladesh extradition framework and Hasina’s right to return - Vision IAS"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZjJiZ2tHQ0VreVkzWnJvdm1iZWZnem0yWUplSWFzSGFzVHYxbnR2dWJHQkQ0VTFRc3h5ZXhObldnXy1iekNKZy1HV1B5RmxMWTBZdldCY0p5TjRMTk1uUENsM20xZ1BVdDdOYjVKdEhpZ0pqdV9QaWRyZ0FxSnhVNmZWZnhFLXVMZWM0YW16eE9idGg4WFFRUGdaM05vN0hUc2ZwX3N0ckw4NlRXUXUzaUpoN00wNkItM0hEd2E5SGZuTFZIMU9jdFlwNnBFWklybEFCWHpUZDh2OVhPaFVRSVVwc1h0ZkhyeUdZWEJfTVRiTmNs?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-31T19:55:04.856Z",
+      "verifiedAt": "2026-12-31T19:55:04.856Z",
+      "expiresAt": "2027-01-03T19:55:04.856Z"
+    },
+    {
+      "id": "ca-219045d317eee7047811",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Sheikh Hasina to end over two years of exile, return to Bangladesh via land border on December 28: Awami League Goa Chronicle",
+      "options": [
+        "Current Affairs Today, 31 December 2026: Important National and International News Updates - Education Times",
+        "Sheikh Hasina to end over two years of exile, return to Bangladesh via land border on December 28: Awami League - Goa Chronicle",
+        "Bangladesh summons Indian envoy over Sheikh Hasina’s failed attempt to return - Goa Chronicle",
+        "Current Affairs Today, 28 December 2026: Important National and International News Updates - Education Times"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaFd1cU8tZDV1Tjh0MTVobU1pT1ZIVmpGckdHZ3NYeUJjNXFEUFhPajNNQWdNcWtFcGZ3X3ZwTzc1MkdCc3c5NVhlV0lwTmZPZnoyTldxZFZyODh6V1daRm9JMXUxbWpzNzZZN0sxNlhScVZfY0VzYjN4dkNweVJoZ2lPSjhmYUM2S2ZMQkk2RGI4VnRXYUo2Wm1DYTVlb1V4WnFIcDdLREtXdHh1NnpZQ0xoTFlycjJTRWtxOEVDWkg3eHBYSEs4R2dqbG04U3JE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2026-12-31T19:55:04.856Z",
+      "verifiedAt": "2026-12-31T19:55:04.856Z",
+      "expiresAt": "2027-01-03T19:55:04.856Z"
+    },
     {
       "id": "ca-86a639f0056e81ecf908",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh launches joint security operation after unrest over Hasina Goa Chronicle",
@@ -559,96 +703,6 @@
       "createdAt": "2026-12-28T22:33:56.843Z",
       "verifiedAt": "2026-12-28T22:33:56.843Z",
       "expiresAt": "2026-12-31T22:33:56.843Z"
-    },
-    {
-      "id": "ca-c86e14bce9e5171cd47f",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India Imposes Five-Year Duties on Jute Imports from Nepal and Bangladesh GK Today",
-      "options": [
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
-        "India Imposes Five-Year Duties on Jute Imports from Nepal and Bangladesh - GK Today",
-        "Bangladesh agents halt trade through Petrapole land port for two days - Decode Civils",
-        "India imposes five-year countervailing duty on jute products from Bangladesh and Nepal - Goa Chronicle"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObGZVeFFqMEMzUGNkWUFWM2JBWTNkRW50SE5PQThmVVRQQWttWWo3RzkxZ0dkNXZiU081VUczNGt4SlVmODhkcnRvNnptSGlla0I4VHkxYUd1RS1rLUtVcFJkUEhFZU5NYWlyUXpqVkVZclpic2JTV29UVTdmQWlrNnNYcWdTZ2R4MWZoZ0tLUXgxWURfMmY3ckFWU2M?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-28T06:47:13.723Z",
-      "verifiedAt": "2026-12-28T06:47:13.723Z",
-      "expiresAt": "2026-12-31T06:47:13.723Z"
-    },
-    {
-      "id": "ca-d258dca54b289b85f283",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladeshi police officer killed in Awami League attacks | Asia News Yeni Safak English",
-      "options": [
-        "Sheikh Hasina’s planned return strains India-Bangladesh relations - Vision IAS",
-        "PM urges students to prepare for building a better Bangladesh - Jagonews24",
-        "Bangladeshi police officer killed in Awami League attacks | Asia News - Yeni Safak English",
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2VIMGVEcTdabWxNMzR0WXdMTTI5X1UwMjRsRWV4akhaUFpGWGdNcGluQkdRb3dIVXlyR1FmRHBFSU1lWW0ySGZ0RjhMMnFZaXg2WGQ5eXZLekxocjF0eWtnNWZuQ0VDcnpXLW9CRzJTeUNyRVdBaHZEQ21uQXJUUG9Zc2ZUQUdiMUtnaUNFSTRJQ0tzNmFiOWdyTVc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-28T06:47:13.723Z",
-      "verifiedAt": "2026-12-28T06:47:13.723Z",
-      "expiresAt": "2026-12-31T06:47:13.723Z"
-    },
-    {
-      "id": "ca-b51a662e30e8be3eb642",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Police officer shot dead in Bangladesh’s Jashore on eve of Sheikh Hasina’s planned return Goa Chronicle",
-      "options": [
-        "Defiant Sheikh Hasina vows return to Dhaka on Monday, says death sentence verdict 'doesn't frighten' her - ANI News",
-        "PM urges students to prepare for building a better Bangladesh - Jagonews24",
-        "India Imposes Five-Year Duties on Jute Imports from Nepal and Bangladesh - GK Today",
-        "Police officer shot dead in Bangladesh’s Jashore on eve of Sheikh Hasina’s planned return - Goa Chronicle"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkg1TFplWkNkSGk4Y1FBN21TdEJrazFBcmxVX1hfZTBPZzNGalhCb2NWTHEzWFhQc2hnalZHZDQ0MGxBMkhFZkpxYzlVTVV3bnRhdDZLb2pyWWh4eUNmLXJ6MjVkVy1ydG5rS2dUVUdrMzMxejdyblpDVkF1ZmZfYmFHNVdUUmJjbzF4cjNhUWNubE1iOXlZT3RSb1BlTEpvUVVmQWdBNzN0ZlBEbVJwdWxGdw?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-28T06:47:13.723Z",
-      "verifiedAt": "2026-12-28T06:47:13.723Z",
-      "expiresAt": "2026-12-31T06:47:13.723Z"
-    },
-    {
-      "id": "ca-a13abcba8bd94ba71119",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India imposes five-year countervailing duty on jute products from Bangladesh and Nepal Goa Chronicle",
-      "options": [
-        "India Imposes Five-Year Duties on Jute Imports from Nepal and Bangladesh - GK Today",
-        "India imposes five-year countervailing duty on jute products from Bangladesh and Nepal - Goa Chronicle",
-        "China–Bangladesh J-10CE Fighter Jet Deal: Strategic Implications for India - Sanskriti IAS",
-        "Police officer shot dead in Bangladesh’s Jashore on eve of Sheikh Hasina’s planned return - Goa Chronicle"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTmdzbk9nSzJiNHVJWWp4NEd5WDhtcTFXbVBmWWRhNjlNV1VJLVRMWnlEeVMtdWhLSE1GZk1xYWw5eC0zT2hFZV9IUTNkLVBBaDFIMllnczBnNGVfUDMzTlZqLS1ncTBHRVpvOFVmdlUxcmozdXBiU0t3SWlUNDVWOVdaQkpWZUJrNEM1bFpqbmc2cFNqU2wwcDFIRmJHMVV0dFc0TzBQYlNDWThkV3dGM3ZB?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-28T06:47:13.723Z",
-      "verifiedAt": "2026-12-28T06:47:13.723Z",
-      "expiresAt": "2026-12-31T06:47:13.723Z"
-    },
-    {
-      "id": "ca-6b1ed025522753df194e",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh agents halt trade through Petrapole land port for two days Decode Civils",
-      "options": [
-        "India imposes five-year countervailing duty on jute products from Bangladesh and Nepal - Goa Chronicle",
-        "Bangladesh agents halt trade through Petrapole land port for two days - Decode Civils",
-        "Hasina will be 'arrested immediately' on return, Bangladesh prosecutor says | Asia News - Yeni Safak English",
-        "Emerging athletes will champion Bangladesh flag on global arena, says Tarique - bdnews24.com"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZjJiZ2tHQ0VreVkzWnJvdm1iZWZnem0yWUplSWFzSGFzVHYxbnR2dWJHQkQ0VTFRc3h5ZXhObldnXy1iekNKZy1HV1B5RmxMWTBZdldCY0p5TjRMTk1uUENsM20xZ1BVdDdOYjVKdEhpZ0pqdV9QaWRyZ0FxSnhVNmZWZnhFLXVMZWM0YW16eE9idGg4WFFRUGdaM05vN0hUc2ZwX3N0ckw4NlRXUXUzaUpoN00wNkItM0hEd2E5SGZuTFZIMU9jdFlwNnBFWklybEFCWHpUZDh2OVhPaFVRSVVwc1h0ZkhyeUdZWEJfTVRiTmNs?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-28T06:47:13.723Z",
-      "verifiedAt": "2026-12-28T06:47:13.723Z",
-      "expiresAt": "2026-12-31T06:47:13.723Z"
     }
   ]
 }
