@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2027-01-01T07:02:55.090Z",
-  "total": 37,
+  "updatedAt": "2027-01-01T19:56:00.009Z",
+  "total": 38,
   "questions": [
+    {
+      "id": "ca-8f04dd16d0f8e91d256c",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Hasina came to India legally and chose to go back of her own will, Indian government sources say Goa Chronicle",
+      "options": [
+        "Hasina came to India legally and chose to go back of her own will, Indian government sources say - Goa Chronicle",
+        "India advises nationals in Bangladesh to restrict movement, avoid protest sites - Goa Chronicle",
+        "India Imposes Five-Year Duties on Jute Imports from Nepal and Bangladesh - GK Today",
+        "UPSC Key: India-Bangladesh Extradition Treaty, Cuba and Road Safety - The Indian Express"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcFNNNzRjZThQajZmRGhkbDRIRmtZT0RkQ0E5VGFkb01zZUdMa2pYQjZIQ01SVm1wc1lQendXaXplYlNfXzAxWHhJRmNSeUh4Y0hScDJ3Y0RabnlKVU1rcTR3YjZCN1o0YlBlLXlnTVRuMzFVZkIxellEMEpTWkZzTHA0YXZPQm0tUDJQdFJEclUzM3JwWVdBbTZSNDEtZXFINUhMbDlzbXRWVk9saEJLQ3o3SE9qN2FMeWtVV2ln?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2027-01-01T19:56:00.009Z",
+      "verifiedAt": "2027-01-01T19:56:00.009Z",
+      "expiresAt": "2027-01-04T19:56:00.009Z"
+    },
+    {
+      "id": "ca-fcf8afec30f43bfac731",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Hasina says death sentence will not deter her return as thousands of supporters rally across Bangladesh Goa Chronicle",
+      "options": [
+        "Current Affairs Today, 28 December 2026: Important National and International News Updates - Education Times",
+        "Bangladesh launches joint security operation after unrest over Hasina - Goa Chronicle",
+        "India–Bangladesh Ganges Water Sharing Treaty, 1996 - GK Today",
+        "Hasina says death sentence will not deter her return as thousands of supporters rally across Bangladesh - Goa Chronicle"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOckd5TmxXbk93VFJoV0ZNZlR1Njd5eFE1TlBzb1djWWJYYmFRWVR4UUY5YUN5VFJaaWJ0dEpFQ2o2VGdScTVVR0hDVVgwRUYyT1A4dzdnaXhJdmMxWEFfX1hnSWdlWkUyX2R6WGg1OXotQ1BqQThtVjdKdXI2RFE3elpCOW05WkVETGRVMWNOUmlrWHdObmlEX2gxVVVhdEprbkZ6UjlVQ1o1WnhBeUpYX2ZzejNzRXhKYXJWX3VubTJNeUVXRmxCWg?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2027-01-01T19:56:00.009Z",
+      "verifiedAt": "2027-01-01T19:56:00.009Z",
+      "expiresAt": "2027-01-04T19:56:00.009Z"
+    },
     {
       "id": "ca-ef70551cb46c84bcfd96",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Current Affairs Today, 30 December 2026: Important National and International News Updates Education Times",
@@ -649,24 +685,6 @@
       "createdAt": "2026-12-29T20:02:00.698Z",
       "verifiedAt": "2026-12-29T20:02:00.698Z",
       "expiresAt": "2027-01-01T20:02:00.698Z"
-    },
-    {
-      "id": "ca-1678129077436cc12719",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh signs deal with Turkey to buy T129 ATAK helicopter Jagonews24",
-      "options": [
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
-        "Current Affairs Today, 29 December 2026: Important National and International News Updates - Education Times",
-        "Bangladesh signs deal with Turkey to buy T129 ATAK helicopter - Jagonews24",
-        "Bangladeshi police officer killed in Awami League attacks | Asia News - Yeni Safak English"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WUWJVU005NVVSaF92QXNGVjZIclhudFBldDZ5NHRJZXdfbHE0emJWTmUyRElSV0pfZ3ViTmIzSUZfMzBGeWQtMzFxMzN3WjUteXhMOVlOOEN3cUhIc0Nr?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-29T07:15:57.304Z",
-      "verifiedAt": "2026-12-29T07:15:57.304Z",
-      "expiresAt": "2027-01-01T07:15:57.304Z"
     }
   ]
 }
