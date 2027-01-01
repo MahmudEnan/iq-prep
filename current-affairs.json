@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-31T19:55:04.856Z",
-  "total": 39,
+  "updatedAt": "2027-01-01T07:02:55.090Z",
+  "total": 37,
   "questions": [
+    {
+      "id": "ca-ef70551cb46c84bcfd96",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Current Affairs Today, 30 December 2026: Important National and International News Updates Education Times",
+      "options": [
+        "Current Affairs Today, 30 December 2026: Important National and International News Updates - Education Times",
+        "Bangladesh PM Tarique Rahman sends New Year gifts to SAARC leaders, including PM Modi - ANI News",
+        "Bangladesh agents halt trade through Petrapole land port for two days - Decode Civils",
+        "India Imposes Countervailing Duty on Jute Imports from Bangladesh and Nepal - Sanskriti IAS"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"world international current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeGJIVzF6NXlyaFJneDZSUXZjWXpDemVJVklwYjJtNmlZSVNTMzlNcDM5MHI5Y0ctSzM2R0dXNU5YWnM1UFl5NnY5b3lxMnJlZEFSZHNNdXF6YVJJR0JSbzFKbERWZW5xdzhJWmdKbU1udm54MnJ5LXBXblY4eC1VSkFjMklZb3lXSVYyRTI0a3hqNWtrMjF1dXk5TG9ndU5iOHpVVmx5bWlvRlp4VlVVSTJDNWRENE1VbnVHeTlZSW41amhzamFoZk4zdzgwNzBQS3FVYkJIM1Q0UENFUm5QcGlQSUNqanlxeEHSAe8BQVVfeXFMTk1rUjBwV1NHRlhrMDd4ZXpKQ1pPQ0hRc2NzWDFjcnVKRjhkV0NVUk5JV1ZiTXdhVUlrNDBhczZ5MjJGN1Z2Ynpod0llbExlWFF2N3ZiUUVsc281R3Q1dlV2MzdHOUNEQTZLX25pRWVnN3IxY25NVEpSaHRTaGFxY2h4SWdLVnY4N2ptUWZYRktvZGNuTGRZbG1OM3BrMTR4THZHbmlXaDRjVGJNb1dUQlBpelBNTUo1WVdSQUVYbkJ6RVVpYlpUQjlSdzkxZjAxQXpnVV83SXRoaHIxR1BwbWgxWjJGY0luOFNMamk0YXM?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2027-01-01T07:02:55.090Z",
+      "verifiedAt": "2027-01-01T07:02:55.090Z",
+      "expiresAt": "2027-01-04T07:02:55.090Z"
+    },
+    {
+      "id": "ca-709e09b2aa3c6bbef5a5",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Current Affairs Today, 29 December 2026: Important National and International News Updates Education Times",
+      "options": [
+        "Bangladesh summons Indian envoy over Sheikh Hasina’s failed attempt to return - Goa Chronicle",
+        "India Imposes Five-Year Duties on Jute Imports from Nepal and Bangladesh - GK Today",
+        "Sheikh Hasina to end over two years of exile, return to Bangladesh via land border on December 28: Awami League - Goa Chronicle",
+        "Current Affairs Today, 29 December 2026: Important National and International News Updates - Education Times"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"world international current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWmNZQkY5OEFLXzBScnFDS19nNXRDaGdGLTY3MGpDenhpcWNIRjRval81UjdGZTlmVmI2WkFNYTNVc3VnVVJEOXhBdkk4djZvdnR1clVpTlRQVlRPSnJCQmJXVWxGZlQ2dmdHcjBqWmNZR3I5cGNsNHhETVV4YUF5SkZ0QWRFZjNVQ2RUQzUwRnllWnpwRlp1U0lHTlc0UlNOQU5PTkkxTnM2X1hTUDMwNHhNNTVlRkJxdGFHdkVBbkdGMmRpcjZOd1FYZ0NJOXFPUHVwSjBGWFItY0RUeTJXUkItQjA4blMzb25nUlRwbkY2dWdJM3fSAfsBQVVfeXFMTUlwNXBxRlNMSU9Pc3ZEY1F2VWo1b3lCSDdWSHFlSGJBdTE1dElUYW1VOXRScXhISTUyYnB1VnZfRjNCaFBWc0FiMDJWamxCTTBmbjBmSXFzelVxMjZTRXJKMzBkaVY0a3NwVF9IQjY1aVpQQnZmOENGcXQ1eDZWWUdhUmM0Q1NOamlPcW1WN1ZnRTF6QmlNZFhvRlBCa2lBUVFLc0JDWlFEN1ZyU29CVVpDV3dkbmZuejdjd2g1bUxFZlhuRk1ISW5pNGVsbWE1TWpNaHk3eWRvZHY1UVpoT0VVWEhaR1RERXRMOXNnUENkRmJ2eEhMcnREOVE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2027-01-01T07:02:55.090Z",
+      "verifiedAt": "2027-01-01T07:02:55.090Z",
+      "expiresAt": "2027-01-04T07:02:55.090Z"
+    },
+    {
+      "id": "ca-d35a29dbfc24736bc9ea",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India advises nationals in Bangladesh to restrict movement, avoid protest sites Goa Chronicle",
+      "options": [
+        "India advises nationals in Bangladesh to restrict movement, avoid protest sites - Goa Chronicle",
+        "Bangladesh launches joint security operation after unrest over Hasina - Goa Chronicle",
+        "India–Bangladesh extradition framework and Hasina’s right to return - Vision IAS",
+        "Bangladesh Signs Contract for Six Turkish T129 Attack Helicopters - GK Today"
+      ],
+      "answer": 0,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONDJHbzJJMDdNUkZhZWpqOFhjY2d2eXZLWTdEbEdnOUFVUTlIX09wVnd3cHRqWVpwSXQtRmVIcXlrUU90ano2ZU4xalQzQzFTSnd0amFyYlU2ekpSOUVHbTVPLUp4YnhEOV9VZU1jMTZlcTFKcE8wU2VVSTQxdUdzOUFGNk5VWmlMbk5CajZ2RWFneDAzTmFWU3BoeFlLaEc4X3NlMklENA?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2027-01-01T07:02:55.090Z",
+      "verifiedAt": "2027-01-01T07:02:55.090Z",
+      "expiresAt": "2027-01-04T07:02:55.090Z"
+    },
+    {
+      "id": "ca-02d893aabc3524c941e4",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh sends fresh request to India for Sheikh Hasina's extradition ahead of her planned return Goa Chronicle",
+      "options": [
+        "Sheikh Hasina to end over two years of exile, return to Bangladesh via land border on December 28: Awami League - Goa Chronicle",
+        "Sheikh Hasina’s planned return strains India-Bangladesh relations - Vision IAS",
+        "India–Bangladesh Ganges Water Sharing Treaty, 1996 - GK Today",
+        "Bangladesh sends fresh request to India for Sheikh Hasina's extradition ahead of her planned return - Goa Chronicle"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNemRnLVJuNGVPdW90Mmdaanl5azJrTmpsc1BJRm5JcFpiWjFIcVQ3X25mZkhJV3NzSU41bnFjOGRYSzFNS05VYjFuQnJscVB1cEdyTC14VUdER0JqY01zUkF2UDZvbHlXaFctcFp6Nk5EbkNvSVBJd3Q0RmQ0VXlTaVVoTkY1bDNfaC1Rc1kxYXpFUzRPRWlnYlFrcXY1VVpwR3FfdW96cDNkdUdtQ3k5ZmhiU2E1SEJrVFlZQ2RkVnExdw?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2027-01-01T07:02:55.090Z",
+      "verifiedAt": "2027-01-01T07:02:55.090Z",
+      "expiresAt": "2027-01-04T07:02:55.090Z"
+    },
+    {
+      "id": "ca-e9484ef70efe5d88befa",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh halts trade at Benapole land port ahead of Sheikh Hasina’s planned return Goa Chronicle",
+      "options": [
+        "Sheikh Hasina to end over two years of exile, return to Bangladesh via land border on December 28: Awami League - Goa Chronicle",
+        "Bangladesh PM Tarique Rahman sends New Year gifts to SAARC leaders, including PM Modi - ANI News",
+        "Bangladesh sends fresh request to India for Sheikh Hasina's extradition ahead of her planned return - Goa Chronicle",
+        "Bangladesh halts trade at Benapole land port ahead of Sheikh Hasina’s planned return - Goa Chronicle"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0MzQ3JkZ2ZqRGlhWDRkMXEybUpDN0dHdTFNMy1DUk9GOENFYlNsaUhjWkQzbWJJUmdpczA3bVRBYTlWbEp3QzNSd3RJdXhPeHFSU092Zk1vZDR3Nkd0ckI1aC1GWGMxU2YwUXA0bDZUSHpUN3VGVjVtaTdIa3QwZnpMV3hudnJxSE8tdFRwNXd6SzJ1czByY1VzYnFIbng4Ti1xbHM1S1FIMWk5REE?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2027-01-01T07:02:55.090Z",
+      "verifiedAt": "2027-01-01T07:02:55.090Z",
+      "expiresAt": "2027-01-04T07:02:55.090Z"
+    },
     {
       "id": "ca-1629b703330a292beed6",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh PM Tarique Rahman sends New Year gifts to SAARC leaders, including PM Modi ANI News",
@@ -577,132 +667,6 @@
       "createdAt": "2026-12-29T07:15:57.304Z",
       "verifiedAt": "2026-12-29T07:15:57.304Z",
       "expiresAt": "2027-01-01T07:15:57.304Z"
-    },
-    {
-      "id": "ca-99e1041f637672437753",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Current Affairs Today, 29 December 2026: Important National and International News Updates Education Times",
-      "options": [
-        "Sheikh Hasina’s planned return strains India-Bangladesh relations - Vision IAS",
-        "Current Affairs Today, 29 December 2026: Important National and International News Updates - Education Times",
-        "School assembly news headlines today- December 29: Top national, sports and world news curated for you - India Today",
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQY2N1WnFMN1VMVDRtck9JX2FLMDk2UGlJVFRJS0tIRUU0VWpyZzFqZHhQa25OSTQ1ZGpnYXJKSW1JTUFpOVIySF8tOEZla0gwZ2FNNWJYSlFfQzd4dEd3a1ViNGxuT3V2Zmo0NWVfSjhzVTNacGlvbkRHa3lLRVNha0tVX3JDMEN5dUNkU1hJNjhKdU5OaW9mZkxDWEtwQUZNbDg2WVMxVkxxMFJtdWFPUU5XcHhNODRlS0J0UzRmSlMxQWhmdFFYZmxKSVRxOF9oNlRFTUs0S3RpV0JnZ3c1cXBfdWV2RDBQV2fSAe8BQVVfeXFMTUZTR0l2S1dWRWpoemVUMi1odUwyTjJtN21fUXhzSjlfbUZ4R1lsM3lwWlhUVk5obVkxeE9Lc2xNQ1V3VGx2LUtLb2dXS3dQQVNZUFVKM0x0UXJEckFRcE5MT2ZBMEVaeUpZdWhsSFdFYldyTTFnRjhMNEx0Rmpya2t2bGFLOXBra3I4eG5zbkZLcmpyRjFGMFZHamVjemdMT3gzcmFVbTAydEtXTWNMVzVlQ0pCNVNUdGxlSHQxbUN1djBmMW1PT3BXWGdxZ3lCeGE3MGFuc0VoeGgyeEdDMnVFQW1YaWVES25Qb0VYTDQ?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-28T22:33:56.843Z",
-      "verifiedAt": "2026-12-28T22:33:56.843Z",
-      "expiresAt": "2026-12-31T22:33:56.843Z"
-    },
-    {
-      "id": "ca-d35a29dbfc24736bc9ea",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India advises nationals in Bangladesh to restrict movement, avoid protest sites Goa Chronicle",
-      "options": [
-        "India advises nationals in Bangladesh to restrict movement, avoid protest sites - Goa Chronicle",
-        "What’s happening this week in economics? - Deloitte",
-        "Sheikh Hasina’s planned return strains India-Bangladesh relations - Vision IAS",
-        "Bangladesh Blocks Hasina Return as Violence Kills Seven - Limapagi"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONDJHbzJJMDdNUkZhZWpqOFhjY2d2eXZLWTdEbEdnOUFVUTlIX09wVnd3cHRqWVpwSXQtRmVIcXlrUU90ano2ZU4xalQzQzFTSnd0amFyYlU2ekpSOUVHbTVPLUp4YnhEOV9VZU1jMTZlcTFKcE8wU2VVSTQxdUdzOUFGNk5VWmlMbk5CajZ2RWFneDAzTmFWU3BoeFlLaEc4X3NlMklENA?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-28T22:33:56.843Z",
-      "verifiedAt": "2026-12-28T22:33:56.843Z",
-      "expiresAt": "2026-12-31T22:33:56.843Z"
-    },
-    {
-      "id": "ca-9768a245d00c3b954727",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: NCP seeks deadline for Hasina's extradition from India Jagonews24",
-      "options": [
-        "Current Affairs Today, 29 December 2026: Important National and International News Updates - Education Times",
-        "NCP seeks deadline for Hasina's extradition from India - Jagonews24",
-        "Bangladesh vows to arrest Sheikh Hasina if she returns from India - وكالة فيديو الإخبارية",
-        "Sheikh Hasina lands in Kolkata amid reports of planned return to Bangladesh - theweek.in"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jQ21Lc2pWYTNORF9iR1F4YWhoTWR3dDg3akVSbERWU0cwNUhESmpzaXlJSmtBTHp3cTJiNDhfd3MtMmRuZWJ3MkhvNkhLTWVlRWV4eGxfdTdPSjFiQkMw?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-28T22:33:56.843Z",
-      "verifiedAt": "2026-12-28T22:33:56.843Z",
-      "expiresAt": "2026-12-31T22:33:56.843Z"
-    },
-    {
-      "id": "ca-1976a58735ca08d236b2",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Sheikh Hasina lands in Kolkata amid reports of planned return to Bangladesh theweek.in",
-      "options": [
-        "School assembly news headlines today- December 29: Top national, sports and world news curated for you - India Today",
-        "Bangladesh halts trade at Benapole land port ahead of Sheikh Hasina’s planned return - Goa Chronicle",
-        "Sheikh Hasina lands in Kolkata amid reports of planned return to Bangladesh - theweek.in",
-        "Bangladesh Blocks Hasina Return as Violence Kills Seven - Limapagi"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYVNpbFhNT2F5Rm5iTFJjNS0tTUFETEJuTGlBYlhXbVl1cXJMTFZaTVVMajhneFVFOWxhS2hYVWpHd0VRZ2NwcTBJeElzY2YzQThjcEVkVnRxSjZzMS03V0ctbnRDTTdLcFlMT2lLU1EwcEJlOU5nOTRNR3lza09ObzU3ell6WDBHYzdJZVhheG10WU40X3RFeFpobFc3S0E0X1pIQV9zZ1ZBR0RtTHlxR0F1X29YT1F0b3F5Z00yck5yTzMwUS1wTUNleTd2OUtsM3c?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-28T22:33:56.843Z",
-      "verifiedAt": "2026-12-28T22:33:56.843Z",
-      "expiresAt": "2026-12-31T22:33:56.843Z"
-    },
-    {
-      "id": "ca-9ee031b582855e4b8176",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: School assembly news headlines today- December 29: Top national, sports and world news curated for you India Today",
-      "options": [
-        "Sheikh Hasina’s planned return strains India-Bangladesh relations - Vision IAS",
-        "Police officer shot dead in Bangladesh’s Jashore on eve of Sheikh Hasina’s planned return - Goa Chronicle",
-        "School assembly news headlines today- December 29: Top national, sports and world news curated for you - India Today",
-        "Bangladesh halts trade at Benapole land port ahead of Sheikh Hasina’s planned return - Goa Chronicle"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"world international current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObWhWYmpBbHFEVXhRRXE3RGszM3pEWi1XVTJfOUFaNTBrMGxVcGNySEoyZ3pzWjJCSmRnRUFZTGFhZUQzT0NXdmVjaVNTVVQ3UHF6YU8tUnMwYXJZdzcta2V4UWUzT1pkQlhyMUFkY1doOGlGNnVwZk5yOC1WNkdOQ0FSa213NFNHTHktbU8wbnRtc29mREhvd29UbXd4SjAtdXVOX3R2cmYxVllqanp3ZHV3ZUFxTk1QTFpnV0o5d0l3cFpLMzNGVUV4VG9MOGxtbHhKUEtIMDk0OG5zdGMwUFpmcTlJS2c?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-28T22:33:56.843Z",
-      "verifiedAt": "2026-12-28T22:33:56.843Z",
-      "expiresAt": "2026-12-31T22:33:56.843Z"
-    },
-    {
-      "id": "ca-fdb8e4ab12632d9f4ba3",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh Blocks Hasina Return as Violence Kills Seven Limapagi",
-      "options": [
-        "Sheikh Hasina lands in Kolkata amid reports of planned return to Bangladesh - theweek.in",
-        "India Imposes Five-Year Duties on Jute Imports from Nepal and Bangladesh - GK Today",
-        "Current Affairs Today, 29 December 2026: Important National and International News Updates - Education Times",
-        "Bangladesh Blocks Hasina Return as Violence Kills Seven - Limapagi"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1VnZKS1p5WlFjMllpMXZHcFNhcmVvd2lUY0k1M1EyQUVxWHpyaUlRSTZXLWkyM2stcFhRZmFZVHdReUlrWWN1MzNyZk1hbHViRTJ3b25hRGIxZjE0Njd2LWwxcUNNZXNYRmc?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-28T22:33:56.843Z",
-      "verifiedAt": "2026-12-28T22:33:56.843Z",
-      "expiresAt": "2026-12-31T22:33:56.843Z"
-    },
-    {
-      "id": "ca-616904d6854b8d48d4cf",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: What’s happening this week in economics? Deloitte",
-      "options": [
-        "Bangladesh set for 7-day lockdown to curb virus - Yeni Safak English",
-        "Bangladesh halts trade at Benapole land port ahead of Sheikh Hasina’s planned return - Goa Chronicle",
-        "Police officer shot dead in Bangladesh’s Jashore on eve of Sheikh Hasina’s planned return - Goa Chronicle",
-        "What’s happening this week in economics? - Deloitte"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"world international current affairs\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-28T22:33:56.843Z",
-      "verifiedAt": "2026-12-28T22:33:56.843Z",
-      "expiresAt": "2026-12-31T22:33:56.843Z"
     }
   ]
 }
