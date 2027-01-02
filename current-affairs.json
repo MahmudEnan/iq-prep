@@ -1,7 +1,133 @@
 {
-  "updatedAt": "2027-01-01T19:56:00.009Z",
-  "total": 38,
+  "updatedAt": "2027-01-02T06:33:45.861Z",
+  "total": 39,
   "questions": [
+    {
+      "id": "ca-85405e1ef67bc23fd175",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Ahmedabad International Flower Show 2027 opens with two Guinness World Records GK Today",
+      "options": [
+        "\"India has no role in Hasina's departure\": Dilip Ghosh urges Bangladesh's elected government to address unrest over Hasina - ANI News",
+        "Ahmedabad International Flower Show 2027 opens with two Guinness World Records - GK Today",
+        "Sheikh Hasina turned back at Petrapole after Bangladesh denies her entry, vows to try again - Goa Chronicle",
+        "PM lays foundation stone for 9th Bangladesh-China Friendship Abira Bridge - Somoy News"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"world international current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWDV0NVJ5MEJlR0drRTE3V3NLdW55aG96VE1XZVVkcE10djBtTjdUcWdtWGFobERIZXkyOFB6V0RfeHBTaHhxcVhIZzdTa0szdDRiR1h3NW1jdTdzVV8ydmg0djJ5QUI0TUhDeTBCVEdkQXZVR2EzQlFYQW5UVnZMczZJRmhXc0F3RlVONXBOSXdSY1lmcml3cGFtZ202b3RhTXJneQ?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2027-01-02T06:33:45.861Z",
+      "verifiedAt": "2027-01-02T06:33:45.861Z",
+      "expiresAt": "2027-01-05T06:33:45.861Z"
+    },
+    {
+      "id": "ca-a473758e950da1580335",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: PM lays foundation stone for 9th Bangladesh-China Friendship Abira Bridge Somoy News",
+      "options": [
+        "Modi responds to Tarique's call for ties reset, stresses shared peace goals - Jagonews24",
+        "PM leaves Dhaka for Patuakhali - Somoy News",
+        "Bangladesh summons Indian envoy over Sheikh Hasina’s failed attempt to return - Goa Chronicle",
+        "PM lays foundation stone for 9th Bangladesh-China Friendship Abira Bridge - Somoy News"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55eENPVUxKMnRNR0ZzeUFhMkQ3OVNvZ1EwXzlVUXdyQlBKTzVDT2VrT09tdkxZbm9Od1BtOTZvanY5MEctRXJ3Zm84cjI3NXNFb09mSDZkb0lEdGpMU0piZVNBOTh5N2ZPbTRwUUJB?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2027-01-02T06:33:45.861Z",
+      "verifiedAt": "2027-01-02T06:33:45.861Z",
+      "expiresAt": "2027-01-05T06:33:45.861Z"
+    },
+    {
+      "id": "ca-27418a9340d04e7daba4",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: PM leaves Dhaka for Patuakhali Somoy News",
+      "options": [
+        "Ahmedabad International Flower Show 2027 opens with two Guinness World Records - GK Today",
+        "PM leaves Dhaka for Patuakhali - Somoy News",
+        "India–Bangladesh Ganges Water Sharing Treaty, 1996 - GK Today",
+        "Hasina came to India legally and chose to go back of her own will, Indian government sources say - Goa Chronicle"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HNDFIVllDaWdOaDhvcTVwNWdPUnljZ1pqZTBXeXhDbncwMjRaSFIzRVVvUzF2eVFtcWdMaGE5RkZDVXhFVWdWOTJKb2JHZ1V2VW8tWEswd3pEbFF2LVQtLVdxd0JBZy1hRWFsNEFB?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2027-01-02T06:33:45.861Z",
+      "verifiedAt": "2027-01-02T06:33:45.861Z",
+      "expiresAt": "2027-01-05T06:33:45.861Z"
+    },
+    {
+      "id": "ca-65fea0a90f75baaebcf0",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Modi responds to Tarique's call for ties reset, stresses shared peace goals Jagonews24",
+      "options": [
+        "India–Bangladesh Ganges Water Sharing Treaty, 1996 - GK Today",
+        "Hasina says death sentence will not deter her return as thousands of supporters rally across Bangladesh - Goa Chronicle",
+        "Bangladesh launches joint security operation after unrest over Hasina - Goa Chronicle",
+        "Modi responds to Tarique's call for ties reset, stresses shared peace goals - Jagonews24"
+      ],
+      "answer": 3,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lY2N2YTlaWV9BYTUwX3JNNFdqcmZESVFqSXV1RzJLVDhJYmR4N2h2cGdfUDZseW5NUG9iNVJaUnUxUVVrWGFQTjFEX0N4b1RwMVlzVVluWXc2bjFja0pCNzBWbnJudw?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2027-01-02T06:33:45.861Z",
+      "verifiedAt": "2027-01-02T06:33:45.861Z",
+      "expiresAt": "2027-01-05T06:33:45.861Z"
+    },
+    {
+      "id": "ca-1249db61fd22b2b51892",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: \"India has no role in Hasina's departure\": Dilip Ghosh urges Bangladesh's elected government to address unrest over Hasina ANI News",
+      "options": [
+        "India Imposes Five-Year Duties on Jute Imports from Nepal and Bangladesh - GK Today",
+        "\"India has no role in Hasina's departure\": Dilip Ghosh urges Bangladesh's elected government to address unrest over Hasina - ANI News",
+        "UPSC Key: India-Bangladesh Extradition Treaty, Cuba and Road Safety - The Indian Express",
+        "Bangladesh Signs Contract for Six Turkish T129 Attack Helicopters - GK Today"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQQkNqX0wwT2lnWUI5UFBFQUstU1ZZc2lCOUxxTGZUN2FOMHVEMU5NY1RxNGxrOHBUZUktcGZmMzhDNy11ZDRSa01TTHF1bkxiWWpZYkdRdWo4aFZWbzdRa0xrS3lmSjdjd3ZObXJMYmkzbEJIM0NINDhGZVdIekVfOERqQVdBc1VwTDBwU2FDTjVndGROaG4xTXZtUy1rTkM5TFpQNWd6UnBoUHhKZEthdmxJZjViZGE5LUlRZ0hFOEdUaXJ2Ul8xNkNzYjJncmx2THM3cnJ0c092MEh0YU1GSDVncXdhVG5YTEttT1VHRm9qNXpOWU1YMGVkU0xPVHpJTE9adHNDS3dpak9FVDJz?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2027-01-02T06:33:45.861Z",
+      "verifiedAt": "2027-01-02T06:33:45.861Z",
+      "expiresAt": "2027-01-05T06:33:45.861Z"
+    },
+    {
+      "id": "ca-f82acb8195d04d698505",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Iranians caught between war and repression, one year on from mass protests RFI",
+      "options": [
+        "UPSC Key: India-Bangladesh Extradition Treaty, Cuba and Road Safety - The Indian Express",
+        "Sheikh Hasina’s planned return strains India-Bangladesh relations - Vision IAS",
+        "Iranians caught between war and repression, one year on from mass protests - RFI",
+        "India Imposes Five-Year Duties on Jute Imports from Nepal and Bangladesh - GK Today"
+      ],
+      "answer": 2,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh government economy science sports\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeWhSQzNDU2tKY3l0ZmhoYmNZNkhhRTRZeHJvaUJRSm9PQ3RNUHpvMEEyWVQ3OXVxSm9zcjdzM0hsTkRoZ1k4WERzQUwzVS1EN0ZNdmVvR3NKckUybjdqOFlUbEZBMHZyeGVjaC11X19LMmZISk0wamFCaDZyNXhSOXJ4VzBuYkp1cEp5aDdlbE82ZmI4eFhuSTFkZXB4RDB5NGotRkxzZXd5VzZCcDl6QjgxWWd1cnIzRXk4a3lCVEc0M1Z2dUMzVg?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2027-01-02T06:33:45.861Z",
+      "verifiedAt": "2027-01-02T06:33:45.861Z",
+      "expiresAt": "2027-01-05T06:33:45.861Z"
+    },
+    {
+      "id": "ca-ddd9ba12beb324c2b40f",
+      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Sheikh Hasina turned back at Petrapole after Bangladesh denies her entry, vows to try again Goa Chronicle",
+      "options": [
+        "\"India has no role in Hasina's departure\": Dilip Ghosh urges Bangladesh's elected government to address unrest over Hasina - ANI News",
+        "Sheikh Hasina turned back at Petrapole after Bangladesh denies her entry, vows to try again - Goa Chronicle",
+        "Current Affairs Today, 29 December 2026: Important National and International News Updates - Education Times",
+        "Iranians caught between war and repression, one year on from mass protests - RFI"
+      ],
+      "answer": 1,
+      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
+      "source": "\"Bangladesh current affairs\" - Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeEc0UHE5WXBsUy1mQjB0TGZXY1VfRVVwdHM0VUtsLW83S0lHamtrUnE5ZnRnUDBlS0V5WUQ2QWdBblM1OGVjYkRJOUZPLXNKZVRxSGxDc3I0bkZtcUJYeGJwZHljbzhtZmVPdFI2b0VVXzlWWHVoNzUzMkZRcG9xNVZ6UTlGTXdvWWpNeTdnRDFIM1FfOVlFcGVvRGRIbUVDVEZDNkRQLVR1dU45ZUhpS0s3TVhwbjA?oc=5",
+      "category": "Current Affairs",
+      "createdAt": "2027-01-02T06:33:45.861Z",
+      "verifiedAt": "2027-01-02T06:33:45.861Z",
+      "expiresAt": "2027-01-05T06:33:45.861Z"
+    },
     {
       "id": "ca-8f04dd16d0f8e91d256c",
       "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Hasina came to India legally and chose to go back of her own will, Indian government sources say Goa Chronicle",
@@ -577,114 +703,6 @@
       "createdAt": "2026-12-30T06:38:51.976Z",
       "verifiedAt": "2026-12-30T06:38:51.976Z",
       "expiresAt": "2027-01-02T06:38:51.976Z"
-    },
-    {
-      "id": "ca-dc122f6bc26e83b3e3ab",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bir Protik Dr Sitara Begum dies aged 80 Jagonews24",
-      "options": [
-        "Current Affairs Today, 29 December 2026: Important National and International News Updates - Education Times",
-        "India, Bangladesh sign 22 pacts during PM Hasina visit - Yeni Safak English",
-        "Bir Protik Dr Sitara Begum dies aged 80 - Jagonews24",
-        "Bangladesh, Türkiye sign deal to procure T129 ATAK attack helicopters - Somoy News"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02NW5SZnVEVmNCZFd2ZFVOSXRxcUFKRGk2R1k0R09IclBNUm5MUHRlVlN5R1VyRWx3SnYwa0VmVU03d1FjTi1LRDM4Zy1sRkk4T19sR3REWnc2UnpWZ0Vj?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-29T20:02:00.698Z",
-      "verifiedAt": "2026-12-29T20:02:00.698Z",
-      "expiresAt": "2027-01-01T20:02:00.698Z"
-    },
-    {
-      "id": "ca-890125b1ac517e9b1abf",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Hasina's failed return fuels anti-India sentiment in Bangladesh Jagonews24",
-      "options": [
-        "Govt takes initiatives to modernise Ansar-VDP: Salahuddin - Jagonews24",
-        "Bangladesh vows to arrest Sheikh Hasina if she returns from India - وكالة فيديو الإخبارية",
-        "Bir Protik Dr Sitara Begum dies aged 80 - Jagonews24",
-        "Hasina's failed return fuels anti-India sentiment in Bangladesh - Jagonews24"
-      ],
-      "answer": 3,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUZmhXMW1kd04xT0l5dmE0elNuTThlR0xiaVY0TmtfbUdteThqcnZOUEdBY0JZX3RsTGVQd0o5aFY5bzFVaWJpd09aVThKcTRNM3V4cU0yXy1nZERFcDZB?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-29T20:02:00.698Z",
-      "verifiedAt": "2026-12-29T20:02:00.698Z",
-      "expiresAt": "2027-01-01T20:02:00.698Z"
-    },
-    {
-      "id": "ca-948d910dc29bef2ddd9c",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Govt takes initiatives to modernise Ansar-VDP: Salahuddin Jagonews24",
-      "options": [
-        "Govt takes initiatives to modernise Ansar-VDP: Salahuddin - Jagonews24",
-        "Hasina's failed return fuels anti-India sentiment in Bangladesh - Jagonews24",
-        "Iranians caught between war and repression, one year on from mass protests - RFI",
-        "India, Bangladesh sign 22 pacts during PM Hasina visit - Yeni Safak English"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yMmxBdHFidDlGWGFqVTdjVjNrM2E3OVJmbHg3aE1nWnJYTVJMWEw3dHY5WWp1QXJ0cm85QkFmLVlkWU9rZzlEekUwWnJuQThQcTZ5WnB3WTdoUG5Ucm5Z?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-29T20:02:00.698Z",
-      "verifiedAt": "2026-12-29T20:02:00.698Z",
-      "expiresAt": "2027-01-01T20:02:00.698Z"
-    },
-    {
-      "id": "ca-4cfe81ebdba5f0f6b695",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Bangladesh, Türkiye sign deal to procure T129 ATAK attack helicopters Somoy News",
-      "options": [
-        "Hasina's failed return fuels anti-India sentiment in Bangladesh - Jagonews24",
-        "Govt takes initiatives to modernise Ansar-VDP: Salahuddin - Jagonews24",
-        "Bangladesh, Türkiye sign deal to procure T129 ATAK attack helicopters - Somoy News",
-        "Current Affairs Today, 29 December 2026: Important National and International News Updates - Education Times"
-      ],
-      "answer": 2,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4RGNTZ1dRV1BkVDhDam00WU1tSTRYaTM0dE52OUkwaUxVU19xdGVpdFpZVlJobktNdFVtR04tNUZyT2szX2xlTWM5cWF3NE1NZEdTLWp1b3VpdGF2M0puc25iOEVWZUt6UlV1eGZn?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-29T20:02:00.698Z",
-      "verifiedAt": "2026-12-29T20:02:00.698Z",
-      "expiresAt": "2027-01-01T20:02:00.698Z"
-    },
-    {
-      "id": "ca-f82acb8195d04d698505",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: Iranians caught between war and repression, one year on from mass protests RFI",
-      "options": [
-        "Bangladesh, Türkiye sign deal to procure T129 ATAK attack helicopters - Somoy News",
-        "Iranians caught between war and repression, one year on from mass protests - RFI",
-        "Govt takes initiatives to modernise Ansar-VDP: Salahuddin - Jagonews24",
-        "India, Bangladesh sign 22 pacts during PM Hasina visit - Yeni Safak English"
-      ],
-      "answer": 1,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeWhSQzNDU2tKY3l0ZmhoYmNZNkhhRTRZeHJvaUJRSm9PQ3RNUHpvMEEyWVQ3OXVxSm9zcjdzM0hsTkRoZ1k4WERzQUwzVS1EN0ZNdmVvR3NKckUybjdqOFlUbEZBMHZyeGVjaC11X19LMmZISk0wamFCaDZyNXhSOXJ4VzBuYkp1cEp5aDdlbE82ZmI4eFhuSTFkZXB4RDB5NGotRkxzZXd5VzZCcDl6QjgxWWd1cnIzRXk4a3lCVEc0M1Z2dUMzVg?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-29T20:02:00.698Z",
-      "verifiedAt": "2026-12-29T20:02:00.698Z",
-      "expiresAt": "2027-01-01T20:02:00.698Z"
-    },
-    {
-      "id": "ca-c63d8a3dc80d5a520d01",
-      "question": "According to this news summary, which headline best matches the reported development?\n\nSummary: India, Bangladesh sign 22 pacts during PM Hasina visit Yeni Safak English",
-      "options": [
-        "India, Bangladesh sign 22 pacts during PM Hasina visit - Yeni Safak English",
-        "Current Affairs Today, 29 December 2026: Important National and International News Updates - Education Times",
-        "Iranians caught between war and repression, one year on from mass protests - RFI",
-        "Hasina's failed return fuels anti-India sentiment in Bangladesh - Jagonews24"
-      ],
-      "answer": 0,
-      "explanation": "The matching headline is taken directly from the linked RSS report. Compare it with the summary and open the source to read the full report.",
-      "source": "\"Bangladesh government economy science sports\" - Google News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS3d6Si1GYXVReXprN0M5OFBwX1NmZjJBTGR4QUM1azVSeWlnZkNqTnotaXYzbG04bnRxVWRBYV9IcjNmNVBNcnVWT3Q2WXFRR21pMF9yZ3l2dk9XVGdQeFRWalZkRXhGZGNWV1ZoM2tsTF9zTzBEZG15aThwRVFTbTdwSUdtdTVKQWdKU2NSSjhyNjktaFlJ?oc=5",
-      "category": "Current Affairs",
-      "createdAt": "2026-12-29T20:02:00.698Z",
-      "verifiedAt": "2026-12-29T20:02:00.698Z",
-      "expiresAt": "2027-01-01T20:02:00.698Z"
     }
   ]
 }
